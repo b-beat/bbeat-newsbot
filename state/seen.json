@@ -11,7 +11,7 @@
   "2026-12-14T08:30",
   "2026-12-14T17:30"
  ],
- "saved_at": "2026-12-14T09:57:28.115452+00:00",
+ "saved_at": "2026-12-14T11:35:10.258363+00:00",
  "seen_urls": {
   "0001e2dcfa8a0680f8a2d0ef99df338431ae1578": "2026-12-09T03:56:40.508617+00:00",
   "0051c42d9210a3b93eb51db7583a9d44441c9929": "2026-12-08T03:45:31.413727+00:00",
@@ -344,6 +344,7 @@
   "abad7060a2f45046ba037bc860f562f7217e4b0e": "2026-12-08T14:55:52.576230+00:00",
   "acaeeae43224e921b1ec76de22b22c4a026f40bc": "2026-12-11T02:31:39.468450+00:00",
   "acd15bf54e7a1c2a4553f7391f4e7b3b95f9b317": "2026-12-13T04:06:20.887640+00:00",
+  "acf40da22b0e5bc2c3b09805d74128fa5335761c": "2026-12-14T11:35:10.258363+00:00",
   "addaa2f0014bb13d3349192a040208ea25f38ec6": "2026-12-10T06:59:39.573574+00:00",
   "ae20fa38401592aa8d296a2b75364381f40310b6": "2026-12-09T01:56:24.716237+00:00",
   "ae22ba485cc5482af4af7cb41707267e2631562f": "2026-12-11T22:03:25.357899+00:00",
@@ -3130,6 +3131,24 @@
     "한국배터리기술인협회ai데이터센터시대실제배터리화재대응실습까지제82회배터리성능평가사교육성료"
    ],
    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5HU2RuT0hLaXlDeHJ6clRIMXkyWVJpNnA5QW8xQ0RrUm9mUU5QNzhJVl82NG9mUmJKR3Y1dlpwRFRqR0FFb0ppVW5HM2F5ZnhpVEJRU29QeFVKWkF3RDJuWlJSakVXYjlSVTJjZg?oc=5"
+  },
+  {
+   "first_seen": "2026-12-14T11:35:10.258363+00:00",
+   "group": "market",
+   "id": "acf40da22b0e5bc2c3b09805d74128fa5335761c",
+   "outlets": [
+    "에너지경제"
+   ],
+   "posted_at": null,
+   "press": "에너지경제",
+   "published": "2026-12-14T11:30:00+00:00",
+   "source": "naver",
+   "status": "queued",
+   "title": "전기차 배터리 잔여수명 내후년 표시 의무화…중고차 시장 활성화 기대",
+   "titles_norm": [
+    "전기차배터리잔여수명내후년표시의무화중고차시장활성화기대"
+   ],
+   "url": "https://www.ekn.kr/web/view.php?key=20261214021203076"
   }
  ],
  "version": 1
