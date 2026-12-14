@@ -11,7 +11,7 @@
   "2026-12-13T17:30",
   "2026-12-14T08:30"
  ],
- "saved_at": "2026-12-14T05:04:21.775579+00:00",
+ "saved_at": "2026-12-14T05:34:20.231127+00:00",
  "seen_urls": {
   "0001e2dcfa8a0680f8a2d0ef99df338431ae1578": "2026-12-09T03:56:40.508617+00:00",
   "0051c42d9210a3b93eb51db7583a9d44441c9929": "2026-12-08T03:45:31.413727+00:00",
@@ -329,6 +329,7 @@
   "ae22ba485cc5482af4af7cb41707267e2631562f": "2026-12-11T22:03:25.357899+00:00",
   "aee616dcecaa6c39ebf1f2e112b6f18befabc108": "2026-12-07T14:08:30.047136+00:00",
   "afeddecf37146f41bab349e084258f0d03a9cd0c": "2026-12-12T13:35:21.556951+00:00",
+  "b02efd5d5263e6e627803d176355f8f02f3ec94c": "2026-12-14T05:34:20.231127+00:00",
   "b04ad3094a2d9b93d27f65e44adb1df955a87370": "2026-12-07T14:08:30.047136+00:00",
   "b0820094a9cace87c7810255f535ee5b2784fe3f": "2026-12-08T03:45:31.413727+00:00",
   "b089493392e454c013e281a44f6fa69737d1a404": "2026-12-07T14:08:30.047136+00:00",
@@ -345,6 +346,7 @@
   "b7ca749d72c0a9f7ea4e01d8a38be722c5e4b3f0": "2026-12-09T01:56:24.716237+00:00",
   "b80b1aaa6465ee170d6375be797e695dcac7e4bf": "2026-12-09T01:56:24.716237+00:00",
   "b82cc422d9eeb2363a2ed5b7d9394745ebd62ba4": "2026-12-08T14:55:52.576230+00:00",
+  "b8a5e534621b469c429c8c0ecdae7b15f9f39c84": "2026-12-14T05:34:20.231127+00:00",
   "b8e668e2eafd122ea208da41f0b898a57898e935": "2026-12-10T04:59:33.401593+00:00",
   "b90da1ca0d59c08a38ca2a49510a2e029db1d254": "2026-12-12T22:35:36.204645+00:00",
   "bb08e2323b45a929c8e2f1661fcfbeff65e6ca5c": "2026-12-07T14:08:30.047136+00:00",
@@ -2868,6 +2870,42 @@
     "트렌드포커스배터리빼고파는전기차중국공세막을까"
    ],
    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9idklnS0J4R2NlUHg3d1BEZ01ENExtX0ZFSlpKTG82Vk5tcEFmZXNNdGl4NG91Z1ZVS0phMGpucVNhRU5RTW5rVUluSENBN1ozU04zc1BITlVUdEQ4LTk0STRRTjZ4V09S?oc=5"
+  },
+  {
+   "first_seen": "2026-12-14T05:34:20.231127+00:00",
+   "group": "safety",
+   "id": "b8a5e534621b469c429c8c0ecdae7b15f9f39c84",
+   "outlets": [
+    "kpinews.kr"
+   ],
+   "posted_at": null,
+   "press": "kpinews.kr",
+   "published": "2026-12-14T04:51:00+00:00",
+   "source": "naver",
+   "status": "queued",
+   "title": "포항시 사칭 전기차 화재 대응 물품 납품 사기 주의",
+   "titles_norm": [
+    "포항시사칭전기차화재대응물품납품사기주의"
+   ],
+   "url": "https://www.kpinews.kr/newsView/1065588520174465"
+  },
+  {
+   "first_seen": "2026-12-14T05:34:20.231127+00:00",
+   "group": "policy",
+   "id": "b02efd5d5263e6e627803d176355f8f02f3ec94c",
+   "outlets": [
+    "4th.kr"
+   ],
+   "posted_at": null,
+   "press": "4th.kr",
+   "published": "2026-12-14T05:14:00+00:00",
+   "source": "naver",
+   "status": "queued",
+   "title": "글로벌 전기차 산업 '생산 보조금 전쟁'…한국도 세액공제 승부수",
+   "titles_norm": [
+    "글로벌전기차산업생산보조금전쟁한국도세액공제승부수"
+   ],
+   "url": "http://www.4th.kr/news/articleView.html?idxno=2124102"
   }
  ],
  "version": 1
