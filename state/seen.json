@@ -11,7 +11,7 @@
   "2026-12-17T08:30",
   "2026-12-17T17:30"
  ],
- "saved_at": "2026-12-17T12:44:28.163177+00:00",
+ "saved_at": "2026-12-17T13:14:32.913458+00:00",
  "seen_urls": {
   "004dba41b61e4420a258439283dcd6e158c08720": "2026-12-17T09:53:14.875545+00:00",
   "01809218b09609593d7f28fd1712faf08ade9777": "2026-12-16T14:48:44.117455+00:00",
@@ -172,6 +172,7 @@
   "56d4d8d4b3dfac638f04f6593cce007f54c8309f": "2026-12-13T05:36:24.970105+00:00",
   "576583f85d4e0230616bfc2fd4da0037194a8254": "2026-12-17T09:23:09.542350+00:00",
   "584ea93ca1777dcac9dcc7a7fe378e0598756102": "2026-12-12T07:04:33.183853+00:00",
+  "593459daa292549180be8a2b05022588ae175bbf": "2026-12-17T13:14:32.913458+00:00",
   "59fdc008dbe839716147b35dc7c6cf4060b4d6a1": "2026-12-15T09:31:18.774622+00:00",
   "5a23f20f17e4e41bfb20d5e979c0b6770f019cea": "2026-12-14T09:04:55.060444+00:00",
   "5aa9e9af359e1c3f3273b98b4bab659c2155a413": "2026-12-16T07:31:56.826463+00:00",
@@ -214,6 +215,7 @@
   "747b6e31cf0c370e36d1154c77a359507de06d91": "2026-12-16T07:31:56.826463+00:00",
   "74be106eed1aab145e972187bb7acde98127f2ae": "2026-12-17T07:52:33.729518+00:00",
   "752c54a7333157a479d53e89f911857272c72201": "2026-12-11T11:32:54.946528+00:00",
+  "7548abac2c5323fdf64c23fa137e9391bb91e371": "2026-12-17T13:14:32.913458+00:00",
   "75cb1b6d5bcd3b622e84c2ba31c175ec9c027325": "2026-12-16T23:21:09.802755+00:00",
   "763140f7f1dc13dc8bd9d0159025b0319e34767a": "2026-12-15T14:55:57.419998+00:00",
   "76765a92a0c743a1bea99dcc9feb3b273e62f644": "2026-12-12T22:05:32.072775+00:00",
@@ -2828,6 +2830,42 @@
     "전기차보조금대상보안평가기준손질"
    ],
    "url": "https://www.fnnews.com/news/202612171835042476"
+  },
+  {
+   "first_seen": "2026-12-17T13:14:32.913458+00:00",
+   "group": "policy",
+   "id": "7548abac2c5323fdf64c23fa137e9391bb91e371",
+   "outlets": [
+    "래디언스리포트"
+   ],
+   "posted_at": null,
+   "press": "래디언스리포트",
+   "published": "2026-12-17T10:13:00+00:00",
+   "source": "google",
+   "status": "queued",
+   "title": "아이오닉5 전기차 보조금 내년 상한 낮추면 5,290만원 모던은 절반 받는다",
+   "titles_norm": [
+    "아이오닉5전기차보조금내년상한낮추면5290만원모던은절반받는다"
+   ],
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1jS0NTX2pXZmNvQ1ZHX0xJcnhYbTlteDY3UEhTc0ItMkZ4U1d0dmYyVmlXOWlPQmxpNlFjdy1RNF8zMnlNQVNTSklvR3Bodm1QekVaVG80cXFxMHh5ZXlvQmhJbkZQUkZfMnJydHRTTkjSAXRBVV95cUxPRDd4OUhBMERQc0I5WFV3UGdkajNKSFBkenV2eGV2Z2cwRS1WamdQMk9LTmptNVFrenlRdG9qazlsY3o4YWYtLVluSEhlVk5ZTkFGaUpvbUJoM2FvMGlzdktTZEx0eDc2YUlGZVV4TG9lVUd6WQ?oc=5"
+  },
+  {
+   "first_seen": "2026-12-17T13:14:32.913458+00:00",
+   "group": "market",
+   "id": "593459daa292549180be8a2b05022588ae175bbf",
+   "outlets": [
+    "sateconomy.co.kr"
+   ],
+   "posted_at": null,
+   "press": "sateconomy.co.kr",
+   "published": "2026-12-17T13:14:00+00:00",
+   "source": "naver",
+   "status": "queued",
+   "title": "[단독] 북미 전기차 배터리 지각변동...日 파나소닉 한곳에 밀린 K배터리",
+   "titles_norm": [
+    "북미전기차배터리지각변동파나소닉한곳에밀린k배터리"
+   ],
+   "url": "https://sateconomy.co.kr/news/view/1065617798740156"
   }
  ],
  "version": 1
