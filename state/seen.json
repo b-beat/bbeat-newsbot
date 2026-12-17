@@ -11,7 +11,7 @@
   "2026-12-16T17:30",
   "2026-12-17T08:30"
  ],
- "saved_at": "2026-12-17T02:16:08.118475+00:00",
+ "saved_at": "2026-12-17T03:14:52.482315+00:00",
  "seen_urls": {
   "01809218b09609593d7f28fd1712faf08ade9777": "2026-12-16T14:48:44.117455+00:00",
   "02416683f2c5afe187218817656d65836cfd938b": "2026-12-11T08:02:27.178549+00:00",
@@ -34,7 +34,6 @@
   "0c12b5a2099a49a15c50b0423ec3e9b76ea2687e": "2026-12-15T09:31:18.774622+00:00",
   "0c86c106dd4abb50af0f06e343ce7a93117da557": "2026-12-15T01:37:46.457621+00:00",
   "0cff1e5057361415dbb319b5dd8e9dd64e2370e0": "2026-12-15T09:31:18.774622+00:00",
-  "0e8e63a9512ad48437442028a2cabc2c31d8715d": "2026-12-10T02:59:09.405547+00:00",
   "0e950dfe0de9e2855ac023c3a03e87070bd916b4": "2026-12-10T09:00:11.617689+00:00",
   "0f92dbf7dc903c3828b665144fca401783cbe5aa": "2026-12-16T09:32:18.086103+00:00",
   "1185d724f3b5973b80473b3753b142ac2ac2db73": "2026-12-12T00:03:47.051876+00:00",
@@ -57,7 +56,6 @@
   "194ce53b085d523ab28049cda29e126bce9e3f0c": "2026-12-14T02:03:54.792175+00:00",
   "198602b3063c8b17b492885623f306a2a2b9d6c1": "2026-12-16T08:32:07.478182+00:00",
   "19a37a7105d4d6d54f1bec1a49c2ea37ed6a157d": "2026-12-11T02:31:39.468450+00:00",
-  "1a9d5c88a7977173b280334f72296b2d8f3a73e3": "2026-12-10T02:29:04.387696+00:00",
   "1a9fd1600718574a87b4d79231f2d88a11a94786": "2026-12-15T04:08:18.133800+00:00",
   "1b15a062aee69ca60959163342a91c18335051a5": "2026-12-15T07:33:52.878659+00:00",
   "1b17b0de19f3e6cd55b25893819793a0ce2baaac": "2026-12-12T03:34:05.811254+00:00",
@@ -94,7 +92,6 @@
   "2ce46970197dd9a3f9d5fd0d02510d531a8eff91": "2026-12-13T19:27:19.242491+00:00",
   "2d085529d154eea8a37af71cf45483dd031d9df3": "2026-12-11T11:02:50.949359+00:00",
   "2d19b0923b98cc116df89dd9b60d78fce5b6330c": "2026-12-11T04:32:05.240280+00:00",
-  "2d726b33f9da4cb3a8a4b955f71012dbf47acf30": "2026-12-10T02:29:04.387696+00:00",
   "2dcce7c8ee8ec4a12b5d5d260d696c31a0f0d983": "2026-12-14T02:03:54.792175+00:00",
   "2e9a08b749af4c84acee2ac37e390473a2d76697": "2026-12-14T02:03:54.792175+00:00",
   "2ee384b08ef0b40d1cc706023a2a312ede76cf5c": "2026-12-11T04:01:53.355606+00:00",
@@ -126,9 +123,11 @@
   "3cebf1e1beea0b10ef60aed1fee20ede70e2b0b1": "2026-12-16T14:48:44.117455+00:00",
   "3d15a7bbf170c17cd4065980b729916c55322d4c": "2026-12-14T02:03:54.792175+00:00",
   "3e1cb5d33d6f10a3b41c82ca9bce1a14e1644df4": "2026-12-15T14:55:57.419998+00:00",
+  "3e427c99e2ece6688d1c782b6fccbb57809d9852": "2026-12-17T03:14:52.482315+00:00",
   "3e4754be140a7cebc6caea7a9d362f1153c68d57": "2026-12-15T07:33:52.878659+00:00",
   "3ebd1cc002d4d25e8080106c7cad18644ac54ee3": "2026-12-16T07:31:56.826463+00:00",
   "409f72f6304b8da3d6ba111867c40312965e5732": "2026-12-11T08:02:27.178549+00:00",
+  "4120cfdadc13a6378f6435df5d4d935cf999015c": "2026-12-17T03:14:52.482315+00:00",
   "422cf295212dbde5a6db269c233b5f33d4c65c48": "2026-12-12T07:04:33.183853+00:00",
   "4339d9ac19db64354f67eab6962d83cde8ffbfe8": "2026-12-14T02:33:57.300380+00:00",
   "435cfabd260b147d2d84affa587da6f7f59071ff": "2026-12-15T22:26:09.877754+00:00",
@@ -200,7 +199,6 @@
   "70dc19e929d226dd20bc5e9eea7cd17df7d9500f": "2026-12-14T09:04:55.060444+00:00",
   "71e9c5af6e23c2fd4cd46d3121931993d67fcbda": "2026-12-12T03:04:01.722147+00:00",
   "72214ed256d5cc9c5279241bd154ae0b28e0958a": "2026-12-11T09:32:40.462744+00:00",
-  "72cc0a6394728a0a06661cdca39545227cf3f95e": "2026-12-10T02:59:09.405547+00:00",
   "72f0600cac6d772600a25fc811d5b79e0eda5581": "2026-12-16T07:31:56.826463+00:00",
   "7319564b0cfdd26da15bb7ab44b19266af96ffbe": "2026-12-12T02:03:53.214107+00:00",
   "734bd0ae24e66347d71e615970cdedf61cab6cd3": "2026-12-15T04:08:18.133800+00:00",
@@ -268,6 +266,7 @@
   "94c33e1879a37970a4ff97333d56e368bece4cd8": "2026-12-15T14:25:51.419472+00:00",
   "95d7ff04026debe9c4e520613a83ee88263a9ae4": "2026-12-15T05:22:55.365367+00:00",
   "964a857cc38a8880cdf318492c7732bc417d3340": "2026-12-14T07:04:31.835382+00:00",
+  "96fe33ef7e47308cf88212b8ab25c9d68d9df281": "2026-12-17T03:14:52.482315+00:00",
   "9817d0b47b4061af4319776641abbfc199c6d8b1": "2026-12-14T02:03:54.792175+00:00",
   "985a6228996c0ab9f8389710b40603beac7a5aa3": "2026-12-11T05:32:04.921609+00:00",
   "9900733c802b8fd296c36432dbe6f36bb1833999": "2026-12-14T02:03:54.792175+00:00",
@@ -282,12 +281,12 @@
   "9ce8b143d09ba2ec3bf14c01b691b32063ae9d03": "2026-12-14T04:04:08.374178+00:00",
   "9e91d4d995e9cb633aff1d55ad423717ccf8f4ce": "2026-12-10T05:59:33.533963+00:00",
   "9f8cfa7bc4315762dea777b5171f7c99a96e36a2": "2026-12-15T22:26:09.877754+00:00",
-  "a0b9c912b544f9679c88704d00cc99e871971a0f": "2026-12-10T02:59:09.405547+00:00",
   "a0b9f6447863dfbfe9704d40945ae7d9223a8120": "2026-12-11T10:32:50.652078+00:00",
   "a11a1af2a9fbb58aed321da2db782e793a55f8cc": "2026-12-16T03:09:09.099568+00:00",
   "a23c7632d3a93332af89ad4819210ba3512c9895": "2026-12-15T09:31:18.774622+00:00",
   "a29fa6bb86828f10d776601dd2b50a22ba958236": "2026-12-15T02:37:59.780306+00:00",
   "a2d5484aa4c224aed0a76ec23d2582d72a7d53ce": "2026-12-15T09:31:18.774622+00:00",
+  "a305b5e44d2fbd73609149e32430b28a7a605a50": "2026-12-17T03:14:52.482315+00:00",
   "a32eeaf0a4727c8bd63dcf0e86c3dc56043d767d": "2026-12-16T08:01:59.907363+00:00",
   "a40fbe55db1f15cf6e1261c2dcbc17a5fd4abd47": "2026-12-15T09:31:18.774622+00:00",
   "a449690200534e6c5c04d717479559e2af3071a0": "2026-12-15T09:31:18.774622+00:00",
@@ -448,80 +447,6 @@
   "ff6bb9f7b52f0c68e83b86ca2fa0a4eaaa0b1914": "2026-12-16T03:09:09.099568+00:00"
  },
  "stories": [
-  {
-   "first_seen": "2026-12-10T02:29:04.387696+00:00",
-   "group": "policy",
-   "id": "1a9d5c88a7977173b280334f72296b2d8f3a73e3",
-   "outlets": [
-    "경기일보"
-   ],
-   "posted_at": null,
-   "press": "경기일보",
-   "published": "2026-12-10T02:05:26+00:00",
-   "source": "google",
-   "status": "digested",
-   "title": "부천시, 전기차 보조금 국비 163억원 반납…시민 혜택 걷어찬 ‘안일한 행정’",
-   "titles_norm": [
-    "부천시전기차보조금국비163억원반납시민혜택걷어찬안일한행정"
-   ],
-   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE95NVhyTlUxUWdTdEtrYThTNmUtcnY1S2FkQUdNa0ZvNk9IYVllYWloLThROXctcjJjTlJPZ1djVVNSZVltbXMwcFFxdWNDN0FTLVJuZHQ1N181NGM?oc=5"
-  },
-  {
-   "first_seen": "2026-12-10T02:29:04.387696+00:00",
-   "group": "market",
-   "id": "2d726b33f9da4cb3a8a4b955f71012dbf47acf30",
-   "outlets": [
-    "job-post.co.kr",
-    "잡포스트"
-   ],
-   "posted_at": null,
-   "press": "job-post.co.kr",
-   "published": "2026-12-10T02:28:00+00:00",
-   "source": "naver",
-   "status": "digested",
-   "title": "LG에너지솔루션, 일본 전기차 배터리 영업·마케팅 신입 채용",
-   "titles_norm": [
-    "lg에너지솔루션일본전기차배터리영업마케팅신입채용"
-   ],
-   "url": "https://www.job-post.co.kr/news/articleView.html?idxno=244320"
-  },
-  {
-   "first_seen": "2026-12-10T02:59:09.405547+00:00",
-   "group": "market",
-   "id": "0e8e63a9512ad48437442028a2cabc2c31d8715d",
-   "outlets": [
-    "파이낸셜뉴스"
-   ],
-   "posted_at": null,
-   "press": "파이낸셜뉴스",
-   "published": "2026-12-10T02:33:00+00:00",
-   "source": "naver",
-   "status": "digested",
-   "title": "인도네시아 세 번째 전기차 배터리 공장 가동…중국 등서 6억7000만달러...",
-   "titles_norm": [
-    "인도네시아세번째전기차배터리공장가동중국등서6억7000만달러초기투자",
-    "인도네시아세번째전기차배터리공장가동중국등서6억7000만달러"
-   ],
-   "url": "https://www.fnnews.com/news/202612091528507938"
-  },
-  {
-   "first_seen": "2026-12-10T02:59:09.405547+00:00",
-   "group": "market",
-   "id": "72cc0a6394728a0a06661cdca39545227cf3f95e",
-   "outlets": [
-    "VOI.ID"
-   ],
-   "posted_at": null,
-   "press": "VOI.ID",
-   "published": "2026-12-10T02:42:40+00:00",
-   "source": "google",
-   "status": "digested",
-   "title": "프라보우 대통령, 카라와그 전기차 배터리 공장 시설 검토",
-   "titles_norm": [
-    "프라보우대통령카라와그전기차배터리공장시설검토"
-   ],
-   "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE8tSTdVbGtMN3FwSlVXWXRVa0NOT041Y3VnajNzVWxuSUJJU283VU0zbW9wa1JvS3l4cUR2QmxZMnJHZmJUcVRJ?oc=5"
-  },
   {
    "first_seen": "2026-12-10T03:59:24.250750+00:00",
    "group": "market",
@@ -1904,7 +1829,8 @@
     "글로벌뉴스통신GNA",
     "ksmnews.co.kr",
     "경상매일신문",
-    "디지털비즈온"
+    "디지털비즈온",
+    "워터저널"
    ],
    "posted_at": null,
    "press": "jejudomin.co.kr",
@@ -2775,6 +2701,60 @@
     "디월트네일러저진동멀티커터탭리스배터리신제품3종출시"
    ],
    "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE4zMlp1R0JMWmdWdXpFdjlhOWZHZ2hkbXJrbjJpOUFMdGcySVVqUzlBU1dYZ0MwakktUFlmTGdyS3ZYaWk3dXh5ZHdPVS1sdFJ2dld0amg2ZUtrOGdD?oc=5"
+  },
+  {
+   "first_seen": "2026-12-17T03:14:52.482315+00:00",
+   "group": "market",
+   "id": "96fe33ef7e47308cf88212b8ab25c9d68d9df281",
+   "outlets": [
+    "헤럴드경제"
+   ],
+   "posted_at": null,
+   "press": "헤럴드경제",
+   "published": "2026-12-16T06:02:27+00:00",
+   "source": "google",
+   "status": "queued",
+   "title": "새해 전기차 갈아타볼까…반값 국산차 ‘배터리 월세’ 따져보니 [Deep Spot]",
+   "titles_norm": [
+    "새해전기차갈아타볼까반값국산차배터리월세따져보니deepspot"
+   ],
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBzd25KallQVUxaMVBwZ3ZpNERad1EwaFF4MlFqa05scVNqN3BpTlJSbWFIMHVaVm9zbHc1ZExXUW5VU0tISThmRkVNcXRsajFqZ2o0NTd3?oc=5"
+  },
+  {
+   "first_seen": "2026-12-17T03:14:52.482315+00:00",
+   "group": "market",
+   "id": "a305b5e44d2fbd73609149e32430b28a7a605a50",
+   "outlets": [
+    "seouleconews.com"
+   ],
+   "posted_at": null,
+   "press": "seouleconews.com",
+   "published": "2026-12-17T02:34:00+00:00",
+   "source": "naver",
+   "status": "queued",
+   "title": "배터리 3사, 고육책...전기차 증설 대신 ESS·투자 효율화로 사업재편",
+   "titles_norm": [
+    "배터리3사고육책전기차증설대신ess투자효율화로사업재편"
+   ],
+   "url": "http://www.seouleconews.com/news/articleView.html?idxno=95724"
+  },
+  {
+   "first_seen": "2026-12-17T03:14:52.482315+00:00",
+   "group": "market",
+   "id": "3e427c99e2ece6688d1c782b6fccbb57809d9852",
+   "outlets": [
+    "디지털투데이"
+   ],
+   "posted_at": null,
+   "press": "디지털투데이",
+   "published": "2026-12-17T03:02:00+00:00",
+   "source": "google",
+   "status": "queued",
+   "title": "중고 전기차 구매 적기는?…겨울철 할인 매물 주목",
+   "titles_norm": [
+    "중고전기차구매적기는겨울철할인매물주목"
+   ],
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1lb1JxMFhoM1JCSDFnV1JPZF9UQml0eXFJVEpZVExzNVJFMWZGS2IzU0N2QzNab1BuUFNWbXJReXVJQUdpLVdvYWJEU2YzUEpJei1EMjM0YjMycXZCT21rbjYzalJfLW44aFNleTVmR3E4UWs?oc=5"
   }
  ],
  "version": 1
