@@ -1,6 +1,5 @@
 {
  "digest_sent": [
-  "2026-12-13T08:30",
   "2026-12-13T17:30",
   "2026-12-14T08:30",
   "2026-12-14T17:30",
@@ -9,9 +8,10 @@
   "2026-12-16T08:30",
   "2026-12-16T17:30",
   "2026-12-17T08:30",
-  "2026-12-17T17:30"
+  "2026-12-17T17:30",
+  "2026-12-18T08:30"
  ],
- "saved_at": "2026-12-17T23:16:57.041796+00:00",
+ "saved_at": "2026-12-17T23:47:17.696912+00:00",
  "seen_urls": {
   "004dba41b61e4420a258439283dcd6e158c08720": "2026-12-17T09:53:14.875545+00:00",
   "01809218b09609593d7f28fd1712faf08ade9777": "2026-12-16T14:48:44.117455+00:00",
@@ -212,6 +212,7 @@
   "70dc19e929d226dd20bc5e9eea7cd17df7d9500f": "2026-12-14T09:04:55.060444+00:00",
   "71e9c5af6e23c2fd4cd46d3121931993d67fcbda": "2026-12-12T03:04:01.722147+00:00",
   "72214ed256d5cc9c5279241bd154ae0b28e0958a": "2026-12-11T09:32:40.462744+00:00",
+  "72569f4aaeae2ba7043c5af4a9912a62ebf65dea": "2026-12-17T23:47:17.696912+00:00",
   "72f0600cac6d772600a25fc811d5b79e0eda5581": "2026-12-16T07:31:56.826463+00:00",
   "7319564b0cfdd26da15bb7ab44b19266af96ffbe": "2026-12-12T02:03:53.214107+00:00",
   "734bd0ae24e66347d71e615970cdedf61cab6cd3": "2026-12-15T04:08:18.133800+00:00",
@@ -258,6 +259,7 @@
   "851cb95e580db3358ded61e5326eaf6b7cbf3f9d": "2026-12-15T14:25:51.419472+00:00",
   "861d8c6796857835a920b07f730b20deaf079797": "2026-12-14T12:35:20.322681+00:00",
   "86a4ab8cc51515a1a5c859ffe1b93c1068e55729": "2026-12-15T14:55:57.419998+00:00",
+  "86df87f45a55c8d08bc310bea6d55f74c57dfbe5": "2026-12-17T23:47:17.696912+00:00",
   "86e32105d89c55b240af0645fd75c48a104986e8": "2026-12-15T01:07:44.021423+00:00",
   "881313d1b850da657c33c7c6d3d767262dad569e": "2026-12-14T07:34:36.988937+00:00",
   "887b229ec7253f5d8c47fed57aa2f6575286e7d1": "2026-12-15T00:37:38.155934+00:00",
@@ -384,6 +386,7 @@
   "d54509b52b6bf7946cdffc73157259edfb5907da": "2026-12-14T02:03:54.792175+00:00",
   "d556dddf74fd1ad0d25debed31ae6f0ff318edf5": "2026-12-15T23:56:14.149171+00:00",
   "d60a17e19a74b4790f328b2824246a30f8928c75": "2026-12-11T02:31:39.468450+00:00",
+  "d6f56b881de1749f274c25a83016547c892cda5b": "2026-12-17T23:47:17.696912+00:00",
   "d7870a7a7102a4a747f5fc7596c92ffd398248a8": "2026-12-15T05:22:55.365367+00:00",
   "d88c9d85f2d8b10bf9373c5a9a32ec14333efac0": "2026-12-17T08:22:49.792408+00:00",
   "d93ff19a1106dbe99b5571ec8410b966ec0b620a": "2026-12-11T01:31:32.248830+00:00",
@@ -2722,7 +2725,9 @@
     "getnews.co.kr",
     "피디언뉴스",
     "데일리비즈온",
-    "breaknews.com"
+    "breaknews.com",
+    "투데이에너지",
+    "todayenergy.kr"
    ],
    "posted_at": null,
    "press": "mdilbo.com",
@@ -2775,7 +2780,7 @@
    "press": "파이낸셜뉴스",
    "published": "2026-12-17T09:32:00+00:00",
    "source": "naver",
-   "status": "queued",
+   "status": "digested",
    "title": "韓부품 쓴 전기차, EU 보조금 제외 움직임… 국내 업체들 긴장",
    "titles_norm": [
     "부품쓴전기차eu보조금제외움직임국내업체들긴장"
@@ -2793,7 +2798,7 @@
    "press": "파이낸셜뉴스",
    "published": "2026-12-17T09:36:00+00:00",
    "source": "naver",
-   "status": "queued",
+   "status": "digested",
    "title": "전기차 보조금 대상 보안 평가기준 손질",
    "titles_norm": [
     "전기차보조금대상보안평가기준손질"
@@ -2811,7 +2816,7 @@
    "press": "래디언스리포트",
    "published": "2026-12-17T10:13:00+00:00",
    "source": "google",
-   "status": "queued",
+   "status": "digested",
    "title": "아이오닉5 전기차 보조금 내년 상한 낮추면 5,290만원 모던은 절반 받는다",
    "titles_norm": [
     "아이오닉5전기차보조금내년상한낮추면5290만원모던은절반받는다"
@@ -2829,7 +2834,7 @@
    "press": "sateconomy.co.kr",
    "published": "2026-12-17T13:14:00+00:00",
    "source": "naver",
-   "status": "queued",
+   "status": "digested",
    "title": "[단독] 북미 전기차 배터리 지각변동...日 파나소닉 한곳에 밀린 K배터리",
    "titles_norm": [
     "북미전기차배터리지각변동파나소닉한곳에밀린k배터리"
@@ -2847,7 +2852,7 @@
    "press": "오토트리뷴",
    "published": "2026-12-17T20:48:00+00:00",
    "source": "google",
-   "status": "queued",
+   "status": "digested",
    "title": "길이만 13.7m, 전기차급 배터리 탑재... 35억 원대 끝판왕 모터홈 ‘로키 LC029’",
    "titles_norm": [
     "길이만137m전기차급배터리탑재35억원대끝판왕모터홈로키lc029"
@@ -2865,12 +2870,30 @@
    "press": "오토트리뷴",
    "published": "2026-12-17T22:10:10+00:00",
    "source": "google",
-   "status": "queued",
+   "status": "digested",
    "title": "전기차 배터리 방전되면 어쩌나… 스코다 페아크 손잡이에 ‘점 세 개’ 새긴 이유",
    "titles_norm": [
     "전기차배터리방전되면어쩌나스코다페아크손잡이에점세개새긴이유"
    ],
    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5DX1hFOEJORm1FOUFQdFhGaWtyclcwQ2JOZXdmZlc1S3lQRkNDMkpZbGtraFhTandybXRidGNPVFd2UzJuQnNlRnFVVnVaVnNVM0NQUklrbDcyVDVySjRraWw4dFJ2QWIyak1xY1B5TUk?oc=5"
+  },
+  {
+   "first_seen": "2026-12-17T23:47:17.696912+00:00",
+   "group": "policy",
+   "id": "72569f4aaeae2ba7043c5af4a9912a62ebf65dea",
+   "outlets": [
+    "시민행정신문"
+   ],
+   "posted_at": null,
+   "press": "시민행정신문",
+   "published": "2026-12-17T23:10:25+00:00",
+   "source": "google",
+   "status": "digested",
+   "title": "강릉시, 올해 수소전기차 보조금 55대 조기 소진…수소전기차 보급 속도 낸다",
+   "titles_norm": [
+    "강릉시올해수소전기차보조금55대조기소진수소전기차보급속도낸다"
+   ],
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE54bjlSdXYzSEI2cEJmWDJBalAxUHlEZFBMeUUxLUtWckRsN0NpNm03Sklfd190Qjl4amlXc2tteHpZQjZjUWx4blpoWkNYc21KZWgtTVdYMWwzOEFtMFloZjU5QWp4QzRTVG1ySk1B?oc=5"
   }
  ],
  "version": 1
