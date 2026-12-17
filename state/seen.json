@@ -11,7 +11,7 @@
   "2026-12-16T17:30",
   "2026-12-17T08:30"
  ],
- "saved_at": "2026-12-17T06:52:25.714272+00:00",
+ "saved_at": "2026-12-17T07:22:29.825275+00:00",
  "seen_urls": {
   "01809218b09609593d7f28fd1712faf08ade9777": "2026-12-16T14:48:44.117455+00:00",
   "02416683f2c5afe187218817656d65836cfd938b": "2026-12-11T08:02:27.178549+00:00",
@@ -263,6 +263,7 @@
   "94aeb8ac1f13e902353ac5874258fff1daad5c80": "2026-12-15T02:37:59.780306+00:00",
   "94c33e1879a37970a4ff97333d56e368bece4cd8": "2026-12-15T14:25:51.419472+00:00",
   "95d7ff04026debe9c4e520613a83ee88263a9ae4": "2026-12-15T05:22:55.365367+00:00",
+  "95d8dc9fd71ca4977905b36a01580bfe1c1706c7": "2026-12-17T07:22:29.825275+00:00",
   "964a857cc38a8880cdf318492c7732bc417d3340": "2026-12-14T07:04:31.835382+00:00",
   "96fe33ef7e47308cf88212b8ab25c9d68d9df281": "2026-12-17T03:14:52.482315+00:00",
   "9817d0b47b4061af4319776641abbfc199c6d8b1": "2026-12-14T02:03:54.792175+00:00",
@@ -300,7 +301,6 @@
   "acaeeae43224e921b1ec76de22b22c4a026f40bc": "2026-12-11T02:31:39.468450+00:00",
   "acd15bf54e7a1c2a4553f7391f4e7b3b95f9b317": "2026-12-13T04:06:20.887640+00:00",
   "acf40da22b0e5bc2c3b09805d74128fa5335761c": "2026-12-14T11:35:10.258363+00:00",
-  "addaa2f0014bb13d3349192a040208ea25f38ec6": "2026-12-10T06:59:39.573574+00:00",
   "ae22ba485cc5482af4af7cb41707267e2631562f": "2026-12-11T22:03:25.357899+00:00",
   "ae38ba38fd4b7e6b41a0b316433c6c850408ee1b": "2026-12-15T14:25:51.419472+00:00",
   "afe06bee0bf54e9e656ed36d5a03ac78e2d4d7a3": "2026-12-15T01:37:46.457621+00:00",
@@ -384,7 +384,6 @@
   "e694eab35ee7c6393013b1b469f290feb35fb44d": "2026-12-15T05:22:55.365367+00:00",
   "e6b9c840c95626a75ec3b1bcf2d3dad602dc7adb": "2026-12-16T07:31:56.826463+00:00",
   "e70cdb0233cac6797a6a09271d443a776968a121": "2026-12-15T02:37:59.780306+00:00",
-  "e72a7dd82405f11bd78cd60b41542a86df4eef0d": "2026-12-10T06:59:39.573574+00:00",
   "e73af863f1a0db03314b2edc1404cf8d1594e8f2": "2026-12-15T07:33:52.878659+00:00",
   "e8d25f4f471354dbb6cd8869caca6e0e0489a3f7": "2026-12-11T06:02:10.605669+00:00",
   "e98cef7b54f27c79f5e8907fd90aa7eac7135200": "2026-12-15T08:01:06.042184+00:00",
@@ -436,24 +435,6 @@
   "ff6bb9f7b52f0c68e83b86ca2fa0a4eaaa0b1914": "2026-12-16T03:09:09.099568+00:00"
  },
  "stories": [
-  {
-   "first_seen": "2026-12-10T06:59:39.573574+00:00",
-   "group": "market",
-   "id": "e72a7dd82405f11bd78cd60b41542a86df4eef0d",
-   "outlets": [
-    "Highmotor"
-   ],
-   "posted_at": null,
-   "press": "Highmotor",
-   "published": "2026-12-09T07:42:38+00:00",
-   "source": "google",
-   "status": "digested",
-   "title": "2026년 전기차의 신뢰성 데이터 읽는 법: 실제 고장, 배터리 이력, 그리고 현재 연구의 한계",
-   "titles_norm": [
-    "2026년전기차의신뢰성데이터읽는법실제고장배터리이력그리고현재연구의한계"
-   ],
-   "url": "https://news.google.com/rss/articles/CBMiygJBVV95cUxNMTJrMWQ0TE14Z2xYRE9fZ0NsMEJmbFpoNUw3TnJhcl9GWjhBY2hxeW12VHpxYVdMUEp2NnRjUm03cEVCdkxhWnB5cFNlWWhWZ3NzakhBMVgxQUY0akEtN0JWWmNrdnBZY1JnR1U5NVIyMzFxSjBUaTZpNFJ6ZXlVVzFlalVFTk1HVE9kcy1lZjdCRmt6N2dUZ3JvMEh0Zkt6ckZwSU9Jb3JBYlJMMzd3NWI4MTdiNVptX2FnY2xmNzlIalZPdDd5WUlKX25ValoyZlJKa1gwWVVfd3JVZUFZeVROeHFSTGFxY1JRUXdvLXo5R3ZZMVEyY1Nvd2puZ3V6SmN2RS1IM0hhNk1XVGlMRlhaZ19aaGQ4MEFDMkpNMzRPZG4yd2s5QnN1RHMzcDZTelBzS285ZXV2VHNXeWRqTzFVTURRNWNMdnc?oc=5"
-  },
   {
    "first_seen": "2026-12-10T08:30:11.704604+00:00",
    "group": "policy",
@@ -2743,6 +2724,24 @@
     "견고한접착과정밀탈착을동시에테사와트럼프전기차배터리위해접착과레이저기술결합"
    ],
    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBnSlVJWmppNjVRRV9faC1oSHNBakNMWWIzUkdkSFBuTDk0Vlctcm5pR0ktSi0taG8xMHIybTFhX2V6MFVhQTFOMVQweHhfV2FzWWtzUmhhMW1sby1Id2pRMw?oc=5"
+  },
+  {
+   "first_seen": "2026-12-17T07:22:29.825275+00:00",
+   "group": "safety",
+   "id": "95d8dc9fd71ca4977905b36a01580bfe1c1706c7",
+   "outlets": [
+    "e-science.co.kr"
+   ],
+   "posted_at": null,
+   "press": "e-science.co.kr",
+   "published": "2026-12-17T07:10:00+00:00",
+   "source": "naver",
+   "status": "queued",
+   "title": "계기판 고쳤더니 길을 잃어…BYD 전기차, 리콜이 끝이 아니었다",
+   "titles_norm": [
+    "계기판고쳤더니길을잃어byd전기차리콜이끝이아니었다"
+   ],
+   "url": "https://www.e-science.co.kr/news/articleView.html?idxno=142556"
   }
  ],
  "version": 1
