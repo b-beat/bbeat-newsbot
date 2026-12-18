@@ -11,9 +11,10 @@
   "2026-12-18T08:30",
   "2026-12-18T17:30"
  ],
- "saved_at": "2026-12-18T12:57:16.236080+00:00",
+ "saved_at": "2026-12-18T13:27:29.426565+00:00",
  "seen_urls": {
   "004dba41b61e4420a258439283dcd6e158c08720": "2026-12-17T09:53:14.875545+00:00",
+  "00e520122cb2657137d2518c56f362a92e7e9ae1": "2026-12-18T13:27:29.426565+00:00",
   "01809218b09609593d7f28fd1712faf08ade9777": "2026-12-16T14:48:44.117455+00:00",
   "02bda5717f26a8cbf093fee9f4f77e90538b1e9f": "2026-12-15T02:37:59.780306+00:00",
   "033ebcb7c9b4dd91ad1adcd9f0ddc25712930376": "2026-12-16T03:09:09.099568+00:00",
@@ -2885,6 +2886,24 @@
     "사용후배터리산업육성을위한법제도인프라구축방안발표"
    ],
    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOMXdFb2hMNWZzb3hfOFYtY2JpSUFpckNzVXFVT0RMNmlBM1FjVnNqOGZWSUgwMEhOWmJDRFVqT3p5SEd2Q2lVYkRhZ1VSQzh4dXgwdmxyOFJXY3JnVU05STNJR1dvdEFGRF9vejBISUFjREstWHNPSmxxS3l5R0JCSzBIWW0?oc=5"
+  },
+  {
+   "first_seen": "2026-12-18T13:27:29.426565+00:00",
+   "group": "market",
+   "id": "00e520122cb2657137d2518c56f362a92e7e9ae1",
+   "outlets": [
+    "enewstoday.co.kr"
+   ],
+   "posted_at": null,
+   "press": "enewstoday.co.kr",
+   "published": "2026-12-18T13:04:00+00:00",
+   "source": "naver",
+   "status": "queued",
+   "title": "TS, 나주서 '사용후 배터리' 신산업 기반 다지는 3자 협약 체결",
+   "titles_norm": [
+    "ts나주서사용후배터리신산업기반다지는3자협약체결"
+   ],
+   "url": "http://www.enewstoday.co.kr/news/articleView.html?idxno=2506250"
   }
  ],
  "version": 1
