@@ -11,7 +11,7 @@
   "2026-12-18T08:30",
   "2026-12-18T17:30"
  ],
- "saved_at": "2026-12-18T14:57:40.539796+00:00",
+ "saved_at": "2026-12-18T22:27:47.615058+00:00",
  "seen_urls": {
   "004dba41b61e4420a258439283dcd6e158c08720": "2026-12-17T09:53:14.875545+00:00",
   "00e520122cb2657137d2518c56f362a92e7e9ae1": "2026-12-18T13:27:29.426565+00:00",
@@ -32,7 +32,9 @@
   "0a1e4e7f2bf1bf3654cd4da500e6b1e3fe7c0b69": "2026-12-15T00:37:38.155934+00:00",
   "0a56e789c6b1aba7c5109c48a9f5196966b61916": "2026-12-15T10:31:20.858249+00:00",
   "0bf382c9fce756cf20542b6d3ac8aece6bb68ad9": "2026-12-12T00:03:47.051876+00:00",
+  "0c0e602f43a1e4d6392fb062f28e83b781c13dec": "2026-12-18T22:27:47.615058+00:00",
   "0c12b5a2099a49a15c50b0423ec3e9b76ea2687e": "2026-12-15T09:31:18.774622+00:00",
+  "0c1d2c3e41fd94b6fc281093dc65e5964037cc2b": "2026-12-18T22:27:47.615058+00:00",
   "0c86c106dd4abb50af0f06e343ce7a93117da557": "2026-12-15T01:37:46.457621+00:00",
   "0c9d3b4a1da34a17c2479aa4c7fa943952c11aca": "2026-12-18T08:48:46.774878+00:00",
   "0cff1e5057361415dbb319b5dd8e9dd64e2370e0": "2026-12-15T09:31:18.774622+00:00",
@@ -332,7 +334,6 @@
   "acd15bf54e7a1c2a4553f7391f4e7b3b95f9b317": "2026-12-13T04:06:20.887640+00:00",
   "acf40da22b0e5bc2c3b09805d74128fa5335761c": "2026-12-14T11:35:10.258363+00:00",
   "ad2c0ac9b9c243119106572fa54e32cd36c409b7": "2026-12-18T00:47:11.966781+00:00",
-  "ae22ba485cc5482af4af7cb41707267e2631562f": "2026-12-11T22:03:25.357899+00:00",
   "ae38ba38fd4b7e6b41a0b316433c6c850408ee1b": "2026-12-15T14:25:51.419472+00:00",
   "ae6ff73ba09509e7d13eb4ade188179357bcedbb": "2026-12-18T03:17:31.741450+00:00",
   "afe06bee0bf54e9e656ed36d5a03ac78e2d4d7a3": "2026-12-15T01:37:46.457621+00:00",
@@ -478,24 +479,6 @@
   "ff6bb9f7b52f0c68e83b86ca2fa0a4eaaa0b1914": "2026-12-16T03:09:09.099568+00:00"
  },
  "stories": [
-  {
-   "first_seen": "2026-12-11T22:03:25.357899+00:00",
-   "group": "market",
-   "id": "ae22ba485cc5482af4af7cb41707267e2631562f",
-   "outlets": [
-    "K-EnterTech Hub"
-   ],
-   "posted_at": null,
-   "press": "K-EnterTech Hub",
-   "published": "2026-12-11T16:39:42+00:00",
-   "source": "google",
-   "status": "digested",
-   "title": "디밀리언, 사용후 배터리 해체·셀 판정 로봇 'BATON'으로 CES 혁신상",
-   "titles_norm": [
-    "디밀리언사용후배터리해체셀판정로봇baton으로ces혁신상"
-   ],
-   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBEYzZObGU5Vng2VElGaHB0RVhuWVJLRHR3TS16ZmlzdE4ybHQ5dlJZZDZhY3VGcmpvbnc4Q3pjcjd6anNjYmpyUVlERzM5Y1U2VXpEWGpsSnVsT1I3X3c?oc=5"
-  },
   {
    "first_seen": "2026-12-11T23:33:34.132266+00:00",
    "group": "safety",
@@ -2496,7 +2479,8 @@
     "pinpointnews.co.kr",
     "핀포인트뉴스",
     "뉴스21 통신",
-    "메가경제"
+    "메가경제",
+    "데일리스포츠한국"
    ],
    "posted_at": null,
    "press": "mdilbo.com",
@@ -2925,6 +2909,24 @@
     "빈패스트필리핀에전기오토바이키넷출시배터리구독형7만7900페소"
    ],
    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE94WjBtWDdiNldJbFRXUkw5SjV2b1NYNjc3cXZybU9NTHhaRWZqVHpQb281OGd4Y2d3M1N3VEg1d2FWZ1RiT3NvbUlBUEFUQUR5VUVPZnNmdm5zbzhNWWVKMlh2Z0pQSTVId3RVUQ?oc=5"
+  },
+  {
+   "first_seen": "2026-12-18T22:27:47.615058+00:00",
+   "group": "policy",
+   "id": "0c1d2c3e41fd94b6fc281093dc65e5964037cc2b",
+   "outlets": [
+    "서울Pn"
+   ],
+   "posted_at": null,
+   "press": "서울Pn",
+   "published": "2026-12-18T10:47:02+00:00",
+   "source": "google",
+   "status": "queued",
+   "title": "프랑스 전기차 보조금 관련 이의제기 절차 등 향후 대응방안 논의",
+   "titles_norm": [
+    "프랑스전기차보조금관련이의제기절차등향후대응방안논의"
+   ],
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOQ3ozUTNHR3BWdkdQVGFGVUpCLWtDd3RTVktCNndmYkhxNTNua0QwbEtIZEtSSUpDLUNkaGJxeThoUFZoMzBUbXBnRkoxTU1yRW4tVXNWS3c0NGxMZ2JobHltbm5WWWhVOEY2NUJ1b1Z3LTJBNmVGclZaanVNZ19FZEthR04?oc=5"
   }
  ],
  "version": 1
