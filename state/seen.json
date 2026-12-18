@@ -11,7 +11,7 @@
   "2026-12-18T08:30",
   "2026-12-18T17:30"
  ],
- "saved_at": "2026-12-18T13:57:31.669906+00:00",
+ "saved_at": "2026-12-18T14:57:40.539796+00:00",
  "seen_urls": {
   "004dba41b61e4420a258439283dcd6e158c08720": "2026-12-17T09:53:14.875545+00:00",
   "00e520122cb2657137d2518c56f362a92e7e9ae1": "2026-12-18T13:27:29.426565+00:00",
@@ -273,6 +273,7 @@
   "8e1d5cf33806a9403c56e27d97e749762df0b464": "2026-12-14T02:33:57.300380+00:00",
   "8e367038cca2352480738a7cf5b165be82f0ec3b": "2026-12-12T22:35:36.204645+00:00",
   "8f59a3e808fbd01477558092433363f8e3458f29": "2026-12-12T07:34:34.045322+00:00",
+  "8f68b4e6b6dda7304a1e22f08ffa803230fbdfa8": "2026-12-18T14:57:40.539796+00:00",
   "8f92ef00aa2dcd8870655cac34beef0721eaaf56": "2026-12-14T09:04:55.060444+00:00",
   "8f9cbe5d01d61d18ad4d3ad0fc711097a44d154e": "2026-12-13T08:36:51.549495+00:00",
   "8fc81f5d3a32905eb3263ed4c7294b5fc205f739": "2026-12-14T02:03:54.792175+00:00",
@@ -2906,6 +2907,24 @@
     "ts나주서사용후배터리신산업기반다지는3자협약체결"
    ],
    "url": "http://www.enewstoday.co.kr/news/articleView.html?idxno=2506250"
+  },
+  {
+   "first_seen": "2026-12-18T14:57:40.539796+00:00",
+   "group": "core",
+   "id": "8f68b4e6b6dda7304a1e22f08ffa803230fbdfa8",
+   "outlets": [
+    "뉴스탭"
+   ],
+   "posted_at": "2026-12-18T14:57:40.539796+00:00",
+   "press": "뉴스탭",
+   "published": "2026-12-18T14:22:13+00:00",
+   "source": "google",
+   "status": "posted",
+   "title": "빈패스트, 필리핀에 전기 오토바이 ‘키넷’ 출시…배터리 구독형 7만7900페소",
+   "titles_norm": [
+    "빈패스트필리핀에전기오토바이키넷출시배터리구독형7만7900페소"
+   ],
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE94WjBtWDdiNldJbFRXUkw5SjV2b1NYNjc3cXZybU9NTHhaRWZqVHpQb281OGd4Y2d3M1N3VEg1d2FWZ1RiT3NvbUlBUEFUQUR5VUVPZnNmdm5zbzhNWWVKMlh2Z0pQSTVId3RVUQ?oc=5"
   }
  ],
  "version": 1
