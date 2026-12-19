@@ -11,7 +11,7 @@
   "2026-12-19T08:30",
   "2026-12-19T17:30"
  ],
- "saved_at": "2026-12-19T12:52:40.362784+00:00",
+ "saved_at": "2026-12-19T13:23:00.216884+00:00",
  "seen_urls": {
   "004dba41b61e4420a258439283dcd6e158c08720": "2026-12-17T09:53:14.875545+00:00",
   "00e520122cb2657137d2518c56f362a92e7e9ae1": "2026-12-18T13:27:29.426565+00:00",
@@ -58,6 +58,7 @@
   "16fce4ac83ee039d6a67b29ddbf18b0c2f5a4d73": "2026-12-15T05:53:03.668450+00:00",
   "17911e7c87123c912c0d0079ec070c38242c1fad": "2026-12-15T03:08:04.863586+00:00",
   "17ddcda313d0f7f3ffcd5175b1b8b189e635da7b": "2026-12-15T23:26:19.941348+00:00",
+  "181709a01337f8eb7c7ad505f5a2d4d09cffb557": "2026-12-19T13:23:00.216884+00:00",
   "18c161c463e52cef54b89eeabc90acbcbf81eed7": "2026-12-17T22:46:48.508935+00:00",
   "194ce53b085d523ab28049cda29e126bce9e3f0c": "2026-12-14T02:03:54.792175+00:00",
   "19735f926405560848d1362cd9ffbf112cea1444": "2026-12-18T07:48:22.354044+00:00",
@@ -2993,6 +2994,24 @@
     "배터리여권앞두고한eu협력공"
    ],
    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBhdEV6QlJXdHJaZ1hTa3ZDTlhKZ0djMjRieHlkOTdRVFo1OXNRWEx3Q0JhY0V4U1YtTHFhN3dMeFlPbEVSS2R6a2pSWDEyWVh1NnowdnRXYS1LYk41Q19taFNNZGxiU29L?oc=5"
+  },
+  {
+   "first_seen": "2026-12-19T13:23:00.216884+00:00",
+   "group": "policy",
+   "id": "181709a01337f8eb7c7ad505f5a2d4d09cffb557",
+   "outlets": [
+    "재경일보"
+   ],
+   "posted_at": null,
+   "press": "재경일보",
+   "published": "2026-12-19T13:03:43+00:00",
+   "source": "google",
+   "status": "queued",
+   "title": "2027년 전기차 보조금 지역별 차등…원전 포함 여부 쟁점",
+   "titles_norm": [
+    "2027년전기차보조금지역별차등원전포함여부쟁점"
+   ],
+   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBJU3djLVdfVXNyb1puQTZMbllJNzJRVjVTTWQ0TXo2aTNtUnNjbWdCX1N0aTVaWi1EQ3BDVi1qX3FuTDU4UENSbHVyQQ?oc=5"
   }
  ],
  "version": 1
