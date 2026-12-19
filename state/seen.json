@@ -11,7 +11,7 @@
   "2026-12-19T08:30",
   "2026-12-19T17:30"
  ],
- "saved_at": "2026-12-19T13:23:00.216884+00:00",
+ "saved_at": "2026-12-19T13:52:51.400134+00:00",
  "seen_urls": {
   "004dba41b61e4420a258439283dcd6e158c08720": "2026-12-17T09:53:14.875545+00:00",
   "00e520122cb2657137d2518c56f362a92e7e9ae1": "2026-12-18T13:27:29.426565+00:00",
@@ -339,7 +339,6 @@
   "ae38ba38fd4b7e6b41a0b316433c6c850408ee1b": "2026-12-15T14:25:51.419472+00:00",
   "ae6ff73ba09509e7d13eb4ade188179357bcedbb": "2026-12-18T03:17:31.741450+00:00",
   "afe06bee0bf54e9e656ed36d5a03ac78e2d4d7a3": "2026-12-15T01:37:46.457621+00:00",
-  "afeddecf37146f41bab349e084258f0d03a9cd0c": "2026-12-12T13:35:21.556951+00:00",
   "b02efd5d5263e6e627803d176355f8f02f3ec94c": "2026-12-14T05:34:20.231127+00:00",
   "b0736f59dabecd3540e651c9d89e2beb694d7bfe": "2026-12-15T09:31:18.774622+00:00",
   "b0c403aaf07f141df69d7e2006edc537ce6882d2": "2026-12-15T09:31:18.774622+00:00",
@@ -480,24 +479,6 @@
   "ff6bb9f7b52f0c68e83b86ca2fa0a4eaaa0b1914": "2026-12-16T03:09:09.099568+00:00"
  },
  "stories": [
-  {
-   "first_seen": "2026-12-12T13:35:21.556951+00:00",
-   "group": "market",
-   "id": "afeddecf37146f41bab349e084258f0d03a9cd0c",
-   "outlets": [
-    "데일리환경"
-   ],
-   "posted_at": null,
-   "press": "데일리환경",
-   "published": "2026-12-12T10:20:19+00:00",
-   "source": "google",
-   "status": "digested",
-   "title": "친환경 전기차 뒤 불편한 이면… 배터리의 시작과 끝",
-   "titles_norm": [
-    "친환경전기차뒤불편한이면배터리의시작과끝"
-   ],
-   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9MU1l0MElrTDYxZlJEWmp4eXd2TzMyeFV6a0Zpdmo1QnFCYy1SWVI1YTQtUGFQNk1iNFZuM09PZ2RNSEVCSHVUTmZKNllIM0puRDNBX2pqN3BRdmhoUTZHNEtScw?oc=5"
-  },
   {
    "first_seen": "2026-12-12T22:05:32.072775+00:00",
    "group": "policy",
