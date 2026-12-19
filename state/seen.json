@@ -11,7 +11,7 @@
   "2026-12-19T08:30",
   "2026-12-19T17:30"
  ],
- "saved_at": "2026-12-19T14:23:14.332761+00:00",
+ "saved_at": "2026-12-19T22:23:10.507810+00:00",
  "seen_urls": {
   "004dba41b61e4420a258439283dcd6e158c08720": "2026-12-17T09:53:14.875545+00:00",
   "00e520122cb2657137d2518c56f362a92e7e9ae1": "2026-12-18T13:27:29.426565+00:00",
@@ -76,6 +76,7 @@
   "215d513317487ab9579c31ffc4dcff9a28e3ab3f": "2026-12-17T22:46:48.508935+00:00",
   "22098c189ac87436bf7ad405b3b87a395db58509": "2026-12-15T04:08:18.133800+00:00",
   "220afe109f015165fc112c61c76ffb37acbb8147": "2026-12-15T08:01:06.042184+00:00",
+  "22754882411d1e9b49c529e388940a5f6c8aa9a5": "2026-12-19T22:23:10.507810+00:00",
   "230f8f6d74f9d3348e15d13da4fb8fbdf3e9dac2": "2026-12-15T23:26:19.941348+00:00",
   "233d83def9dea7fcfa3d1c9e2d75c938c9106214": "2026-12-17T06:22:28.952492+00:00",
   "23a120610b7aac44dc64048e1dac7ecb32a837ae": "2026-12-16T23:21:09.802755+00:00",
@@ -146,6 +147,7 @@
   "43edb1061dc8681f8d0b7895c18a0d420ded40bb": "2026-12-15T05:22:55.365367+00:00",
   "4410ac137019ab7b2542b6f9f573d385ba7b890f": "2026-12-13T03:36:13.111715+00:00",
   "441bec29594e0a95158309f10396ea73eea08ce7": "2026-12-18T08:48:46.774878+00:00",
+  "44381d0a8ea56a18548273450d46acef51a63b61": "2026-12-19T22:23:10.507810+00:00",
   "4479a82adc8ad1be54d3a2aae8198a4c74a2ec64": "2026-12-15T05:53:03.668450+00:00",
   "46663e5588b9d9ad395db4b07ff49fba10245062": "2026-12-14T08:34:48.277633+00:00",
   "467af1448d462a3e48fcfd1fd2c72fdf9fa424d9": "2026-12-14T02:03:54.792175+00:00",
@@ -165,6 +167,7 @@
   "4cd512682e6a292178325837265262cd626c4d6f": "2026-12-17T01:57:02.907051+00:00",
   "4df6a638794e9e1c8733c4bb079939079e57b49e": "2026-12-18T02:17:18.828316+00:00",
   "4f6aded21be7a75158f9058fec55b46cc5933ca5": "2026-12-15T02:37:59.780306+00:00",
+  "4fba5f7930d3199a97936260680bd5cb090f8d4f": "2026-12-19T22:23:10.507810+00:00",
   "4ff3646f8ac645653b3413c7e07aaa5d5cd2f2f9": "2026-12-18T12:57:16.236080+00:00",
   "50811626e6c524ded6ac3cee6fc95c1972dd168c": "2026-12-18T07:08:45.323994+00:00",
   "5119a83f7f6cb9b6410e0228f5132f66fdf3898c": "2026-12-15T14:25:51.419472+00:00",
@@ -196,6 +199,7 @@
   "601d89710883a37e50afdee4d4b9246d8af3453c": "2026-12-15T07:33:52.878659+00:00",
   "60c43470d8207947cb63caefd9c48abd5490ba84": "2026-12-17T06:22:28.952492+00:00",
   "61699fc1bd0957d645625df282e736e4c0f864e4": "2026-12-17T06:52:25.714272+00:00",
+  "61b6137a5b59cec2431a4f67d110dfd48d1eb3c1": "2026-12-19T22:23:10.507810+00:00",
   "623c7a931c2349b7515d3e552e80774cfb17fad7": "2026-12-15T04:08:18.133800+00:00",
   "650c83de635e337e6bf308a356f0d85937578e71": "2026-12-16T00:56:30.328174+00:00",
   "651bd2be7f3ab2e8a61f32242a2a06a6f0c5c364": "2026-12-19T10:37:01.844059+00:00",
@@ -208,7 +212,6 @@
   "6a84b2ea9b08d98db7a702d21b5c7cc8873cad0e": "2026-12-18T06:18:03.464817+00:00",
   "6b3390c78fa48759c38073b9f1e5a45cf46069d4": "2026-12-14T22:05:39.703210+00:00",
   "6c4de12972dddf2d7b1bd373cf1fab9683bff4d6": "2026-12-15T07:33:52.878659+00:00",
-  "6e17e15ceb604db179d49b212f4d0e6695ebe062": "2026-12-12T22:05:32.072775+00:00",
   "6f268dcd74c9bc1ff9d42b68f24eb57af1227912": "2026-12-17T04:14:59.389453+00:00",
   "6f910f9a5ac10dbed072f01bd86abe86790cdd8a": "2026-12-15T07:33:52.878659+00:00",
   "7083d552913c9afcd7ec0b1deaa3bf68690a1ccc": "2026-12-15T02:08:01.666076+00:00",
@@ -227,7 +230,6 @@
   "75c0da56f5389c5bdc79154280e2fb592014d49c": "2026-12-17T22:46:48.508935+00:00",
   "75cb1b6d5bcd3b622e84c2ba31c175ec9c027325": "2026-12-16T23:21:09.802755+00:00",
   "763140f7f1dc13dc8bd9d0159025b0319e34767a": "2026-12-15T14:55:57.419998+00:00",
-  "76765a92a0c743a1bea99dcc9feb3b273e62f644": "2026-12-12T22:05:32.072775+00:00",
   "76a1331785c9b3391208a70d5d9703819faae559": "2026-12-13T04:06:20.887640+00:00",
   "76e954bd18927d428f9d241e14f46b7f6d72dda9": "2026-12-15T07:33:52.878659+00:00",
   "77d88dff0b6c04fd48e2fe10d6ffe9d977f6bb41": "2026-12-13T02:36:03.502424+00:00",
@@ -306,6 +308,7 @@
   "9ceffb9f71f2dc017953505432f766ff2df574ea": "2026-12-18T00:47:11.966781+00:00",
   "9f8cfa7bc4315762dea777b5171f7c99a96e36a2": "2026-12-15T22:26:09.877754+00:00",
   "9fa6d34537bd34ff9c62c840575633c3b4ebbcc3": "2026-12-18T06:48:24.812907+00:00",
+  "9ff615eee23e527665c1e3b4b442ed1cb502e0a8": "2026-12-19T22:23:10.507810+00:00",
   "a02a78814a5699f3effb3ec958114c4d6299796a": "2026-12-18T06:48:24.812907+00:00",
   "a07f46b29c03f7dc5ddcfe2c524c43be699253d2": "2026-12-19T10:37:01.844059+00:00",
   "a11a1af2a9fbb58aed321da2db782e793a55f8cc": "2026-12-16T03:09:09.099568+00:00",
@@ -379,6 +382,7 @@
   "c970430900b36c192e9fa3f75493de52540dd1ef": "2026-12-18T03:17:31.741450+00:00",
   "c9fd902aac0ffab08905e9f4929e4c1b2e376b56": "2026-12-14T08:34:48.277633+00:00",
   "ca8915f1be707fe89a9ffa56299e329701858c1f": "2026-12-15T14:55:57.419998+00:00",
+  "cb49f2a4b36977c41f7e827e98b95dd40a692eeb": "2026-12-19T22:23:10.507810+00:00",
   "cb4b6a14a44a8628648e265a75a5d8c0df4d229c": "2026-12-16T07:31:56.826463+00:00",
   "cbb0d831dff6525be027b88b3e8bdcc7eebab287": "2026-12-15T08:01:06.042184+00:00",
   "cbf24931504a0bd67fda2037e3480916ceaa8ee6": "2026-12-19T03:58:38.331520+00:00",
@@ -446,6 +450,7 @@
   "ee1a749d48a1b550b304a4309c68d571536ccf94": "2026-12-17T12:44:28.163177+00:00",
   "eec69ac2aeac5a0608ed7ccb44fe41dcb24a60af": "2026-12-12T23:35:44.205436+00:00",
   "ef24ace43e9f64ec486b7baf5d9e69c33a1ddb88": "2026-12-15T07:33:52.878659+00:00",
+  "ef99ae8ddddca1076f0c3e17b7731fbec1250f53": "2026-12-19T22:23:10.507810+00:00",
   "ef9a29f79b65a50116946ed1260665ebdb5e4f70": "2026-12-19T08:36:41.308096+00:00",
   "efb6c5df39e8fcd58b1bb679885520e615ab7f4d": "2026-12-18T09:54:02.599766+00:00",
   "efee63570d157f0c294753cf4b4e593000987804": "2026-12-17T07:52:33.729518+00:00",
@@ -456,6 +461,7 @@
   "f44e54d67f717046cdee8587f5557a872036eeda": "2026-12-15T09:31:18.774622+00:00",
   "f4e1be21eaa678ff11d5c10cdd14ff12bb37f1ad": "2026-12-15T14:55:57.419998+00:00",
   "f5a30607d32a1b7acddcde33c11c9462f3fa8a8c": "2026-12-13T19:27:19.242491+00:00",
+  "f5bf76ac322e8810269c178adbc1bc1bad0b5e0d": "2026-12-19T22:23:10.507810+00:00",
   "f6997fecda498d90e1095f629b9a859818e4a346": "2026-12-14T05:04:21.775579+00:00",
   "f6bd33644e81e97824ae462c79e6c7fb1cb49d7a": "2026-12-15T02:37:59.780306+00:00",
   "f70f90ffbe976c6282bb58b81a14e082f6c05e18": "2026-12-18T07:48:22.354044+00:00",
@@ -480,44 +486,6 @@
   "ff6bb9f7b52f0c68e83b86ca2fa0a4eaaa0b1914": "2026-12-16T03:09:09.099568+00:00"
  },
  "stories": [
-  {
-   "first_seen": "2026-12-12T22:05:32.072775+00:00",
-   "group": "policy",
-   "id": "76765a92a0c743a1bea99dcc9feb3b273e62f644",
-   "outlets": [
-    "g-enews.com",
-    "글로벌이코노믹"
-   ],
-   "posted_at": null,
-   "press": "g-enews.com",
-   "published": "2026-12-12T18:40:00+00:00",
-   "source": "naver",
-   "status": "digested",
-   "title": "토요타, 유럽연합 전기차 보조금 빠지면 배출가스 벌금 1593억 원 위기",
-   "titles_norm": [
-    "토요타유럽연합전기차보조금빠지면배출가스벌금1593억원위기"
-   ],
-   "url": "https://www.g-enews.com/view.php?ud=2026121218273871922bd56fbc3c_1"
-  },
-  {
-   "first_seen": "2026-12-12T22:05:32.072775+00:00",
-   "group": "market",
-   "id": "6e17e15ceb604db179d49b212f4d0e6695ebe062",
-   "outlets": [
-    "SBS",
-    "SBS Biz"
-   ],
-   "posted_at": null,
-   "press": "SBS",
-   "published": "2026-12-12T21:00:00+00:00",
-   "source": "naver",
-   "status": "digested",
-   "title": "중고 전기차값 '뚝'…테슬라만 '귀한 몸'",
-   "titles_norm": [
-    "중고전기차값뚝테슬라만귀한몸"
-   ],
-   "url": "https://biz.sbs.co.kr/article_hub/20000352306?division=NAVER"
-  },
   {
    "first_seen": "2026-12-12T22:35:36.204645+00:00",
    "group": "market",
@@ -2373,7 +2341,8 @@
     "enewstoday.co.kr",
     "이뉴스투데이",
     "한국IT산업뉴스",
-    "한국공공정책신문"
+    "한국공공정책신문",
+    "shinailbo.co.kr"
    ],
    "posted_at": null,
    "press": "mdilbo.com",
@@ -3012,6 +2981,98 @@
     "김포시의회김재상의원전기차보조금52억원집행잔액원인점검어린이먹거리농작업안전도챙겨"
    ],
    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1nOWF5RXcwVFpvS1B0aksyZXBpTVB4MnEtdHpvQmVXcXFwQk9zVGJVeGxvektiRmFYZmVWRXI0dnVtOXZBTmJBSDJHX1AzcGc1eVZHVXF6aUxOdmw3WTdV?oc=5"
+  },
+  {
+   "first_seen": "2026-12-19T22:23:10.507810+00:00",
+   "group": "market",
+   "id": "61b6137a5b59cec2431a4f67d110dfd48d1eb3c1",
+   "outlets": [
+    "전자신문"
+   ],
+   "posted_at": null,
+   "press": "전자신문",
+   "published": "2026-12-19T18:47:11+00:00",
+   "source": "google",
+   "status": "queued",
+   "title": "[포토] 삼성SDI의 전기차 배터리 셀",
+   "titles_norm": [
+    "삼성sdi의전기차배터리셀"
+   ],
+   "url": "https://news.google.com/rss/articles/CBMi8gRBVV95cUxOMi12dlhUZVN1R2pBRUdXLU5ZaDJrQzlQTDFWdGF5ZE5RR1FacUYzZy1sY1daaEljNmJ3WTJ6U0djZ2phUjlsWVpaSXlfZUYwUmk2c2tQakJVaHhuVU1QR3BxQXpGOWdqZGxLRERYRTVMYmYtSGxrQTF1WVZPTFJ2eFNlMGRraFF6VlFjUEFYYmoyd3BkaEt5VE9mQkVlVV93N29uYTJMTE5TQlRGbmEtUG0tNHRoVlZRbnJFdGtQc3FueFdSenVaU2E3YURac1MzNkhnUXljT3F1aWlybVJGczJ6Ym14Qks5VTVURXpabGxLdnI4Wmk2YlFYMnNWUVZkNWdad1Y0QmNURFdFZzlnX0RKWHBweDhrNjd6ZkN4c0dJbi1GdUpyMTRXVG1TQzVTWlZrX0VZQm9QQVllWUFaZ0VoRkU3cE1uRklZbjJSbzlUNzU2bjFRUjhoYzk3aVhZRnJFYzVrTHctdm9HOHdlUUtyRXBvRkppSVBjTEI1dXhYTFZwT1ZRcTVDaEo3U1lpRFZzc3BOMVFzUm4ySTBiSUtmeWJsTER3RlduYkVFQU5GTGZkNDlSMjdzMVZKVi14N1R2em1wOW1hbENMVU52OFBDeVZIVG5nazUzdHlGQjVjNmhMeFBzbTNBWlFEODRmdnp6cWgyelVkMVlZcy1LeDdsV1lFbnBYWjlEcDE1MDM5OEtTNDVVeWo4NE8yZURENkRxQ1ktVExlMm9NLURZYUJ0b19OVFVHb2M4aHk5SEVPNG5fRUM5OUJLNkY3MTZ3YmY2TXU0OW12MWpxNGRwbXRjSng0a2ZlNGVvVkptTEhEZw?oc=5"
+  },
+  {
+   "first_seen": "2026-12-19T22:23:10.507810+00:00",
+   "group": "safety",
+   "id": "ef99ae8ddddca1076f0c3e17b7731fbec1250f53",
+   "outlets": [
+    "전자신문"
+   ],
+   "posted_at": null,
+   "press": "전자신문",
+   "published": "2026-12-19T19:15:57+00:00",
+   "source": "google",
+   "status": "queued",
+   "title": "[포토] 전기차 화재 대응",
+   "titles_norm": [
+    "전기차화재대응"
+   ],
+   "url": "https://news.google.com/rss/articles/CBMizwRBVV95cUxNMUdqWUdDT0NaUDFaQ19Ldlotb2FvcGJwNjdKcGFUdGRJUUhscV9pVlkyWUdpOTNxNVVwRDZuM0luWVBaMFl1RDVJN1pxaEFYQ3JmMXc3R2JxaHZnbUFNNGZHdUxHZmRsbmlPVllmTTlvenFtOFBISWxKLVRuQ3kxWWEzQkNOUFdPMnE5QTBvWklWcU03d1puWFBCQUtoTW4weWlhb05iWWstX2ZFeUktRmpLVmxXQklSRFBTT2hSSDRQdEFnWENZazNoTnNNd09CaEh6UVZuMTJaMEhBdFRtMUJ0OERReHRwVXlmdWxad3BxTUJRMExDZjA3bmpXaHlVR2NnQWdMSnY1Z2g1bGlNVDlKRjBpSHM3OHV2cmxSTS1FSkdaWHJhdVJ5Y0Q0ZmV4N2ZBYTlhZVA2aWEtWUlnZm5JSzZmc21HczlXalQySTFERHBCekxHeDNxLUxxU0RLcm1mU1pEazlhSTZrVlNvajhrQTlyblFROHJua1ctN0pvb2JvZmFtV2R6UXlzRGh3ZG9KQUlZQWl1MnRueVlWeXlET2R4WkRmZzl3N2NBeFlDRHRKN05GTmFPSnFlZFdMNEVOWDRERjVUN1NfQ2xHckZlZW5FSkcyMnRiU1pkdE1uNFRSclBmcXc5eEpaU2lIRldMZ3ZOQ0U5aEJTVlJoS3F1bTJkbHpLSFMxRVB1S3FsY0xyS3JoUElSeEkybXd2N1R6WUxwVEYzbzVZYmZwYlZqcFlDLXBzVDFNeVZ0TEN2czcxN0JDRGZOMEV4Y2M?oc=5"
+  },
+  {
+   "first_seen": "2026-12-19T22:23:10.507810+00:00",
+   "group": "market",
+   "id": "4fba5f7930d3199a97936260680bd5cb090f8d4f",
+   "outlets": [
+    "YTN"
+   ],
+   "posted_at": null,
+   "press": "YTN",
+   "published": "2026-12-19T19:53:00+00:00",
+   "source": "naver",
+   "status": "queued",
+   "title": "전기차 사용후 배터리, 농가·가정 에너지 저장고로",
+   "titles_norm": [
+    "전기차사용후배터리농가가정에너지저장고로"
+   ],
+   "url": "https://www.ytn.co.kr/_ln/0115_202612200453416391"
+  },
+  {
+   "first_seen": "2026-12-19T22:23:10.507810+00:00",
+   "group": "policy",
+   "id": "22754882411d1e9b49c529e388940a5f6c8aa9a5",
+   "outlets": [
+    "글로벌이코노믹",
+    "g-enews.com"
+   ],
+   "posted_at": null,
+   "press": "g-enews.com",
+   "published": "2026-12-19T20:36:00+00:00",
+   "source": "naver",
+   "status": "queued",
+   "title": "EU 전기차 보조금 ‘韓·日 부품 배제’ 충돌… 보호무역과 공급망 사이...",
+   "titles_norm": [
+    "eu전기차보조금부품배제충돌보호무역과공급망사이교착",
+    "eu전기차보조금부품배제충돌보호무역과공급망사이"
+   ],
+   "url": "https://www.g-enews.com/view.php?ud=2026121917084889360c8c1c064d_1"
+  },
+  {
+   "first_seen": "2026-12-19T22:23:10.507810+00:00",
+   "group": "policy",
+   "id": "cb49f2a4b36977c41f7e827e98b95dd40a692eeb",
+   "outlets": [
+    "재경일보"
+   ],
+   "posted_at": null,
+   "press": "재경일보",
+   "published": "2026-12-19T22:00:00+00:00",
+   "source": "google",
+   "status": "queued",
+   "title": "[아침 경제 브리핑] 12월 20일…초과세수 기금화·은행 부실·전기차 보조금 外",
+   "titles_norm": [
+    "아침경제브리핑12월20일초과세수기금화은행부실전기차보조금"
+   ],
+   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBBVENxbVFsYTFyRWlEZXk1MW81eWZnWV82T2RYZ2RSNVI2RTY2X3A5VFE0Ul9WdzNDQnI5aVUxTEc2ZW1Sdk1FcXNCMA?oc=5"
   }
  ],
  "version": 1
