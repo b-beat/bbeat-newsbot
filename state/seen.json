@@ -11,7 +11,7 @@
   "2026-12-19T08:30",
   "2026-12-19T17:30"
  ],
- "saved_at": "2026-12-19T13:52:51.400134+00:00",
+ "saved_at": "2026-12-19T14:23:14.332761+00:00",
  "seen_urls": {
   "004dba41b61e4420a258439283dcd6e158c08720": "2026-12-17T09:53:14.875545+00:00",
   "00e520122cb2657137d2518c56f362a92e7e9ae1": "2026-12-18T13:27:29.426565+00:00",
@@ -416,6 +416,7 @@
   "dbaf6346a07e20a33fc924eb0973ba3ad79c4b24": "2026-12-18T07:48:22.354044+00:00",
   "dbd781f5c301852d5017800a8ba3e2b1fffa7fb1": "2026-12-15T14:25:51.419472+00:00",
   "dc73c7d476a074d012d6f40a0cb5eadb86ac8bb0": "2026-12-15T10:31:20.858249+00:00",
+  "dc8dd3852ae23d2a6e552b1712622cffca117db6": "2026-12-19T14:23:14.332761+00:00",
   "dccfa4cec58a8afaf177346dc8e4c9e867884510": "2026-12-14T02:03:54.792175+00:00",
   "dcf547b2e7c31c73f63a22515273d496d5f1f7a2": "2026-12-15T05:22:55.365367+00:00",
   "dfdcf52bcc034921ba94ae2097d115f6ec898c09": "2026-12-14T08:04:48.619588+00:00",
@@ -2993,6 +2994,24 @@
     "2027년전기차보조금지역별차등원전포함여부쟁점"
    ],
    "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBJU3djLVdfVXNyb1puQTZMbllJNzJRVjVTTWQ0TXo2aTNtUnNjbWdCX1N0aTVaWi1EQ3BDVi1qX3FuTDU4UENSbHVyQQ?oc=5"
+  },
+  {
+   "first_seen": "2026-12-19T14:23:14.332761+00:00",
+   "group": "policy",
+   "id": "dc8dd3852ae23d2a6e552b1712622cffca117db6",
+   "outlets": [
+    "자치의정브리핑"
+   ],
+   "posted_at": null,
+   "press": "자치의정브리핑",
+   "published": "2026-12-19T14:00:18+00:00",
+   "source": "google",
+   "status": "queued",
+   "title": "김포시의회 김재상 의원, 전기차 보조금 52억 원 집행잔액 원인 점검…어린이 먹거리·농작업 안전도 챙겨",
+   "titles_norm": [
+    "김포시의회김재상의원전기차보조금52억원집행잔액원인점검어린이먹거리농작업안전도챙겨"
+   ],
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1nOWF5RXcwVFpvS1B0aksyZXBpTVB4MnEtdHpvQmVXcXFwQk9zVGJVeGxvektiRmFYZmVWRXI0dnVtOXZBTmJBSDJHX1AzcGc1eVZHVXF6aUxOdmw3WTdV?oc=5"
   }
  ],
  "version": 1
