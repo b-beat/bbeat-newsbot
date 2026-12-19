@@ -11,7 +11,7 @@
   "2026-12-19T08:30",
   "2026-12-19T17:30"
  ],
- "saved_at": "2026-12-19T09:37:07.463241+00:00",
+ "saved_at": "2026-12-19T10:06:54.460312+00:00",
  "seen_urls": {
   "004dba41b61e4420a258439283dcd6e158c08720": "2026-12-17T09:53:14.875545+00:00",
   "00e520122cb2657137d2518c56f362a92e7e9ae1": "2026-12-18T13:27:29.426565+00:00",
@@ -34,6 +34,7 @@
   "0c0e602f43a1e4d6392fb062f28e83b781c13dec": "2026-12-18T22:27:47.615058+00:00",
   "0c12b5a2099a49a15c50b0423ec3e9b76ea2687e": "2026-12-15T09:31:18.774622+00:00",
   "0c1d2c3e41fd94b6fc281093dc65e5964037cc2b": "2026-12-18T22:27:47.615058+00:00",
+  "0c521825200b6dfbaebc65f466a39d5ccf41a7fc": "2026-12-19T10:06:54.460312+00:00",
   "0c86c106dd4abb50af0f06e343ce7a93117da557": "2026-12-15T01:37:46.457621+00:00",
   "0c9d3b4a1da34a17c2479aa4c7fa943952c11aca": "2026-12-18T08:48:46.774878+00:00",
   "0cff1e5057361415dbb319b5dd8e9dd64e2370e0": "2026-12-15T09:31:18.774622+00:00",
@@ -2966,6 +2967,24 @@
     "원전도무탄소라던정부전기차보조금우대선쏙뺐다"
    ],
    "url": "https://www.mk.co.kr/article/12238413"
+  },
+  {
+   "first_seen": "2026-12-19T10:06:54.460312+00:00",
+   "group": "policy",
+   "id": "0c521825200b6dfbaebc65f466a39d5ccf41a7fc",
+   "outlets": [
+    "이투데이"
+   ],
+   "posted_at": null,
+   "press": "이투데이",
+   "published": "2026-12-19T06:35:00+00:00",
+   "source": "google",
+   "status": "queued",
+   "title": "‘배터리 여권’ 앞두고 한·EU 협력…공",
+   "titles_norm": [
+    "배터리여권앞두고한eu협력공"
+   ],
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBhdEV6QlJXdHJaZ1hTa3ZDTlhKZ0djMjRieHlkOTdRVFo1OXNRWEx3Q0JhY0V4U1YtTHFhN3dMeFlPbEVSS2R6a2pSWDEyWVh1NnowdnRXYS1LYk41Q19taFNNZGxiU29L?oc=5"
   }
  ],
  "version": 1
