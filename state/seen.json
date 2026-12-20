@@ -11,7 +11,7 @@
   "2026-12-20T08:30",
   "2026-12-20T17:30"
  ],
- "saved_at": "2026-12-20T13:56:11.793278+00:00",
+ "saved_at": "2026-12-20T17:42:17.001932+00:00",
  "seen_urls": {
   "004dba41b61e4420a258439283dcd6e158c08720": "2026-12-17T09:53:14.875545+00:00",
   "00e520122cb2657137d2518c56f362a92e7e9ae1": "2026-12-18T13:27:29.426565+00:00",
@@ -70,6 +70,7 @@
   "1bd35abf2b7c1c01eea6632a278942099a5750b5": "2026-12-15T09:31:18.774622+00:00",
   "1c4355e3db48f6c8f0b7c4bd6dd7cc8c22eb393f": "2026-12-18T02:47:22.732198+00:00",
   "1d9c0937a44f78a904f5345860edab32c83aac49": "2026-12-19T05:01:50.707547+00:00",
+  "1e498e00b8eae731146d9c3d36dbb271a6aa0020": "2026-12-20T17:42:17.001932+00:00",
   "1f4558155a167ac97a4ab97172926a7045a16331": "2026-12-15T01:37:46.457621+00:00",
   "1fa4e8daeb1de70eb1da20f23bd65cf4335b356b": "2026-12-14T02:33:57.300380+00:00",
   "1fbf2dda3da3a87ca779dd22f1c5fd5f62a710e7": "2026-12-18T05:17:51.535883+00:00",
@@ -210,6 +211,7 @@
   "6a84b2ea9b08d98db7a702d21b5c7cc8873cad0e": "2026-12-18T06:18:03.464817+00:00",
   "6b3390c78fa48759c38073b9f1e5a45cf46069d4": "2026-12-14T22:05:39.703210+00:00",
   "6c4de12972dddf2d7b1bd373cf1fab9683bff4d6": "2026-12-15T07:33:52.878659+00:00",
+  "6cb33b56d4db07ca905c87f3684d3351917c13a2": "2026-12-20T17:42:17.001932+00:00",
   "6f268dcd74c9bc1ff9d42b68f24eb57af1227912": "2026-12-17T04:14:59.389453+00:00",
   "6f910f9a5ac10dbed072f01bd86abe86790cdd8a": "2026-12-15T07:33:52.878659+00:00",
   "6fa1d32b694a2f9c0f7a8931d9ee872de57be62d": "2026-12-20T04:54:27.572280+00:00",
@@ -2368,7 +2370,8 @@
     "the-biz.co.kr",
     "이코노믹포스트",
     "cstimes.com",
-    "컨슈머타임스"
+    "컨슈머타임스",
+    "나주투데이"
    ],
    "posted_at": null,
    "press": "ikld.kr",
@@ -2381,7 +2384,8 @@
     "ts사용후배터리자원화나선다안전관리강화미래산업육성",
     "한국교통안전공단전남광주특별시나주시사용후배터리종합안전관리상호협력업무협약체결",
     "교통안전공단전남광주통합특별시나주시와사용후배터리안전관리",
-    "교통안전공단전남광주통합특별시나주시와사용후배터리안전관리협약"
+    "교통안전공단전남광주통합특별시나주시와사용후배터리안전관리협약",
+    "ts전남광주나주시사용후배터리안전관리육성맞손"
    ],
    "url": "http://www.ikld.kr/news/articleView.html?idxno=346127"
   },
@@ -3044,6 +3048,24 @@
     "2026대한민국esg친환경대전이21일서울강남구코엑스에서열렸다참관객이토트의피지컬ai기반전기차폐배터리해체공정자동화솔루션을살펴보고있다이동근기자fotoetnewscom"
    ],
    "url": "https://news.google.com/rss/articles/CBMi3AtBVV95cUxQUjN6UFF1SHFocHU2WXBLUTlYVTRwOXdFUEpzMDBxdzNEMV9xOC16SUpQbXpTNXFpR3B3bkswYk00bzhfOWc4VlFhVVQ0amF4RHl3ZVRjWkhldXhxX0ZqZE5BY2RyWDhEbDhWSHNhck5qRlFzRmNGY2FMQnRLeTR3Y1NsUmF1cVk5Si1DSUtaTVA4Y2gxX2RFUXUxU3psZk9tZ2FyWVhKZENTSUZzbnJ5UXJfX0JUUXI3UUFLVTdZZHhDcGhKVU83WTBhSDhrbkpVYWZQWXBZMkpxektNX2VMTE5FTXhrQlMwdjJUSU5jeE5FYzVqczJYVTZsWmYzLVowYWhkT1MwNk96YVAtZVVhX004TkJGaE02dTZaOC1neldnaVNHZnlQY19FMFFFUnRCdGIzS1g3TUlsam9TSlNxeWt6MF8tR0VIdWwxSFgzT0tOQjdiVlc1SGVNcHVDb0g5M1IxUXhScTZnLVF4elJaSGhsbGwwZDZweGVOOGxLX3ZQTTlRUGVkWm9RMmowYmZrTzdyb0hGcmFXNHdMV0g4eS1UYjlVMF9sbVhubnc5T1RmVXhmdUktRG5acTBVLW9FLTJRaVhhTlJIYzhCOXNwVFh5U1FHbTl6NllocEhrN0MyU0dtdkppN2V3S2V6WnA4c2l6TlVZcWY2VVQ2NUdrM1pMWXNKYWN6d3dnNlVUQ0RGOHBsc1hWYVBOZXRmZHEzOThuX0RWeEJBTEhRYnYtZnk4aDBkY3FvekxXaThtSm9ZMmVvU3oyZEpsTDY4V1lGTElZUW0xUnlBbUJGS3lCNDZ5OTRHZjdiQkRDNEIyQW5CSWFWa0pMbmprb3drQm54eHNpQmxQbXZjQ001OTFXc3JrRXhHdDBHUERsOTh5OTF6OUtSN1JhX3lLRUxwNkIzZFRGcHo0cmktUXpXMldRZGNLc1JtaG5MOFZwUkNjc1h5anJOVFM3cHNabzhGTFR4Nzl6SGdfRi1PNEQzYjRiUDZzb0lGZ25uX2t5MFhxcmVUTVpPa19CUGdEM1h0a0s4Z3dIQXdLOFFYTUFpXzNjTWFuOU5sLUdGazM0OW0zbDN6WXNWOHhTZlItVHRDWmUtbEdDaWt5UGF0aXM1VFg0UUZYcUotWXF4RmtPN2hkY0VfSmp2TFMtTUd4SnFJM0I2TDZMWTRNT0VWVncyNGdPUmdXaXE3RlBBZ1NVLTZyMnhTRV9MNVQwQ0gyMzFyUXdqSEJORGZMOWN6T0tmQVAza1ptZUNZYUhabnNfYm9LWEFVcm00ZV9OZ1M5UWlKX0E0V1JabWZoMVl4OHgzV3hteEswNHZ4SktSb0VaY01vYkZBLTF1cFFnRzNIVjhjMnlzM2xrN3hBNWJWSFB1RFdjTVRXalBsR0ZvQzB1UDR0bWlJMl9rYXp2WVpLOTNMamZvSV94SV9RcmxteTdLRHd4Zk1QcVdQcUJSaTY0XzlaU2dfa05oWUl1SDg2MVZjbEVYMllNcF9xWDUtTl91dmJUUGdVVV9lN002VmxQQk01NzVqZEhfTkpFbVJ0NTRuLVl3ZTgwTTBIZUJpa0RfVVh2ckE3SmVMbXV6NW1aT1Q5ZnFVZzU4amJOd3hjSEJxbm05ZnJfb2lyRTlBallEZXBpTkFEblBJd0FaOXd6U1o1THZBU0lIZTFucVZiTWJmWU5QTDlPQldaQi1La3NJWXNRR3hrNDlmZFp4T0E1M2dQdHJobEdaVU52eTA2bmIyMkhUdC1oWmhJSEJrQTl1Mm5ubG9qSWhfU2Q0Z1oxUFFxTGxuenBYbmtzRGhwOFh3ZDNuQ3gzRW83RjBSQ0dlbG9qdzNXUVk0NFJlaGR6bXVqcVFXdE5nb1RkNWtuWVNEWVp3S2NFdDFpdkhWUE1nNmZDcGdGYjQ0bEtyZGZyOWtEY2dubGRSOTE1dWZUS3U2VWR6OE1Pd09zQkk5VFZJVXNsOURDR0ZKd0pMT2J2THNlMGhMRWRIQjFvX3JfN04?oc=5"
+  },
+  {
+   "first_seen": "2026-12-20T17:42:17.001932+00:00",
+   "group": "market",
+   "id": "1e498e00b8eae731146d9c3d36dbb271a6aa0020",
+   "outlets": [
+    "보험신보"
+   ],
+   "posted_at": null,
+   "press": "보험신보",
+   "published": "2026-12-20T15:00:00+00:00",
+   "source": "google",
+   "status": "queued",
+   "title": "“전기차 배터리 데이터 제3자도 활용” 자보 보상업무에 적용?",
+   "titles_norm": [
+    "전기차배터리데이터제3자도활용자보보상업무에적용"
+   ],
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE92MkVNeGx3UFktMVRsa1BDV1hsNU56bWthdWFEU0Y1T21JSlB5Ykcyak9vVDJRRThuS3lFRzFHdmFDXzNSTmdBcElhR1hmTjQ4ZnFhSURhM1c5N3ZQcEp1R0dsR0R5SjJONU9r?oc=5"
   }
  ],
  "version": 1
