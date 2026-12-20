@@ -11,7 +11,7 @@
   "2026-12-20T08:30",
   "2026-12-20T17:30"
  ],
- "saved_at": "2026-12-20T22:26:42.555682+00:00",
+ "saved_at": "2026-12-20T23:27:03.885358+00:00",
  "seen_urls": {
   "004dba41b61e4420a258439283dcd6e158c08720": "2026-12-17T09:53:14.875545+00:00",
   "00e520122cb2657137d2518c56f362a92e7e9ae1": "2026-12-18T13:27:29.426565+00:00",
@@ -120,6 +120,7 @@
   "34f6021db2ee126ee161d0dc5fd59828fc285717": "2026-12-17T12:14:34.514321+00:00",
   "3557d4dbe1e4d5259ce968455cb4725329d34b22": "2026-12-14T02:03:54.792175+00:00",
   "35b71eeb223f9ca5dfe96d65466efe00b1577b6c": "2026-12-20T12:49:07.458020+00:00",
+  "35e4dc66f02d9f9c8b99dffb7afb63530ccb435c": "2026-12-20T23:27:03.885358+00:00",
   "3663993fa4afa38f5dc569ab561ad31289eeb6a6": "2026-12-15T05:22:55.365367+00:00",
   "3689b23f73b6022e82519c08cde3e349e6afa154": "2026-12-18T00:17:30.878200+00:00",
   "3757956f73994cecb1074de522b9974f1d87947c": "2026-12-14T08:04:48.619588+00:00",
@@ -3046,6 +3047,24 @@
     "전기차배터리데이터제3자도활용자보보상업무에적용"
    ],
    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE92MkVNeGx3UFktMVRsa1BDV1hsNU56bWthdWFEU0Y1T21JSlB5Ykcyak9vVDJRRThuS3lFRzFHdmFDXzNSTmdBcElhR1hmTjQ4ZnFhSURhM1c5N3ZQcEp1R0dsR0R5SjJONU9r?oc=5"
+  },
+  {
+   "first_seen": "2026-12-20T23:27:03.885358+00:00",
+   "group": "market",
+   "id": "35e4dc66f02d9f9c8b99dffb7afb63530ccb435c",
+   "outlets": [
+    "이투데이"
+   ],
+   "posted_at": null,
+   "press": "이투데이",
+   "published": "2026-12-20T23:24:00+00:00",
+   "source": "naver",
+   "status": "queued",
+   "title": "유진투자證 \"내년 K배터리, 최고의 투자처…美 전기차 반등에 BESS까지 ...",
+   "titles_norm": [
+    "유진투자내년k배터리최고의투자처전기차반등에bess까지"
+   ],
+   "url": "https://www.etoday.co.kr/news/view/2663178"
   }
  ],
  "version": 1
