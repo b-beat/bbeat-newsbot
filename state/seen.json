@@ -11,7 +11,7 @@
   "2026-12-21T08:30",
   "2026-12-21T17:30"
  ],
- "saved_at": "2026-12-21T08:59:25.399954+00:00",
+ "saved_at": "2026-12-21T09:29:14.395573+00:00",
  "seen_urls": {
   "004dba41b61e4420a258439283dcd6e158c08720": "2026-12-17T09:53:14.875545+00:00",
   "00e520122cb2657137d2518c56f362a92e7e9ae1": "2026-12-18T13:27:29.426565+00:00",
@@ -119,6 +119,7 @@
   "322303969965a08b87af001df1bfaab0b31040a0": "2026-12-15T09:31:18.774622+00:00",
   "322df9c692a49acdca8071042214c6639760747c": "2026-12-21T05:58:44.874499+00:00",
   "329cf90c2926eb885153850a37518124c7e7ec70": "2026-12-15T03:08:04.863586+00:00",
+  "33930b9e20d2d0c1acbbec78eeef1e2450bef06f": "2026-12-21T09:29:14.395573+00:00",
   "345c72be06f624606280ea2708fdeb1ae92907a3": "2026-12-16T07:31:56.826463+00:00",
   "3492b0e41b6dad3eb2ebd7f362466a5b1125e98d": "2026-12-14T09:34:52.431659+00:00",
   "349bd94d5a3c4335a19fd2d408384adbb5b69680": "2026-12-20T12:56:04.050124+00:00",
@@ -188,12 +189,10 @@
   "593459daa292549180be8a2b05022588ae175bbf": "2026-12-17T13:14:32.913458+00:00",
   "596b414ede01d4122cbcfa337ad17621206d0d85": "2026-12-21T02:27:47.801093+00:00",
   "59fdc008dbe839716147b35dc7c6cf4060b4d6a1": "2026-12-15T09:31:18.774622+00:00",
-  "5a23f20f17e4e41bfb20d5e979c0b6770f019cea": "2026-12-14T09:04:55.060444+00:00",
   "5aa9e9af359e1c3f3273b98b4bab659c2155a413": "2026-12-16T07:31:56.826463+00:00",
   "5c7f8acbb242bdbaa0feef56ec83e8a187023550": "2026-12-15T07:33:52.878659+00:00",
   "5d96ce422d0cbef3af9c4f7d87928b831c45fac5": "2026-12-18T07:08:45.323994+00:00",
   "5f7e2c22617170825da8e6e259cc784d100e918d": "2026-12-18T13:57:31.669906+00:00",
-  "5fb77771750e3059820173dfbaed2d1fd0470c15": "2026-12-14T09:04:55.060444+00:00",
   "601d89710883a37e50afdee4d4b9246d8af3453c": "2026-12-15T07:33:52.878659+00:00",
   "60c43470d8207947cb63caefd9c48abd5490ba84": "2026-12-17T06:22:28.952492+00:00",
   "61699fc1bd0957d645625df282e736e4c0f864e4": "2026-12-17T06:52:25.714272+00:00",
@@ -220,7 +219,6 @@
   "7083d552913c9afcd7ec0b1deaa3bf68690a1ccc": "2026-12-15T02:08:01.666076+00:00",
   "7084606e1c058d849010de342943529950a5a920": "2026-12-20T08:55:18.705668+00:00",
   "70c13e20e893bb326b6816c2a95a68ff7ef08ac8": "2026-12-15T05:22:55.365367+00:00",
-  "70dc19e929d226dd20bc5e9eea7cd17df7d9500f": "2026-12-14T09:04:55.060444+00:00",
   "714dab7d26dad586738b3c65b77d6471bbb599cb": "2026-12-21T06:28:37.646143+00:00",
   "72569f4aaeae2ba7043c5af4a9912a62ebf65dea": "2026-12-17T23:47:17.696912+00:00",
   "72f0600cac6d772600a25fc811d5b79e0eda5581": "2026-12-16T07:31:56.826463+00:00",
@@ -278,7 +276,6 @@
   "8c747afc8193476fdd9d8d5d3b55bdd334a18c25": "2026-12-18T02:47:22.732198+00:00",
   "8f4f3792b5d804ef912143dd97922934f6a05d98": "2026-12-21T03:58:04.833502+00:00",
   "8f68b4e6b6dda7304a1e22f08ffa803230fbdfa8": "2026-12-18T14:57:40.539796+00:00",
-  "8f92ef00aa2dcd8870655cac34beef0721eaaf56": "2026-12-14T09:04:55.060444+00:00",
   "8fc4cb03856c6a721ddcd012772f259e338f54ed": "2026-12-20T12:49:07.458020+00:00",
   "90251739adc7b4adef28d7d08da60d410faf2da2": "2026-12-14T09:57:28.115452+00:00",
   "90d82f7fb4c3705379927ff9c52bcb3d89e36436": "2026-12-19T09:37:07.463241+00:00",
@@ -327,7 +324,6 @@
   "a5669d6b62e7d02ee6d1a707c0c045bc4ff848f4": "2026-12-16T23:21:09.802755+00:00",
   "a5a207aa6307b6fad8fb7eff7a3179e9f9796dc2": "2026-12-21T08:59:25.399954+00:00",
   "a71b6e13443743bc53c9f931f2f4cad806575491": "2026-12-15T07:33:52.878659+00:00",
-  "a8598762549aa8841b9133530bd0035e5c13d7ee": "2026-12-14T09:04:55.060444+00:00",
   "a929b775376f82d87690d4e7859eaa7cf54fcc58": "2026-12-15T09:31:18.774622+00:00",
   "a9350178000dae58f6f5acf10873ee64443a5291": "2026-12-14T09:34:52.431659+00:00",
   "a99c7f1b3484ea412fb37307f9ec605ba0183501": "2026-12-18T08:48:46.774878+00:00",
@@ -381,6 +377,7 @@
   "c6a14e64b1025ebf811a66f437df091e8a3e411d": "2026-12-15T22:26:09.877754+00:00",
   "c6f551b6d194cdad2781b66cff01e92a50f5c57d": "2026-12-20T11:25:44.319840+00:00",
   "c897f4a4e9e13fb005b0509df5c8382ff0b7f706": "2026-12-15T23:56:14.149171+00:00",
+  "c90cc4b390f36c6f2e7a7daac8fffcbb991adb45": "2026-12-21T09:29:14.395573+00:00",
   "c96c3222e362e1d993bda6560dc5d428e4f3bb43": "2026-12-17T08:48:17.142226+00:00",
   "c970430900b36c192e9fa3f75493de52540dd1ef": "2026-12-18T03:17:31.741450+00:00",
   "ca8915f1be707fe89a9ffa56299e329701858c1f": "2026-12-15T14:55:57.419998+00:00",
@@ -493,43 +490,6 @@
   "ff6bb9f7b52f0c68e83b86ca2fa0a4eaaa0b1914": "2026-12-16T03:09:09.099568+00:00"
  },
  "stories": [
-  {
-   "first_seen": "2026-12-14T09:04:55.060444+00:00",
-   "group": "core",
-   "id": "5a23f20f17e4e41bfb20d5e979c0b6770f019cea",
-   "outlets": [
-    "테크데일리"
-   ],
-   "posted_at": "2026-12-14T09:04:55.060444+00:00",
-   "press": "테크데일리",
-   "published": "2026-12-14T07:34:44+00:00",
-   "source": "google",
-   "status": "posted",
-   "title": "전기차 배터리 구독제, 초기 구매 부담 낮추지만… 고장·사고·매각 때 소비자 보호는",
-   "titles_norm": [
-    "전기차배터리구독제초기구매부담낮추지만고장사고매각때소비자보호는"
-   ],
-   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1FbDBZelNWTWd1V1NQdUpOamV2dTFJTEduci1hLWpWODdRS0NjYjNzRE1laVJsN2VjX0RsUlY0eWgzWWRpVUtON3IxcEZwVXZkRm5CMlZvZ0xCNTZRVXBYVWdpWGtBbXQ2Qk1hUnBHQ0l4Z9IBckFVX3lxTE1FbDBZelNWTWd1V1NQdUpOamV2dTFJTEduci1hLWpWODdRS0NjYjNzRE1laVJsN2VjX0RsUlY0eWgzWWRpVUtON3IxcEZwVXZkRm5CMlZvZ0xCNTZRVXBYVWdpWGtBbXQ2Qk1hUnBHQ0l4Zw?oc=5"
-  },
-  {
-   "first_seen": "2026-12-14T09:04:55.060444+00:00",
-   "group": "policy",
-   "id": "70dc19e929d226dd20bc5e9eea7cd17df7d9500f",
-   "outlets": [
-    "kukinews.com",
-    "쿠키뉴스"
-   ],
-   "posted_at": null,
-   "press": "kukinews.com",
-   "published": "2026-12-14T08:46:00+00:00",
-   "source": "naver",
-   "status": "digested",
-   "title": "살 때는 보조금, 팔 때는 반값…전기차 130만대 시대의 숙제 [현장+]",
-   "titles_norm": [
-    "살때는보조금팔때는반값전기차130만대시대의숙제"
-   ],
-   "url": "https://www.kukinews.com/article/view/kuk202612140205?mtm_campaign=naver"
-  },
   {
    "first_seen": "2026-12-14T09:34:52.431659+00:00",
    "group": "market",
@@ -2793,7 +2753,8 @@
     "서울시티",
     "www.newszoom.kr",
     "discoverynews.kr",
-    "산경일보"
+    "산경일보",
+    "웹이코노미"
    ],
    "posted_at": null,
    "press": "pointdaily.co.kr",
@@ -2970,6 +2931,24 @@
     "sk넥실리스이어유럽서도배터리핵심소재동박특허승소기술경쟁력입증"
    ],
    "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9sMXpfQnFTRkZNQkNFTEE1bVd6Zk93VV9Od1FQc0p1S2NwSzktenNzOEpMNGcxTVAyRzN5dFJaMmZISFV6S19JLUpLblpWQlM4WUpuei1zOTI3OHdZam10aGJtcjJ4bGVDcTFzYjgtSk5mZ9IBckFVX3lxTE9sMXpfQnFTRkZNQkNFTEE1bVd6Zk93VV9Od1FQc0p1S2NwSzktenNzOEpMNGcxTVAyRzN5dFJaMmZISFV6S19JLUpLblpWQlM4WUpuei1zOTI3OHdZam10aGJtcjJ4bGVDcTFzYjgtSk5mZw?oc=5"
+  },
+  {
+   "first_seen": "2026-12-21T09:29:14.395573+00:00",
+   "group": "policy",
+   "id": "33930b9e20d2d0c1acbbec78eeef1e2450bef06f",
+   "outlets": [
+    "파인드비"
+   ],
+   "posted_at": null,
+   "press": "파인드비",
+   "published": "2026-12-21T06:32:20+00:00",
+   "source": "google",
+   "status": "queued",
+   "title": "[2027 환경지도] 전기차 5,000만 원 넘으면 보조금 반 토막",
+   "titles_norm": [
+    "2027환경지도전기차5000만원넘으면보조금반토막"
+   ],
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1PV1hGWi1zNjFYNlhzei0zUWVWbmlWX05wRGxFTGp2czRtdXdxc2U4ME52ZmpTaGcwcThSd3N4bWxVNWdWRGxWU1JXV29rNzBMSlpkS3lreTduRkFSVEU1a2RqQmZsZ9IBakFVX3lxTE9Rci1HcFBBUDltRW1kVjZDZ3pIT1o5TDExY1F3NjBobUxWb1RvVzFsYjVtejY1MW9tU0FVMUZ0c0cwVTQ3WGhYRFVzSHJ6WnRtNVY5M0QtVzRIb2ZhVGlsenFIcmV2bVJXUnc?oc=5"
   }
  ],
  "version": 1
