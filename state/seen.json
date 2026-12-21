@@ -11,7 +11,7 @@
   "2026-12-21T08:30",
   "2026-12-21T17:30"
  ],
- "saved_at": "2026-12-21T14:30:36.233377+00:00",
+ "saved_at": "2026-12-21T17:50:25.162274+00:00",
  "seen_urls": {
   "004dba41b61e4420a258439283dcd6e158c08720": "2026-12-17T09:53:14.875545+00:00",
   "00e520122cb2657137d2518c56f362a92e7e9ae1": "2026-12-18T13:27:29.426565+00:00",
@@ -32,6 +32,7 @@
   "0a1e4e7f2bf1bf3654cd4da500e6b1e3fe7c0b69": "2026-12-15T00:37:38.155934+00:00",
   "0a56e789c6b1aba7c5109c48a9f5196966b61916": "2026-12-15T10:31:20.858249+00:00",
   "0b56a2fbafcb4eed6eb8f7d0205f968b1c4fe5ed": "2026-12-21T00:57:23.392127+00:00",
+  "0bb99562063ab128a529fc3e23bc51d11629bbb8": "2026-12-21T17:50:25.162274+00:00",
   "0c0e602f43a1e4d6392fb062f28e83b781c13dec": "2026-12-18T22:27:47.615058+00:00",
   "0c12b5a2099a49a15c50b0423ec3e9b76ea2687e": "2026-12-15T09:31:18.774622+00:00",
   "0c1d2c3e41fd94b6fc281093dc65e5964037cc2b": "2026-12-18T22:27:47.615058+00:00",
@@ -142,6 +143,7 @@
   "3e427c99e2ece6688d1c782b6fccbb57809d9852": "2026-12-17T03:14:52.482315+00:00",
   "3e4754be140a7cebc6caea7a9d362f1153c68d57": "2026-12-15T07:33:52.878659+00:00",
   "3ebd1cc002d4d25e8080106c7cad18644ac54ee3": "2026-12-16T07:31:56.826463+00:00",
+  "3ee0b58700a5532fbf3de6df4787875700388c12": "2026-12-21T17:50:25.162274+00:00",
   "3f87c63c749e4a8f689f7068b77889cb072ba50c": "2026-12-19T01:11:41.723898+00:00",
   "3f92bedd1c1d4736e39fd03d2cda073d9b9be1b0": "2026-12-18T09:54:02.599766+00:00",
   "40cf85217601b95fefcc1e288ea5be7cf1dcb38b": "2026-12-17T04:14:59.389453+00:00",
@@ -162,6 +164,7 @@
   "493df40d514a851c7e0b9b74d366c2a5b185cfb2": "2026-12-15T02:08:01.666076+00:00",
   "4984a70d276a814d4ead8fa757611e6c5831e6bb": "2026-12-18T01:17:12.797218+00:00",
   "4af299e888edfec59e7a645282965d22663b9002": "2026-12-19T00:28:01.111320+00:00",
+  "4bb782bb01c5ac68013e0f1eb1ac216a3b52dce8": "2026-12-21T17:50:25.162274+00:00",
   "4cc65a1551d4cb04f3c841339715e44f7b4d3dad": "2026-12-18T08:48:46.774878+00:00",
   "4cd512682e6a292178325837265262cd626c4d6f": "2026-12-17T01:57:02.907051+00:00",
   "4df6a638794e9e1c8733c4bb079939079e57b49e": "2026-12-18T02:17:18.828316+00:00",
@@ -208,6 +211,7 @@
   "68add06fc0a6f92d16e3e920229fd89399cf59c6": "2026-12-15T07:33:52.878659+00:00",
   "69632d52a6b0c6272a1ecfc7867defcddef36b54": "2026-12-21T02:57:52.251078+00:00",
   "6980a52bb28a5aff1c4c98f54d77b794bbb6c263": "2026-12-16T07:31:56.826463+00:00",
+  "6a05cfbc6c384d2be60d26e8827593cc55daff63": "2026-12-21T17:50:25.162274+00:00",
   "6a63b7d5d06fb51665b874a3350a4af5687179e1": "2026-12-17T08:48:17.142226+00:00",
   "6a84b2ea9b08d98db7a702d21b5c7cc8873cad0e": "2026-12-18T06:18:03.464817+00:00",
   "6b3390c78fa48759c38073b9f1e5a45cf46069d4": "2026-12-14T22:05:39.703210+00:00",
@@ -263,6 +267,7 @@
   "83381f61a330cc4eed397a0aa955e6608d3bd856": "2026-12-15T02:08:01.666076+00:00",
   "8429bfd5f9aa485c2ae93d885213ac3a674b7ce8": "2026-12-16T08:32:07.478182+00:00",
   "851cb95e580db3358ded61e5326eaf6b7cbf3f9d": "2026-12-15T14:25:51.419472+00:00",
+  "868c9da8b6f62a8d3ec2b2473fb8add336b49f6c": "2026-12-21T17:50:25.162274+00:00",
   "86a4ab8cc51515a1a5c859ffe1b93c1068e55729": "2026-12-15T14:55:57.419998+00:00",
   "86df87f45a55c8d08bc310bea6d55f74c57dfbe5": "2026-12-17T23:47:17.696912+00:00",
   "86e32105d89c55b240af0645fd75c48a104986e8": "2026-12-15T01:07:44.021423+00:00",
@@ -300,11 +305,13 @@
   "9b9acf5c23c0e8644adcf6ab1206da59879f58e2": "2026-12-15T09:31:18.774622+00:00",
   "9bced319874b57d23d266dc9d0ebef907167647a": "2026-12-17T08:22:49.792408+00:00",
   "9ceffb9f71f2dc017953505432f766ff2df574ea": "2026-12-18T00:47:11.966781+00:00",
+  "9ea46bc8c0ceb376d0aa98fca0994cb0603bc7f2": "2026-12-21T17:50:25.162274+00:00",
   "9f8cfa7bc4315762dea777b5171f7c99a96e36a2": "2026-12-15T22:26:09.877754+00:00",
   "9fa6d34537bd34ff9c62c840575633c3b4ebbcc3": "2026-12-18T06:48:24.812907+00:00",
   "9ff615eee23e527665c1e3b4b442ed1cb502e0a8": "2026-12-19T22:23:10.507810+00:00",
   "a02a78814a5699f3effb3ec958114c4d6299796a": "2026-12-18T06:48:24.812907+00:00",
   "a07f46b29c03f7dc5ddcfe2c524c43be699253d2": "2026-12-19T10:37:01.844059+00:00",
+  "a0df938eb40be6730f852fec91bf85c34312f0b6": "2026-12-21T17:50:25.162274+00:00",
   "a11a1af2a9fbb58aed321da2db782e793a55f8cc": "2026-12-16T03:09:09.099568+00:00",
   "a1e03347fb2e4230753ba1612ac3135ee9da9a13": "2026-12-19T07:06:10.846664+00:00",
   "a21df98824e9c8270b2b7cfc9144380c8a453218": "2026-12-17T08:22:49.792408+00:00",
@@ -351,6 +358,7 @@
   "b69431e396a87374ae1447edad72b6f79b9b9005": "2026-12-15T00:37:38.155934+00:00",
   "b6a1048fc467a398ab7beb518dde50c5b4e7b806": "2026-12-15T23:26:19.941348+00:00",
   "b6bcb09091729ec0dfe55a1efa630772a8015d2f": "2026-12-17T00:47:36.289954+00:00",
+  "b6f8b3cabefce03934425bfee84df5e460e80ca2": "2026-12-21T17:50:25.162274+00:00",
   "b7d967389feb2cf12301b22835fce2cb2c3eac70": "2026-12-21T11:29:42.048744+00:00",
   "baa15253c1bf902f2e769588ccf17fcaf37f0dbe": "2026-12-21T07:28:44.106722+00:00",
   "baa6b03083328407a54a2baf2729120ec126a97b": "2026-12-18T03:17:31.741450+00:00",
@@ -378,6 +386,7 @@
   "c4e894f1f57a1fe1c72a55230b438303ce121b46": "2026-12-18T03:17:31.741450+00:00",
   "c5a40ddca96ba4dfebb12fbf12b5dae01840b25d": "2026-12-21T11:29:42.048744+00:00",
   "c6a14e64b1025ebf811a66f437df091e8a3e411d": "2026-12-15T22:26:09.877754+00:00",
+  "c6a872ecaf80b241d28ee868bc589005888c549a": "2026-12-21T17:50:25.162274+00:00",
   "c6f551b6d194cdad2781b66cff01e92a50f5c57d": "2026-12-20T11:25:44.319840+00:00",
   "c897f4a4e9e13fb005b0509df5c8382ff0b7f706": "2026-12-15T23:56:14.149171+00:00",
   "c90cc4b390f36c6f2e7a7daac8fffcbb991adb45": "2026-12-21T09:29:14.395573+00:00",
@@ -2730,7 +2739,8 @@
     "산경일보",
     "웹이코노미",
     "디스커버리뉴스(DISCOVERYNEWS)",
-    "dailyt.co.kr"
+    "dailyt.co.kr",
+    "메가경제"
    ],
    "posted_at": null,
    "press": "pointdaily.co.kr",
@@ -2775,7 +2785,8 @@
    "group": "safety",
    "id": "c01af0787506eb55ff37855dcb0d756d477d4978",
    "outlets": [
-    "EBN"
+    "EBN",
+    "www.ebn.co.kr"
    ],
    "posted_at": null,
    "press": "EBN",
@@ -2817,7 +2828,8 @@
     "아주경제",
     "쿠키뉴스",
     "kukinews.com",
-    "조선일보"
+    "조선일보",
+    "제주뉴스"
    ],
    "posted_at": "2026-12-21T07:28:44.106722+00:00",
    "press": "조선일보",
@@ -2832,7 +2844,8 @@
     "중고전기차배터리보증강화가전렌탈가격표시도확대",
     "렌탈가격표시중고전기차보증기준마련소비자보호사각지대줄",
     "소비자정책위모든가전구독총비용표시해야전기차보증기준",
-    "소비자정책위모든가전구독총비용표시해야전기차보증기준마련도권고"
+    "소비자정책위모든가전구독총비용표시해야전기차보증기준마련도권고",
+    "정부중고전기차무장애관광가전렌탈ai데이터주권등소비자권익강화추진"
    ],
    "url": "https://www.chosun.com/economy/economy_general/2026/12/21/N32EOVQX3JBTRETSOWJ2CFFCNQ/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news"
   },
@@ -2860,7 +2873,8 @@
    "id": "f2a3ca85372ff20544956ed254f510c385cb068f",
    "outlets": [
     "YTN",
-    "obsnews.co.kr"
+    "obsnews.co.kr",
+    "OBS경인TV"
    ],
    "posted_at": null,
    "press": "YTN",
@@ -2983,6 +2997,60 @@
     "사이버트럭중고가가매입가웃돌아한국전기차업계가볼잔존가치"
    ],
    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9PWGdGWmlEdjlXWDJfdDdRYWFSdWxjbVpGcmlpUXJwYXkxZU9GTXk1c3JSVEd2eVVaSVRFbDBPTGZNSG5fRk9tckI5VTdGOGlaTXgtelgxNEZub0E?oc=5"
+  },
+  {
+   "first_seen": "2026-12-21T17:50:25.162274+00:00",
+   "group": "safety",
+   "id": "9ea46bc8c0ceb376d0aa98fca0994cb0603bc7f2",
+   "outlets": [
+    "래디언스리포트"
+   ],
+   "posted_at": null,
+   "press": "래디언스리포트",
+   "published": "2026-12-21T06:47:00+00:00",
+   "source": "google",
+   "status": "queued",
+   "title": "테슬라 모델Y 리콜은 주행거리 무관 무상… 후륜 배터리 보증은 160,000km",
+   "titles_norm": [
+    "테슬라모델y리콜은주행거리무관무상후륜배터리보증은160000km"
+   ],
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBISVNNV2g2LXhYOG84SHh0VGJoZ0pmNndMZS1HeDlwVHpZMlNaaUFxZUI5YVJvNzd0WDJDdm1rUGgtcS02eFNMYW9RcDI1dER5X0ZZOGlza25zS0E3bTFpbUxmOERIUTdJMEdOZmREdljSAXRBVV95cUxPNnNRZUJYMDdfVGJGeU11akRZY01CeEJCX3d0eWxnY0NrRi14TDRNTTY2SUtvaXlYNEJxQk54LUFRMlJIMldOelNTcFoxVmhZdFptc1RNWGlBVXZ6LTJHTmc4RkFRWWxEZ01lY0NPZ0RaNTExag?oc=5"
+  },
+  {
+   "first_seen": "2026-12-21T17:50:25.162274+00:00",
+   "group": "market",
+   "id": "868c9da8b6f62a8d3ec2b2473fb8add336b49f6c",
+   "outlets": [
+    "스페셜타임스"
+   ],
+   "posted_at": null,
+   "press": "스페셜타임스",
+   "published": "2026-12-21T13:43:11+00:00",
+   "source": "google",
+   "status": "queued",
+   "title": "아이오닉5 배터리 보증기간…전기차 부품은 어디까지 보장되나",
+   "titles_norm": [
+    "아이오닉5배터리보증기간전기차부품은어디까지보장되나"
+   ],
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1SVnZRWWZkdUMwZnZ2SDRLcW1zR01Xazg2SG9sdi1WeWVrUHhuTnNtWVh4NzRNX0hVOUg2bGxIREVPYThVak5ndGdqejdCclFHRDZBbzA5UE5la1d6X1ZmbFhzM1VkQ0ZxVGJQdXpMQlFscEU?oc=5"
+  },
+  {
+   "first_seen": "2026-12-21T17:50:25.162274+00:00",
+   "group": "market",
+   "id": "4bb782bb01c5ac68013e0f1eb1ac216a3b52dce8",
+   "outlets": [
+    "IDNFinancials"
+   ],
+   "posted_at": null,
+   "press": "IDNFinancials",
+   "published": "2026-12-21T14:20:00+00:00",
+   "source": "google",
+   "status": "queued",
+   "title": "중국 전기차 배터리 불만 거의 60% 급증, 수리 비용 도마 위",
+   "titles_norm": [
+    "중국전기차배터리불만거의60급증수리비용도마위"
+   ],
+   "url": "https://news.google.com/rss/articles/CBMi4wJBVV95cUxOa0szelVTTXVOU0RXT19DelRuX2sweW1QTE1HaUtnSGNlZDVpQVBjRmgxLUJLT1d6cjlRNWdoVUI5VDJGcGN4Znk5SHBPTmd4eUdpdm1MS2NiRXpXcTEyNnhoQy1FZ0tXS3JxOVBudmxjajNLYnNJSUg4MFlCc29scmFwMzBGMzlGZDJQNVBWTmkyWWFQMXloa0c2a0tsNTZzcHB2anA5eDlNODZmUGl1NkFYdzRZQTR4RGM3aHNtSTlISUh5MDUyR2w3eVpHYktNb2dMVWM3UHJYMzBlUThpbmpNZTFISllLMldvUTV3amhFVHJUX3NiUl9hV3pjV2VnbEVTNHl6WWZ4eVNMQVJENndCbk5TS2Fta1JjN1ZDQ1l5VDROTndIWkowZlBHc3RYaDFRd0RTdXFRaVpIeEtvT3NjTGt4bkVWRDZDRVBSbGVlM2UtYW9oZzFSVE1uM1dGTkk0?oc=5"
   }
  ],
  "version": 1
