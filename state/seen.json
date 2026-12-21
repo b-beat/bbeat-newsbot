@@ -11,7 +11,7 @@
   "2026-12-20T17:30",
   "2026-12-21T08:30"
  ],
- "saved_at": "2026-12-21T07:48:53.710440+00:00",
+ "saved_at": "2026-12-21T08:29:01.478096+00:00",
  "seen_urls": {
   "004dba41b61e4420a258439283dcd6e158c08720": "2026-12-17T09:53:14.875545+00:00",
   "00e520122cb2657137d2518c56f362a92e7e9ae1": "2026-12-18T13:27:29.426565+00:00",
@@ -128,7 +128,6 @@
   "35e4dc66f02d9f9c8b99dffb7afb63530ccb435c": "2026-12-20T23:27:03.885358+00:00",
   "3663993fa4afa38f5dc569ab561ad31289eeb6a6": "2026-12-15T05:22:55.365367+00:00",
   "3689b23f73b6022e82519c08cde3e349e6afa154": "2026-12-18T00:17:30.878200+00:00",
-  "3757956f73994cecb1074de522b9974f1d87947c": "2026-12-14T08:04:48.619588+00:00",
   "376d3fd0247b9a19620743bd8e1a6ac0b081c393": "2026-12-17T07:52:33.729518+00:00",
   "3773b829290af483990d2bbadcc81ed24cee1563": "2026-12-15T22:26:09.877754+00:00",
   "37faade256786fd86c1b424160e7591659c4da47": "2026-12-15T22:26:09.877754+00:00",
@@ -300,6 +299,7 @@
   "98df7f5be0965c4ea4c9d3bab214f8667c1d18d0": "2026-12-18T07:08:45.323994+00:00",
   "99549b95210e1279e6ac13f4bce3be5d0e8d0ba0": "2026-12-15T14:55:57.419998+00:00",
   "9a740d2907896b1c68c671c79b9c566de03a5405": "2026-12-18T10:57:03.370181+00:00",
+  "9b06e269be7bcfee57322ed889c26bc831b032f0": "2026-12-21T08:29:01.478096+00:00",
   "9b2500e9384f8ee261b970245f1679e9b850530a": "2026-12-19T03:58:38.331520+00:00",
   "9b781cceffcdcb70f3471f8feb6955080ac30802": "2026-12-15T10:01:17.106831+00:00",
   "9b9acf5c23c0e8644adcf6ab1206da59879f58e2": "2026-12-15T09:31:18.774622+00:00",
@@ -394,7 +394,6 @@
   "cbb0d831dff6525be027b88b3e8bdcc7eebab287": "2026-12-15T08:01:06.042184+00:00",
   "cbf24931504a0bd67fda2037e3480916ceaa8ee6": "2026-12-19T03:58:38.331520+00:00",
   "cc17789b51424d6d5d16b07ce38719645511c7c0": "2026-12-15T09:31:18.774622+00:00",
-  "cc7da7dad03cabc549aa44a805c138267aec1c22": "2026-12-14T08:04:48.619588+00:00",
   "cc9c788ee5a891c8e49a0c009e196a908900c923": "2026-12-15T09:31:18.774622+00:00",
   "ccde7d23dfc61d583c123c6100bf2a50b87a2385": "2026-12-15T09:31:18.774622+00:00",
   "cd33b50b1010b5f85ed404cf907c02f82f2e8fd9": "2026-12-15T03:38:11.961007+00:00",
@@ -429,7 +428,6 @@
   "dcf547b2e7c31c73f63a22515273d496d5f1f7a2": "2026-12-15T05:22:55.365367+00:00",
   "de2a9d2f467e70f520f08e8d096e422e0c3dd3ee": "2026-12-21T00:27:14.730438+00:00",
   "df45a94d9eba25daa5cb2af8751d77f04682a380": "2026-12-20T11:55:50.819234+00:00",
-  "dfdcf52bcc034921ba94ae2097d115f6ec898c09": "2026-12-14T08:04:48.619588+00:00",
   "e015ce20c58048cfc72095ac041d818db354805a": "2026-12-16T08:32:07.478182+00:00",
   "e0c8efb61fbaa84401878378e4f5d9b2e6337339": "2026-12-18T06:18:03.464817+00:00",
   "e14b5322417a394dd937d4af6bfffd518e54e798": "2026-12-18T02:47:22.732198+00:00",
@@ -499,44 +497,6 @@
   "ff6bb9f7b52f0c68e83b86ca2fa0a4eaaa0b1914": "2026-12-16T03:09:09.099568+00:00"
  },
  "stories": [
-  {
-   "first_seen": "2026-12-14T08:04:48.619588+00:00",
-   "group": "market",
-   "id": "3757956f73994cecb1074de522b9974f1d87947c",
-   "outlets": [
-    "joongdo.co.kr",
-    "중도일보"
-   ],
-   "posted_at": null,
-   "press": "joongdo.co.kr",
-   "published": "2026-12-14T07:54:00+00:00",
-   "source": "naver",
-   "status": "digested",
-   "title": "[K-배터리 혁신 허브 대전] ①배터리 뚫고 소화액 주입… 전기차 화재 진...",
-   "titles_norm": [
-    "k배터리혁신허브대전배터리뚫고소화액주입전기차화재진",
-    "k배터리혁신허브대전배터리뚫고소화액주입전기차화재진압골든타임잡는다"
-   ],
-   "url": "https://www.joongdo.co.kr/web/view.php?key=20261214010004737"
-  },
-  {
-   "first_seen": "2026-12-14T08:04:48.619588+00:00",
-   "group": "core",
-   "id": "cc7da7dad03cabc549aa44a805c138267aec1c22",
-   "outlets": [
-    "뉴스웨이"
-   ],
-   "posted_at": "2026-12-14T08:04:48.619588+00:00",
-   "press": "뉴스웨이",
-   "published": "2026-12-14T08:02:00+00:00",
-   "source": "naver",
-   "status": "posted",
-   "title": "배터리 팔고 운영 솔루션 판다…LG엔솔, 구독형 수익모델 구축",
-   "titles_norm": [
-    "배터리팔고운영솔루션판다lg엔솔구독형수익모델구축"
-   ],
-   "url": "https://www.newsway.co.kr/news/view?ud=2026121416325556967"
-  },
   {
    "first_seen": "2026-12-14T08:34:48.277633+00:00",
    "group": "market",
@@ -3012,6 +2972,24 @@
     "사용후배터리종합관리센터유치본격화"
    ],
    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE14SnNZMWR1a09iYzZ4TThoS1hEbldjenJESFRMaXY1ZGZISlpmQU5OTFQwTWE1REJmcjBlaVphcWlmR0wtVG9LZF96aFVVUmVWV1E1ZHdJN0tlWks2RHo1dnlSX2JwalpDREE?oc=5"
+  },
+  {
+   "first_seen": "2026-12-21T08:29:01.478096+00:00",
+   "group": "core",
+   "id": "9b06e269be7bcfee57322ed889c26bc831b032f0",
+   "outlets": [
+    "메가경제"
+   ],
+   "posted_at": "2026-12-21T08:29:01.478096+00:00",
+   "press": "메가경제",
+   "published": "2026-12-21T00:39:20+00:00",
+   "source": "google",
+   "status": "posted",
+   "title": "SK넥실리스, 美 이어 유럽서도 배터리 핵심소재 ′동박′ 특허 승소…기술 경쟁력 입증",
+   "titles_norm": [
+    "sk넥실리스이어유럽서도배터리핵심소재동박특허승소기술경쟁력입증"
+   ],
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9sMXpfQnFTRkZNQkNFTEE1bVd6Zk93VV9Od1FQc0p1S2NwSzktenNzOEpMNGcxTVAyRzN5dFJaMmZISFV6S19JLUpLblpWQlM4WUpuei1zOTI3OHdZam10aGJtcjJ4bGVDcTFzYjgtSk5mZ9IBckFVX3lxTE9sMXpfQnFTRkZNQkNFTEE1bVd6Zk93VV9Od1FQc0p1S2NwSzktenNzOEpMNGcxTVAyRzN5dFJaMmZISFV6S19JLUpLblpWQlM4WUpuei1zOTI3OHdZam10aGJtcjJ4bGVDcTFzYjgtSk5mZw?oc=5"
   }
  ],
  "version": 1
