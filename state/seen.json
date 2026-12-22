@@ -11,7 +11,7 @@
   "2026-12-22T08:30",
   "2026-12-22T17:30"
  ],
- "saved_at": "2026-12-22T11:34:38.338524+00:00",
+ "saved_at": "2026-12-22T13:04:53.754850+00:00",
  "seen_urls": {
   "0007c0ccabfc1d21156a9161d0d82c763cedab80": "2026-12-22T02:32:06.629669+00:00",
   "004dba41b61e4420a258439283dcd6e158c08720": "2026-12-17T09:53:14.875545+00:00",
@@ -209,6 +209,7 @@
   "6a05cfbc6c384d2be60d26e8827593cc55daff63": "2026-12-21T17:50:25.162274+00:00",
   "6a63b7d5d06fb51665b874a3350a4af5687179e1": "2026-12-17T08:48:17.142226+00:00",
   "6a84b2ea9b08d98db7a702d21b5c7cc8873cad0e": "2026-12-18T06:18:03.464817+00:00",
+  "6b376c8c732e2c59a91631774546d81e64caa093": "2026-12-22T13:04:53.754850+00:00",
   "6c84ee222b3424dff191a0396d0969c6cd5f4cf9": "2026-12-20T23:57:09.119599+00:00",
   "6cb33b56d4db07ca905c87f3684d3351917c13a2": "2026-12-20T17:42:17.001932+00:00",
   "6f268dcd74c9bc1ff9d42b68f24eb57af1227912": "2026-12-17T04:14:59.389453+00:00",
@@ -435,6 +436,7 @@
   "f26da529d8d08db20f2ae3b8563e91868cd4bd4b": "2026-12-16T23:21:09.802755+00:00",
   "f2a3ca85372ff20544956ed254f510c385cb068f": "2026-12-21T07:28:44.106722+00:00",
   "f33519ee8a12912b0aa971f7006c7b9efaccc954": "2026-12-16T08:32:07.478182+00:00",
+  "f35d58567eacb73bc0e0071caa0ff19b07c54986": "2026-12-22T13:04:53.754850+00:00",
   "f3ea71c1e5b2af4b302265c0e691dbe2588db0b3": "2026-12-18T02:47:22.732198+00:00",
   "f43898fa8a09d811e94a0683689f5a1d59d8cf53": "2026-12-17T03:44:55.539750+00:00",
   "f4e1be21eaa678ff11d5c10cdd14ff12bb37f1ad": "2026-12-15T14:55:57.419998+00:00",
@@ -2586,7 +2588,8 @@
    "group": "market",
    "id": "405a06f0b273370b1c12d98cdcd78f49b05dd3fc",
    "outlets": [
-    "머니투데이"
+    "머니투데이",
+    "서플 뉴스"
    ],
    "posted_at": null,
    "press": "머니투데이",
@@ -2616,6 +2619,24 @@
     "eu배터리전기차신차등록비중242하이브리드우위"
    ],
    "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5FTXhET1FUWXFVZGZoRVpyRjE2N1B0eWRrOG8wcHJTcFJ1WlNZaTlBRmtabmVQM0FVSEp6UnFKbXR1SHNnLWJIOHVRMXdObm0tUVVUQWdPNNIBXEFVX3lxTE45Tk01UHhCbzBKQTRLNFJmNGxHekpmX1ZHRm9BejVrRjhOd1V3X0lSM1ZZLVpYTXZodTB5cXJ4RjZwZkhBSmh5MGtNUWxjUHcwUnpCQU5Qa214SV95?oc=5"
+  },
+  {
+   "first_seen": "2026-12-22T13:04:53.754850+00:00",
+   "group": "market",
+   "id": "6b376c8c732e2c59a91631774546d81e64caa093",
+   "outlets": [
+    "sateconomy.co.kr"
+   ],
+   "posted_at": null,
+   "press": "sateconomy.co.kr",
+   "published": "2026-12-22T12:20:00+00:00",
+   "source": "naver",
+   "status": "queued",
+   "title": "K-배터리·소재 신·증설 잇단 제동…전기차 캐즘 장기화에 '급브레이크...",
+   "titles_norm": [
+    "k배터리소재신증설잇단제동전기차캐즘장기화에급브레이크"
+   ],
+   "url": "https://sateconomy.co.kr/news/view/1065615029899076"
   }
  ],
  "version": 1
