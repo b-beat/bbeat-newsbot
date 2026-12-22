@@ -1,6 +1,5 @@
 {
  "digest_sent": [
-  "2026-12-18T08:30",
   "2026-12-18T17:30",
   "2026-12-19T08:30",
   "2026-12-19T17:30",
@@ -9,9 +8,10 @@
   "2026-12-21T08:30",
   "2026-12-21T17:30",
   "2026-12-22T08:30",
-  "2026-12-22T17:30"
+  "2026-12-22T17:30",
+  "2026-12-23T08:30"
  ],
- "saved_at": "2026-12-22T23:05:59.419098+00:00",
+ "saved_at": "2026-12-22T23:35:46.357985+00:00",
  "seen_urls": {
   "0007c0ccabfc1d21156a9161d0d82c763cedab80": "2026-12-22T02:32:06.629669+00:00",
   "004dba41b61e4420a258439283dcd6e158c08720": "2026-12-17T09:53:14.875545+00:00",
@@ -57,7 +57,6 @@
   "1505b2fc2851c757d49c7bbda3d1020b3178eb1b": "2026-12-20T23:57:09.119599+00:00",
   "15a18f956a6f6d6e1d5c46ae68fde2f9914bf5a8": "2026-12-16T08:32:07.478182+00:00",
   "165f9cd207d37b7f72d27f4f2b11b2afe9034b2d": "2026-12-18T06:48:24.812907+00:00",
-  "17ddcda313d0f7f3ffcd5175b1b8b189e635da7b": "2026-12-15T23:26:19.941348+00:00",
   "1807fb4d19261dce2916680cd86bc0eb8036e5b5": "2026-12-22T01:01:31.312355+00:00",
   "181709a01337f8eb7c7ad505f5a2d4d09cffb557": "2026-12-19T13:23:00.216884+00:00",
   "1820e5a39615c1526cf8ce3fc6a3839aeb0784e3": "2026-12-21T06:28:37.646143+00:00",
@@ -81,7 +80,6 @@
   "215d513317487ab9579c31ffc4dcff9a28e3ab3f": "2026-12-17T22:46:48.508935+00:00",
   "225c1479e480507238f35ba516389d96393375ae": "2026-12-21T02:27:47.801093+00:00",
   "22754882411d1e9b49c529e388940a5f6c8aa9a5": "2026-12-19T22:23:10.507810+00:00",
-  "230f8f6d74f9d3348e15d13da4fb8fbdf3e9dac2": "2026-12-15T23:26:19.941348+00:00",
   "233d83def9dea7fcfa3d1c9e2d75c938c9106214": "2026-12-17T06:22:28.952492+00:00",
   "23a120610b7aac44dc64048e1dac7ecb32a837ae": "2026-12-16T23:21:09.802755+00:00",
   "2453ecfb2934ee85e1288df666ba66d8016320c4": "2026-12-16T10:02:20.902172+00:00",
@@ -320,7 +318,6 @@
   "b5142e7042f5266e89d2b4ed3d2b4c6d9b23a402": "2026-12-21T06:28:37.646143+00:00",
   "b5a8812707bfe09c529c6853444e01ad7853e6dd": "2026-12-20T06:55:06.218632+00:00",
   "b5f0795b8148eaf50704296dd8b48d418478e2e3": "2026-12-21T13:30:12.607779+00:00",
-  "b6a1048fc467a398ab7beb518dde50c5b4e7b806": "2026-12-15T23:26:19.941348+00:00",
   "b6bcb09091729ec0dfe55a1efa630772a8015d2f": "2026-12-17T00:47:36.289954+00:00",
   "b6f8b3cabefce03934425bfee84df5e460e80ca2": "2026-12-21T17:50:25.162274+00:00",
   "b7d967389feb2cf12301b22835fce2cb2c3eac70": "2026-12-21T11:29:42.048744+00:00",
@@ -446,42 +443,6 @@
   "ff6bb9f7b52f0c68e83b86ca2fa0a4eaaa0b1914": "2026-12-16T03:09:09.099568+00:00"
  },
  "stories": [
-  {
-   "first_seen": "2026-12-15T23:26:19.941348+00:00",
-   "group": "core",
-   "id": "b6a1048fc467a398ab7beb518dde50c5b4e7b806",
-   "outlets": [
-    "캐어유 뉴스"
-   ],
-   "posted_at": "2026-12-15T23:26:19.941348+00:00",
-   "press": "캐어유 뉴스",
-   "published": "2026-12-15T23:00:00+00:00",
-   "source": "google",
-   "status": "posted",
-   "title": "[경제놀이터 이보라 칼럼] [자녀 경제역량편] 전기차 배터리 구독제, 정말 차가 싸지는 걸까?",
-   "titles_norm": [
-    "경제놀이터이보라칼럼자녀경제역량편전기차배터리구독제정말차가싸지는걸까"
-   ],
-   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBxaHVTWG84MElHZzkzUGMyOC1PRmZmbWt6OGx0ZGdXeVBnNWF3RlNtVnZpM0h5VjVNSGZqVENMdkhFR0dwankzazJkMXNhR3VkQ1E5V2NDV2dxbW5EOERnU3NFcExWd0hjRTBIcFFn?oc=5"
-  },
-  {
-   "first_seen": "2026-12-15T23:26:19.941348+00:00",
-   "group": "market",
-   "id": "17ddcda313d0f7f3ffcd5175b1b8b189e635da7b",
-   "outlets": [
-    "IDNFinancials"
-   ],
-   "posted_at": null,
-   "press": "IDNFinancials",
-   "published": "2026-12-15T23:00:00+00:00",
-   "source": "google",
-   "status": "digested",
-   "title": "CATL, 중국 전기차 배터리 시장에서 입지 강화",
-   "titles_norm": [
-    "catl중국전기차배터리시장에서입지강화"
-   ],
-   "url": "https://news.google.com/rss/articles/CBMipAJBVV95cUxOd1VEdkxMdkR1MThIem9jVGFOakxnd0dhVEVnTEdmdTlob2NCc0ZjWlhCY2J4ZHluWFYyRGZCdU11TlhMVGktdEZTRjJpcktOTXk2VmhtRTAwZ3BNV29BZ0NZd0htc3duOEo4RXhhVjdZV1ZfNFNveFNValBwYVh4cVdkQjhCcTdCLVJxSFVzZ1F5dmZOTDZtTm11aWFuWTlBVFQ5YmkwN3E3NkxxczNsWm4tN1pqTS1RYjJ2eFhwQUNWWmRhOVBJN2VjYXZ5YjR4aXdIaXowSmhGOGJNWS1pSEFFNDh5SzB1ME5TNGYycUU3RTE4eEZwV0lBazQyejd6M0p5czM5N09EYlgzYl9yMGRERjA5Rjd0M3NrVWNKUVhkb2VE?oc=5"
-  },
   {
    "first_seen": "2026-12-15T23:56:14.149171+00:00",
    "group": "market",
@@ -2509,7 +2470,7 @@
    "press": "머니투데이",
    "published": "2026-12-22T08:32:58+00:00",
    "source": "google",
-   "status": "queued",
+   "status": "digested",
    "title": "'사용후배터리 안전관리 솔루션' 렉시온, ESG 분야 '기업대상'",
    "titles_norm": [
     "사용후배터리안전관리솔루션렉시온esg분야기업대상"
@@ -2527,7 +2488,7 @@
    "press": "토큰포스트",
    "published": "2026-12-22T09:00:02+00:00",
    "source": "google",
-   "status": "queued",
+   "status": "digested",
    "title": "EU 배터리 전기차, 신차 등록 비중 24.2%…하이브리드 우위",
    "titles_norm": [
     "eu배터리전기차신차등록비중242하이브리드우위"
@@ -2545,7 +2506,7 @@
    "press": "sateconomy.co.kr",
    "published": "2026-12-22T12:20:00+00:00",
    "source": "naver",
-   "status": "queued",
+   "status": "digested",
    "title": "K-배터리·소재 신·증설 잇단 제동…전기차 캐즘 장기화에 '급브레이크...",
    "titles_norm": [
     "k배터리소재신증설잇단제동전기차캐즘장기화에급브레이크"
@@ -2563,7 +2524,7 @@
    "press": "VOCO News",
    "published": "2026-12-21T23:19:38+00:00",
    "source": "google",
-   "status": "queued",
+   "status": "digested",
    "title": "남가주 가정용 전기차 충전 콘센트 보조금 마감 임박! SCE 2개 프로그램 새해부터 중단, 최대 4,200달러 절약",
    "titles_norm": [
     "남가주가정용전기차충전콘센트보조금마감임박sce2개프로그램새해부터중단최대4200달러절약"
@@ -2581,7 +2542,7 @@
    "press": "동아일보",
    "published": "2026-12-22T19:32:00+00:00",
    "source": "naver",
-   "status": "queued",
+   "status": "digested",
    "title": "전기차 폐배터리의 변신, 제주에선 집 난방에 쓴다",
    "titles_norm": [
     "전기차폐배터리의변신제주에선집난방에쓴다"
@@ -2599,7 +2560,7 @@
    "press": "올포칩",
    "published": "2026-12-22T18:43:03+00:00",
    "source": "google",
-   "status": "queued",
+   "status": "digested",
    "title": "EU 디지털 배터리 여권 의무화… 고내구성 레이저 마킹 기술 주목",
    "titles_norm": [
     "eu디지털배터리여권의무화고내구성레이저마킹기술주목"
@@ -2617,7 +2578,7 @@
    "press": "이투데이",
    "published": "2026-12-22T23:00:00+00:00",
    "source": "naver",
-   "status": "queued",
+   "status": "digested",
    "title": "에바·젠트로피·JR배터리시스템, BSS 기반 전기차 긴급충전 솔루션 공동...",
    "titles_norm": [
     "에바젠트로피jr배터리시스템bss기반전기차긴급충전솔루션공동"
