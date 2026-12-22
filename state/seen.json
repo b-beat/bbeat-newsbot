@@ -11,7 +11,7 @@
   "2026-12-22T08:30",
   "2026-12-22T17:30"
  ],
- "saved_at": "2026-12-22T17:56:10.505447+00:00",
+ "saved_at": "2026-12-22T22:05:30.741356+00:00",
  "seen_urls": {
   "0007c0ccabfc1d21156a9161d0d82c763cedab80": "2026-12-22T02:32:06.629669+00:00",
   "004dba41b61e4420a258439283dcd6e158c08720": "2026-12-17T09:53:14.875545+00:00",
@@ -300,6 +300,7 @@
   "a4a43730136d18467806ee12b26523d0502d4b1b": "2026-12-19T08:36:41.308096+00:00",
   "a4c5a17e9c8c9f3c241fe51af3c1c12315bd6a5d": "2026-12-18T06:48:24.812907+00:00",
   "a4fab8115ea87993426748c793a074ea34b78136": "2026-12-22T01:31:38.681338+00:00",
+  "a50fa19cfc9e3a4a207835388304398c9a2f11d9": "2026-12-22T22:05:30.741356+00:00",
   "a525c8c1fe3c9ea539b395088b726e4433548dce": "2026-12-21T00:27:14.730438+00:00",
   "a5669d6b62e7d02ee6d1a707c0c045bc4ff848f4": "2026-12-16T23:21:09.802755+00:00",
   "a5a207aa6307b6fad8fb7eff7a3179e9f9796dc2": "2026-12-21T08:59:25.399954+00:00",
@@ -362,6 +363,7 @@
   "c90cc4b390f36c6f2e7a7daac8fffcbb991adb45": "2026-12-21T09:29:14.395573+00:00",
   "c96c3222e362e1d993bda6560dc5d428e4f3bb43": "2026-12-17T08:48:17.142226+00:00",
   "c970430900b36c192e9fa3f75493de52540dd1ef": "2026-12-18T03:17:31.741450+00:00",
+  "c99871f5a67f739a5eb5972e4aa9fe733979e7dc": "2026-12-22T22:05:30.741356+00:00",
   "cad2b818828da3c36b9404e09a302c025fe78322": "2026-12-21T07:28:44.106722+00:00",
   "cb49f2a4b36977c41f7e827e98b95dd40a692eeb": "2026-12-19T22:23:10.507810+00:00",
   "cb4b6a14a44a8628648e265a75a5d8c0df4d229c": "2026-12-16T07:31:56.826463+00:00",
@@ -2523,7 +2525,8 @@
    "group": "market",
    "id": "259ebb63aae742147e17ba50452f831eb6d26e0e",
    "outlets": [
-    "sateconomy.co.kr"
+    "sateconomy.co.kr",
+    "아이뉴스24"
    ],
    "posted_at": null,
    "press": "sateconomy.co.kr",
@@ -2532,7 +2535,8 @@
    "status": "digested",
    "title": "EU·英, 전기차 관세 장벽 완화...K-자동차·배터리 '숨통' 트일듯",
    "titles_norm": [
-    "eu전기차관세장벽완화k자동차배터리숨통트일듯"
+    "eu전기차관세장벽완화k자동차배터리숨통트일듯",
+    "eu전기차규제협상해넘긴다k자동차배터리현지화셈법복잡"
    ],
    "url": "https://sateconomy.co.kr/news/view/1065557047134313"
   },
@@ -2644,6 +2648,24 @@
     "남가주가정용전기차충전콘센트보조금마감임박sce2개프로그램새해부터중단최대4200달러절약"
    ],
    "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE04NXg1SWhJdzF3TXdIekN1VUpRZzAxTHNyQ2RtLVp5N1VBR21mSWsyUElMS3dMbG12RldfQkoxWHNILUxMRXRRU1NZZTg2ZENBY0FCald1RzE2RXZmcG1lWXpWRDlYYXpHTUsyV2M1YXdEWXQwMnNTZGhQbw?oc=5"
+  },
+  {
+   "first_seen": "2026-12-22T22:05:30.741356+00:00",
+   "group": "market",
+   "id": "c99871f5a67f739a5eb5972e4aa9fe733979e7dc",
+   "outlets": [
+    "동아일보"
+   ],
+   "posted_at": null,
+   "press": "동아일보",
+   "published": "2026-12-22T19:32:00+00:00",
+   "source": "naver",
+   "status": "queued",
+   "title": "전기차 폐배터리의 변신, 제주에선 집 난방에 쓴다",
+   "titles_norm": [
+    "전기차폐배터리의변신제주에선집난방에쓴다"
+   ],
+   "url": "https://www.donga.com/news/Society/article/all/20261222/135249901/2"
   }
  ],
  "version": 1
