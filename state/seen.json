@@ -1,6 +1,5 @@
 {
  "digest_sent": [
-  "2026-12-17T17:30",
   "2026-12-18T08:30",
   "2026-12-18T17:30",
   "2026-12-19T08:30",
@@ -9,9 +8,10 @@
   "2026-12-20T17:30",
   "2026-12-21T08:30",
   "2026-12-21T17:30",
-  "2026-12-22T08:30"
+  "2026-12-22T08:30",
+  "2026-12-22T17:30"
  ],
- "saved_at": "2026-12-22T08:02:46.373678+00:00",
+ "saved_at": "2026-12-22T08:32:51.700824+00:00",
  "seen_urls": {
   "0007c0ccabfc1d21156a9161d0d82c763cedab80": "2026-12-22T02:32:06.629669+00:00",
   "004dba41b61e4420a258439283dcd6e158c08720": "2026-12-17T09:53:14.875545+00:00",
@@ -2596,7 +2596,7 @@
    "press": "autodaily.co.kr",
    "published": "2026-12-21T23:54:00+00:00",
    "source": "naver",
-   "status": "queued",
+   "status": "digested",
    "title": "현대차 체코산 전기차, EU 보조금 제외 위기⋯韓 부품 인정 협상 난항",
    "titles_norm": [
     "현대차체코산전기차eu보조금제외위기부품인정협상난항",
@@ -2616,7 +2616,7 @@
    "press": "newsverse.kr",
    "published": "2026-12-22T00:40:00+00:00",
    "source": "naver",
-   "status": "queued",
+   "status": "digested",
    "title": "독일 전기차 구매 보조금, 최대 수혜 차량은 중국산",
    "titles_norm": [
     "독일전기차구매보조금최대수혜차량은중국산"
@@ -2634,7 +2634,7 @@
    "press": "IDNFinancials",
    "published": "2026-12-21T23:40:00+00:00",
    "source": "google",
-   "status": "queued",
+   "status": "digested",
    "title": "혼다 인디아 CEO: 소비자들, 여전히 전기차 잔존가치와 배터리에 우려",
    "titles_norm": [
     "혼다인디아ceo소비자들여전히전기차잔존가치와배터리에우려"
@@ -2652,7 +2652,7 @@
    "press": "동아일보",
    "published": "2026-12-22T01:22:00+00:00",
    "source": "naver",
-   "status": "queued",
+   "status": "digested",
    "title": "‘처치곤란’ 전기차 폐배터리 가정 난방으로 부활",
    "titles_norm": [
     "처치곤란전기차폐배터리가정난방으로부활"
@@ -2674,7 +2674,7 @@
    "press": "뉴스핌",
    "published": "2026-12-22T01:31:00+00:00",
    "source": "naver",
-   "status": "queued",
+   "status": "digested",
    "title": "[2027 경제정책] 재생에너지 1.4조 투입 50GW 달성 목표…전기차 보조금...",
    "titles_norm": [
     "2027경제정책재생에너지14조투입50gw달성목표전기차보조금",
@@ -2718,7 +2718,7 @@
    "press": "sateconomy.co.kr",
    "published": "2026-12-22T02:20:00+00:00",
    "source": "naver",
-   "status": "queued",
+   "status": "digested",
    "title": "EU·英, 전기차 관세 장벽 완화...K-자동차·배터리 '숨통' 트일듯",
    "titles_norm": [
     "eu전기차관세장벽완화k자동차배터리숨통트일듯"
@@ -2736,7 +2736,7 @@
    "press": "매일경제",
    "published": "2026-12-22T02:04:54+00:00",
    "source": "google",
-   "status": "queued",
+   "status": "digested",
    "title": "“2억짜리 車 브레이크 밟았더니 부러졌다”…中화웨이 전기차 2만5000대 리콜",
    "titles_norm": [
     "2억짜리브레이크밟았더니부러졌다화웨이전기차2만5000대리콜"
@@ -2754,7 +2754,7 @@
    "press": "데일리안",
    "published": "2026-12-22T05:36:00+00:00",
    "source": "naver",
-   "status": "queued",
+   "status": "digested",
    "title": "[2027 경방] 전기차 보조금 4000억 더…수소환원제철 지원 두 배",
    "titles_norm": [
     "2027경방전기차보조금4000억더수소환원제철지원두배"
