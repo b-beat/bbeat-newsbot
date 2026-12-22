@@ -11,7 +11,7 @@
   "2026-12-22T08:30",
   "2026-12-22T17:30"
  ],
- "saved_at": "2026-12-22T08:32:51.700824+00:00",
+ "saved_at": "2026-12-22T09:03:12.221877+00:00",
  "seen_urls": {
   "0007c0ccabfc1d21156a9161d0d82c763cedab80": "2026-12-22T02:32:06.629669+00:00",
   "004dba41b61e4420a258439283dcd6e158c08720": "2026-12-17T09:53:14.875545+00:00",
@@ -150,6 +150,7 @@
   "3f87c63c749e4a8f689f7068b77889cb072ba50c": "2026-12-19T01:11:41.723898+00:00",
   "3f92bedd1c1d4736e39fd03d2cda073d9b9be1b0": "2026-12-18T09:54:02.599766+00:00",
   "3fc1e206373380c4b9ab16d29ad6d8df56f469ad": "2026-12-22T01:31:38.681338+00:00",
+  "405a06f0b273370b1c12d98cdcd78f49b05dd3fc": "2026-12-22T09:03:12.221877+00:00",
   "40cf85217601b95fefcc1e288ea5be7cf1dcb38b": "2026-12-17T04:14:59.389453+00:00",
   "40fa8f40fbc9f1ab73166312d8322efa251f8563": "2026-12-19T01:58:12.612519+00:00",
   "4120cfdadc13a6378f6435df5d4d935cf999015c": "2026-12-17T03:14:52.482315+00:00",
@@ -180,6 +181,7 @@
   "54290683b2bbb52d3701ef4974794f47085a6cad": "2026-12-17T08:22:49.792408+00:00",
   "54e803870b33b7939a2c5ea87b1da902da54db34": "2026-12-15T09:31:18.774622+00:00",
   "55315acc9e03f1e32efed28a3406575b602b10fe": "2026-12-17T08:48:17.142226+00:00",
+  "558647b7e1c33a6bd0ebd14d0d442e7173ded234": "2026-12-22T09:03:12.221877+00:00",
   "567e492269c878624ac0d8eb9cba4d83c04f9a76": "2026-12-18T03:17:31.741450+00:00",
   "568232f8c9058da4e512e6612f3c1ad869ed74e9": "2026-12-19T01:58:12.612519+00:00",
   "5683762bdde9d048526f195aa9c91a6f04d64b67": "2026-12-17T10:23:19.155468+00:00",
@@ -2760,6 +2762,24 @@
     "2027경방전기차보조금4000억더수소환원제철지원두배"
    ],
    "url": "https://www.dailian.co.kr/news/view/1730534/?sc=Naver"
+  },
+  {
+   "first_seen": "2026-12-22T09:03:12.221877+00:00",
+   "group": "market",
+   "id": "405a06f0b273370b1c12d98cdcd78f49b05dd3fc",
+   "outlets": [
+    "머니투데이"
+   ],
+   "posted_at": null,
+   "press": "머니투데이",
+   "published": "2026-12-22T08:32:58+00:00",
+   "source": "google",
+   "status": "queued",
+   "title": "'사용후배터리 안전관리 솔루션' 렉시온, ESG 분야 '기업대상'",
+   "titles_norm": [
+    "사용후배터리안전관리솔루션렉시온esg분야기업대상"
+   ],
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFAxa1JINEFHaTRDSlRWX0RQUk5TTnJER1FKLWFxbGRDSWxYX1dQNkp2SERmNFF2eV9Nei1qM242WXJxZ3hUbWlCb2FRZWdPa2ZRcUxrTHRHUzhBSG1Cd3g4eEg4VHdxVHVwcFHSAW9BVV95cUxPVmtJVDFHVnhkVUVBZHFzVk5LaFRVUzhVUWFfcy05d2JGTXkxcEFVeFI3WmtHaGd3b3ZqcWRUX2lNdlpxSGVNWVVVT2p4Q003RXhRQkRGQjBBTm53djVWTWVLb0kwdHU3TkRKN0Jabk0?oc=5"
   }
  ],
  "version": 1
