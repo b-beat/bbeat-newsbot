@@ -11,7 +11,7 @@
   "2026-12-23T08:30",
   "2026-12-23T17:30"
  ],
- "saved_at": "2026-12-23T16:29:32.790576+00:00",
+ "saved_at": "2026-12-23T22:09:26.534545+00:00",
  "seen_urls": {
   "0007c0ccabfc1d21156a9161d0d82c763cedab80": "2026-12-22T02:32:06.629669+00:00",
   "004dba41b61e4420a258439283dcd6e158c08720": "2026-12-17T09:53:14.875545+00:00",
@@ -119,6 +119,7 @@
   "35b71eeb223f9ca5dfe96d65466efe00b1577b6c": "2026-12-20T12:49:07.458020+00:00",
   "35e4dc66f02d9f9c8b99dffb7afb63530ccb435c": "2026-12-20T23:27:03.885358+00:00",
   "3689b23f73b6022e82519c08cde3e349e6afa154": "2026-12-18T00:17:30.878200+00:00",
+  "37149ac14d1fcd2ccce43eae17b911f1f00f5f65": "2026-12-23T22:09:26.534545+00:00",
   "376d3fd0247b9a19620743bd8e1a6ac0b081c393": "2026-12-17T07:52:33.729518+00:00",
   "381b7dd8687c618cd47a80f0887d95560587c625": "2026-12-20T13:56:11.793278+00:00",
   "3adb8c9126f52e5d2e0a569fc9cbc098302af113": "2026-12-17T01:26:43.277477+00:00",
@@ -304,6 +305,7 @@
   "ae4335ea85b7fe3ed076f8e67441751b04d3bfa8": "2026-12-21T02:57:52.251078+00:00",
   "ae6ff73ba09509e7d13eb4ade188179357bcedbb": "2026-12-18T03:17:31.741450+00:00",
   "ae9dd9d276a7ac30586780386ae1c23c85f73dda": "2026-12-22T05:32:21.914537+00:00",
+  "aeaac94a5e55ab7ffeb1d5b277e2789617ebdbba": "2026-12-23T22:09:26.534545+00:00",
   "aeef34c1b761a592567aa944290908cef090015c": "2026-12-23T03:06:51.696777+00:00",
   "afbd387129190a8a110839293ed143f5965f6b61": "2026-12-20T12:49:07.458020+00:00",
   "b0001272fbe7b29e09a00027ab3881affed38db0": "2026-12-23T01:06:11.328975+00:00",
@@ -357,6 +359,7 @@
   "cb49f2a4b36977c41f7e827e98b95dd40a692eeb": "2026-12-19T22:23:10.507810+00:00",
   "cbf24931504a0bd67fda2037e3480916ceaa8ee6": "2026-12-19T03:58:38.331520+00:00",
   "cc6cf85b23575d5098b192b357732f280033a57f": "2026-12-22T02:02:05.640633+00:00",
+  "cc6f2ea2bb9ac074cc455e491ad43c02f2ab8a3e": "2026-12-23T22:09:26.534545+00:00",
   "cc7743b8f904c5df61d5c99849a0b671d76a3cab": "2026-12-22T01:31:38.681338+00:00",
   "cdb82f0939b888c93ddbc18269e04a679210443d": "2026-12-22T01:31:38.681338+00:00",
   "cdded24858e25946b7fc46ca8c39e46b64154569": "2026-12-21T01:27:37.460295+00:00",
@@ -416,10 +419,12 @@
   "f35d58567eacb73bc0e0071caa0ff19b07c54986": "2026-12-22T13:04:53.754850+00:00",
   "f3ea71c1e5b2af4b302265c0e691dbe2588db0b3": "2026-12-18T02:47:22.732198+00:00",
   "f43898fa8a09d811e94a0683689f5a1d59d8cf53": "2026-12-17T03:44:55.539750+00:00",
+  "f551d89b023f7a2b25c22b3916d2133935762c56": "2026-12-23T22:09:26.534545+00:00",
   "f583c86dae6345fa429f500c132d1eb3ab5070cb": "2026-12-21T05:58:44.874499+00:00",
   "f5bf76ac322e8810269c178adbc1bc1bad0b5e0d": "2026-12-19T22:23:10.507810+00:00",
   "f70f90ffbe976c6282bb58b81a14e082f6c05e18": "2026-12-18T07:48:22.354044+00:00",
   "f7dd64defed29fd00f69b55b04c8cbce6dd8fdf1": "2026-12-21T12:30:15.243331+00:00",
+  "f82511671e17555925181f03d2340790bd949347": "2026-12-23T22:09:26.534545+00:00",
   "f83f753146463145b2b62c72a965096653f27988": "2026-12-21T11:29:42.048744+00:00",
   "f872c5f2d67182efbabc1c5d7f338c6fa9519d58": "2026-12-18T01:25:27.375768+00:00",
   "f88495899e0c95ccd7c7bd2047306ead04fc84e4": "2026-12-18T02:47:22.732198+00:00",
@@ -1894,7 +1899,8 @@
    "group": "policy",
    "id": "33930b9e20d2d0c1acbbec78eeef1e2450bef06f",
    "outlets": [
-    "파인드비"
+    "파인드비",
+    "https://www.diarypoint.com/"
    ],
    "posted_at": null,
    "press": "파인드비",
@@ -1903,7 +1909,8 @@
    "status": "digested",
    "title": "[2027 환경지도] 전기차 5,000만 원 넘으면 보조금 반 토막",
    "titles_norm": [
-    "2027환경지도전기차5000만원넘으면보조금반토막"
+    "2027환경지도전기차5000만원넘으면보조금반토막",
+    "전기차보조금2027년43만대로전액지원차값은5000만원미만예정"
    ],
    "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1PV1hGWi1zNjFYNlhzei0zUWVWbmlWX05wRGxFTGp2czRtdXdxc2U4ME52ZmpTaGcwcThSd3N4bWxVNWdWRGxWU1JXV29rNzBMSlpkS3lreTduRkFSVEU1a2RqQmZsZ9IBakFVX3lxTE9Rci1HcFBBUDltRW1kVjZDZ3pIT1o5TDExY1F3NjBobUxWb1RvVzFsYjVtejY1MW9tU0FVMUZ0c0cwVTQ3WGhYRFVzSHJ6WnRtNVY5M0QtVzRIb2ZhVGlsenFIcmV2bVJXUnc?oc=5"
   },
@@ -2623,6 +2630,61 @@
     "리비텍골프카용배터리구독실시간관제시스템현장테스트모집"
    ],
    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE44Nkp5WHI3cHJYZ1I0U0NaeWhyWEtzWXdoRV9lc2NzRENsa3FMR1FMYk5RWjdUQi1FV29Sb3h1dHlQWGtydFIxZTdXckdVQ0FranFPQTBnZlpGUS1iY3gwaVhpN1dwWFFBaWNpck0wbw?oc=5"
+  },
+  {
+   "first_seen": "2026-12-23T22:09:26.534545+00:00",
+   "group": "safety",
+   "id": "37149ac14d1fcd2ccce43eae17b911f1f00f5f65",
+   "outlets": [
+    "옥천신문"
+   ],
+   "posted_at": null,
+   "press": "옥천신문",
+   "published": "2026-12-23T17:23:42+00:00",
+   "source": "google",
+   "status": "queued",
+   "title": "[사건사고] 읍 매화리 가정용 전기차충전기 화재…165만원 재산피해",
+   "titles_norm": [
+    "읍매화리가정용전기차충전기화재165만원재산피해"
+   ],
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9zaGc1LTZDUDRYTDJGQ1FWaFljU3NvWk5sZW0zN2lfNnFjaldEdFdjblJ3WUFIU203LS0wZm5PaUlKeEVUdUx4d3ROWG5zWEhaNEZhWmEta0lLSHliM0stYmhmY1B1bzZnLXc?oc=5"
+  },
+  {
+   "first_seen": "2026-12-23T22:09:26.534545+00:00",
+   "group": "policy",
+   "id": "f551d89b023f7a2b25c22b3916d2133935762c56",
+   "outlets": [
+    "글로벌이코노믹",
+    "g-enews.com"
+   ],
+   "posted_at": null,
+   "press": "g-enews.com",
+   "published": "2026-12-23T20:58:00+00:00",
+   "source": "naver",
+   "status": "queued",
+   "title": "기아 슬로바키아 전기차, EU 보조금 막히나…부품 규제 내년으로",
+   "titles_norm": [
+    "기아슬로바키아전기차eu보조금막히나부품규제내년으로"
+   ],
+   "url": "https://www.g-enews.com/view.php?ud=2026122405421134802bd56fbc3c_1"
+  },
+  {
+   "first_seen": "2026-12-23T22:09:26.534545+00:00",
+   "group": "market",
+   "id": "f82511671e17555925181f03d2340790bd949347",
+   "outlets": [
+    "news2day.co.kr"
+   ],
+   "posted_at": null,
+   "press": "news2day.co.kr",
+   "published": "2026-12-23T21:32:00+00:00",
+   "source": "naver",
+   "status": "queued",
+   "title": "[N2 포커스] 배터리 3사, AI·전력망 ESS로 '승부수'…전기차 캐즘 돌파...",
+   "titles_norm": [
+    "배터리3사ai전력망ess로승부수전기차캐즘돌파"
+   ],
+   "url": "https://www.news2day.co.kr/article/20261223500202"
   }
  ],
  "version": 1
