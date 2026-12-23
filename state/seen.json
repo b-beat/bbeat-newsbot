@@ -11,7 +11,7 @@
   "2026-12-23T08:30",
   "2026-12-23T17:30"
  ],
- "saved_at": "2026-12-23T10:08:13.870825+00:00",
+ "saved_at": "2026-12-23T11:08:29.853538+00:00",
  "seen_urls": {
   "0007c0ccabfc1d21156a9161d0d82c763cedab80": "2026-12-22T02:32:06.629669+00:00",
   "004dba41b61e4420a258439283dcd6e158c08720": "2026-12-17T09:53:14.875545+00:00",
@@ -300,6 +300,7 @@
   "a9f884faeba59300897316311587a06ed65ab902": "2026-12-22T17:56:10.505447+00:00",
   "ac9290fc254e3aae343632956b45c37facfa6ff5": "2026-12-17T08:22:49.792408+00:00",
   "ad2c0ac9b9c243119106572fa54e32cd36c409b7": "2026-12-18T00:47:11.966781+00:00",
+  "adf5f3461260c582e39b45ed677f12b8e3abdc4e": "2026-12-23T11:08:29.853538+00:00",
   "ae4335ea85b7fe3ed076f8e67441751b04d3bfa8": "2026-12-21T02:57:52.251078+00:00",
   "ae6ff73ba09509e7d13eb4ade188179357bcedbb": "2026-12-18T03:17:31.741450+00:00",
   "ae9dd9d276a7ac30586780386ae1c23c85f73dda": "2026-12-22T05:32:21.914537+00:00",
@@ -376,6 +377,7 @@
   "d90f298a448fabf52c8c4374b411e3233367dffb": "2026-12-18T06:18:03.464817+00:00",
   "d9c6948bb2031d8fbe1dd04c24a1fae76065c552": "2026-12-22T04:02:13.373395+00:00",
   "da112bcbdf85ff6e680493208b91c145715c841d": "2026-12-21T02:57:52.251078+00:00",
+  "dadef6eb0e04b0019e58fa62b2bb9cbb0204989b": "2026-12-23T11:08:29.853538+00:00",
   "daff62e2844edde2f400e681f11fd97e0ddcc6c6": "2026-12-18T01:25:27.375768+00:00",
   "db047ea3670fc4f232bba2553377d6c206a540df": "2026-12-22T05:32:21.914537+00:00",
   "db3b5240446d82b13fbce8f35178b49780a38df6": "2026-12-22T04:02:13.373395+00:00",
@@ -2339,7 +2341,8 @@
    "group": "market",
    "id": "6b376c8c732e2c59a91631774546d81e64caa093",
    "outlets": [
-    "sateconomy.co.kr"
+    "sateconomy.co.kr",
+    "토요경제"
    ],
    "posted_at": null,
    "press": "sateconomy.co.kr",
@@ -2584,6 +2587,24 @@
     "신안군전기차보조금추가지원하반기보급규모83대로확대"
    ],
    "url": "https://www.joongangenews.com/news/articleView.html?idxno=573155"
+  },
+  {
+   "first_seen": "2026-12-23T11:08:29.853538+00:00",
+   "group": "market",
+   "id": "dadef6eb0e04b0019e58fa62b2bb9cbb0204989b",
+   "outlets": [
+    "IDNFinancials"
+   ],
+   "posted_at": null,
+   "press": "IDNFinancials",
+   "published": "2026-12-23T11:00:00+00:00",
+   "source": "google",
+   "status": "queued",
+   "title": "LFP 배터리로 전기차 생산 비용 최대 29% 절감 가능성",
+   "titles_norm": [
+    "lfp배터리로전기차생산비용최대29절감가능성"
+   ],
+   "url": "https://news.google.com/rss/articles/CBMiwAJBVV95cUxOcmRkRkhSSjYyQzU5R1pBT3MxYVlabklZeDBzaHdfemRnclp5azRUUVF6MnFaVlRpX0Q1RUlZYThiWW5XaDZMMzQ1UVdZU3ZaRmNsckVXUjlaX3d1NmRNTzY4OWZvRUl5NWVIZExSdjdLdnlrZGNvTUZnN2U4eHUyV1U1dW0zTFpUUi04bWNnQUttelQ1UDFsM0s5UkV1dXVGTGN3MTVRbVBhUVpXUC1LV2ZqUW1GdU9ZR1dGVjVDVFQ0cjZhOERhYzZicFQteEJGLTRHUG9nX0IzUkdWQmwzZ1c3LWN6QkxTdEJtX19NMzlHczFOZUE5b1hVUDExenJyUlVIdWlrRWlIZnJLWFFrV0x3aXdMTFFVRmtEQlhTdldpSXhhTFhnYUdwdEdKTlBhNHcteWdzQzMzcW42MU9DaA?oc=5"
   }
  ],
  "version": 1
