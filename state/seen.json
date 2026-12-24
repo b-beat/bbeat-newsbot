@@ -11,7 +11,7 @@
   "2026-12-23T17:30",
   "2026-12-24T08:30"
  ],
- "saved_at": "2026-12-23T23:39:51.028230+00:00",
+ "saved_at": "2026-12-24T00:09:40.037803+00:00",
  "seen_urls": {
   "0007c0ccabfc1d21156a9161d0d82c763cedab80": "2026-12-22T02:32:06.629669+00:00",
   "004dba41b61e4420a258439283dcd6e158c08720": "2026-12-17T09:53:14.875545+00:00",
@@ -175,6 +175,7 @@
   "58817c63cad507ec2a1eaaaeac1692ee995e0fb7": "2026-12-18T02:47:22.732198+00:00",
   "58de669133b585886a95c2898f6de816c1a1c846": "2026-12-22T06:32:29.304636+00:00",
   "593459daa292549180be8a2b05022588ae175bbf": "2026-12-17T13:14:32.913458+00:00",
+  "59577942fe8e1b8ff0b414b74d025a1f2c1d2484": "2026-12-24T00:09:40.037803+00:00",
   "596b414ede01d4122cbcfa337ad17621206d0d85": "2026-12-21T02:27:47.801093+00:00",
   "59c28f165d46b2d1609350a90c816ac5cc9296a7": "2026-12-22T01:31:38.681338+00:00",
   "59e0fb927bd63111d5250206c5e159ece6ddbe99": "2026-12-23T04:37:10.964532+00:00",
@@ -317,6 +318,7 @@
   "b46a8b498d0381dd2d32cba5a9759beb3d246803": "2026-12-18T01:25:27.375768+00:00",
   "b473bc65b5063816869c116203a129345eb46bab": "2026-12-18T02:17:18.828316+00:00",
   "b5142e7042f5266e89d2b4ed3d2b4c6d9b23a402": "2026-12-21T06:28:37.646143+00:00",
+  "b54dd7ca04fd3493a2521ef38874893914d07642": "2026-12-24T00:09:40.037803+00:00",
   "b5a8812707bfe09c529c6853444e01ad7853e6dd": "2026-12-20T06:55:06.218632+00:00",
   "b5f0795b8148eaf50704296dd8b48d418478e2e3": "2026-12-21T13:30:12.607779+00:00",
   "b6bcb09091729ec0dfe55a1efa630772a8015d2f": "2026-12-17T00:47:36.289954+00:00",
@@ -2666,6 +2668,42 @@
     "배터리3사ai전력망ess로승부수전기차캐즘돌파"
    ],
    "url": "https://www.news2day.co.kr/article/20261223500202"
+  },
+  {
+   "first_seen": "2026-12-24T00:09:40.037803+00:00",
+   "group": "market",
+   "id": "b54dd7ca04fd3493a2521ef38874893914d07642",
+   "outlets": [
+    "재경일보"
+   ],
+   "posted_at": null,
+   "press": "재경일보",
+   "published": "2026-12-23T23:35:00+00:00",
+   "source": "google",
+   "status": "queued",
+   "title": "전기차 방전 대응부터 전고체 배터리까지 기술 경쟁",
+   "titles_norm": [
+    "전기차방전대응부터전고체배터리까지기술경쟁"
+   ],
+   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1jUVlFYVJYcC1hb19sY1NSRjUxcEg3eXFaSkkyU2JqYzRqTURabUJiQkZpMzNrSzZUMW1tNHJUc0JGMk9Hb2NPZDkzSQ?oc=5"
+  },
+  {
+   "first_seen": "2026-12-24T00:09:40.037803+00:00",
+   "group": "safety",
+   "id": "59577942fe8e1b8ff0b414b74d025a1f2c1d2484",
+   "outlets": [
+    "시흥저널"
+   ],
+   "posted_at": null,
+   "press": "시흥저널",
+   "published": "2026-12-23T23:49:32+00:00",
+   "source": "google",
+   "status": "queued",
+   "title": "소래초·배곧광장 공영주차장, 전기차 화재 AI 감지 시스템 도입",
+   "titles_norm": [
+    "소래초배곧광장공영주차장전기차화재ai감지시스템도입"
+   ],
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBQMUJRVFVHb1RKOFlMSEV0SjRGbXhqNjZTV0pLZUV3aTN3VTM3Q0dQcUc0c2tHY3V5RE10TEx1Qjg4ODljbzl4Z3huRjRrRnhHd1I4cGdDb3AyQ05ldVZqUEcxMWdjQWc?oc=5"
   }
  ],
  "version": 1
