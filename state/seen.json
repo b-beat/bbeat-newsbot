@@ -11,7 +11,7 @@
   "2026-12-23T17:30",
   "2026-12-24T08:30"
  ],
- "saved_at": "2026-12-24T02:10:04.465220+00:00",
+ "saved_at": "2026-12-24T02:27:09.023421+00:00",
  "seen_urls": {
   "0007c0ccabfc1d21156a9161d0d82c763cedab80": "2026-12-22T02:32:06.629669+00:00",
   "004dba41b61e4420a258439283dcd6e158c08720": "2026-12-17T09:53:14.875545+00:00",
@@ -431,6 +431,7 @@
   "fc8d6f6caa0da35ade38bbaec4df769ccff54a22": "2026-12-17T08:48:17.142226+00:00",
   "fcc124fda0c2b636d5dbfa1c896f3391dc7d98c1": "2026-12-21T11:29:42.048744+00:00",
   "fd279419e83b42482240e28e1417c59ed4448aef": "2026-12-21T09:59:20.762606+00:00",
+  "fd57207ae7ec9e4c7a97d2b9989eef12d90414c2": "2026-12-24T02:27:09.023421+00:00",
   "fd84416ccf58832aa7b7b5d44fca49161888f92f": "2026-12-22T02:02:05.640633+00:00",
   "fefd0419c659b9ae888daa3700a7b1b1f53fb989": "2026-12-18T08:48:46.774878+00:00"
  },
@@ -2253,7 +2254,8 @@
    "group": "market",
    "id": "11af569a0f069d1fe22313e5368796f807b17c07",
    "outlets": [
-    "토큰포스트"
+    "토큰포스트",
+    "getnews.co.kr"
    ],
    "posted_at": null,
    "press": "토큰포스트",
@@ -2262,7 +2264,8 @@
    "status": "digested",
    "title": "EU 배터리 전기차, 신차 등록 비중 24.2%…하이브리드 우위",
    "titles_norm": [
-    "eu배터리전기차신차등록비중242하이브리드우위"
+    "eu배터리전기차신차등록비중242하이브리드우위",
+    "엔카비대면중고차구매비중보니하이브리드전기차디젤추월"
    ],
    "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5FTXhET1FUWXFVZGZoRVpyRjE2N1B0eWRrOG8wcHJTcFJ1WlNZaTlBRmtabmVQM0FVSEp6UnFKbXR1SHNnLWJIOHVRMXdObm0tUVVUQWdPNNIBXEFVX3lxTE45Tk01UHhCbzBKQTRLNFJmNGxHekpmX1ZHRm9BejVrRjhOd1V3X0lSM1ZZLVpYTXZodTB5cXJ4RjZwZkhBSmh5MGtNUWxjUHcwUnpCQU5Qa214SV95?oc=5"
   },
