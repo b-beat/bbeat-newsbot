@@ -11,7 +11,7 @@
   "2026-12-23T17:30",
   "2026-12-24T08:30"
  ],
- "saved_at": "2026-12-24T06:11:18.477200+00:00",
+ "saved_at": "2026-12-24T06:41:25.997906+00:00",
  "seen_urls": {
   "0007c0ccabfc1d21156a9161d0d82c763cedab80": "2026-12-22T02:32:06.629669+00:00",
   "004dba41b61e4420a258439283dcd6e158c08720": "2026-12-17T09:53:14.875545+00:00",
@@ -23,7 +23,6 @@
   "06ae07479b8a01bb8babfc351b962a01c061f10d": "2026-12-22T00:01:15.742954+00:00",
   "06bbf1307d15cdf54d268acc613b6f244c6de8de": "2026-12-21T05:28:33.603441+00:00",
   "06c10a4f73011964567f6fd56d21208f8e8c21bb": "2026-12-18T09:54:02.599766+00:00",
-  "075f9c06638f1d40cccce6557f88feb9afa621e3": "2026-12-17T06:22:28.952492+00:00",
   "07f4925f1a7a5ee238674052d835ac734fbda629": "2026-12-22T01:31:38.681338+00:00",
   "08457fd2a07be3669b188961890ef9caaafd87ca": "2026-12-22T05:32:21.914537+00:00",
   "091559b7a0902be84f06bd0b4a5c9d711cf096ed": "2026-12-19T00:58:04.453900+00:00",
@@ -80,7 +79,6 @@
   "21b91ce122da1f2ff8880164ea2ee85e002d845e": "2026-12-24T05:11:06.489908+00:00",
   "225c1479e480507238f35ba516389d96393375ae": "2026-12-21T02:27:47.801093+00:00",
   "22754882411d1e9b49c529e388940a5f6c8aa9a5": "2026-12-19T22:23:10.507810+00:00",
-  "233d83def9dea7fcfa3d1c9e2d75c938c9106214": "2026-12-17T06:22:28.952492+00:00",
   "24dcc9fb8798990384488458209cbd7f08e08f17": "2026-12-17T08:48:17.142226+00:00",
   "25057190a36f02cfedccd4c84ab33c1a4ddef807": "2026-12-22T05:32:21.914537+00:00",
   "255835bf2350eaf7e92b27f9d93c47ac5b201fc5": "2026-12-18T11:57:28.476932+00:00",
@@ -183,7 +181,6 @@
   "5d96ce422d0cbef3af9c4f7d87928b831c45fac5": "2026-12-18T07:08:45.323994+00:00",
   "5e76e609b01dd5a87395e21caed022da85b30b77": "2026-12-24T06:11:18.477200+00:00",
   "5f7e2c22617170825da8e6e259cc784d100e918d": "2026-12-18T13:57:31.669906+00:00",
-  "60c43470d8207947cb63caefd9c48abd5490ba84": "2026-12-17T06:22:28.952492+00:00",
   "6157ca19fc837b2e189c59eab3aa2f4acc0f6f20": "2026-12-23T16:29:32.790576+00:00",
   "61699fc1bd0957d645625df282e736e4c0f864e4": "2026-12-17T06:52:25.714272+00:00",
   "61b6137a5b59cec2431a4f67d110dfd48d1eb3c1": "2026-12-19T22:23:10.507810+00:00",
@@ -328,6 +325,7 @@
   "baa6b03083328407a54a2baf2729120ec126a97b": "2026-12-18T03:17:31.741450+00:00",
   "bc7eb2d37903072f8e6eb327ef7d999925799ded": "2026-12-18T08:18:54.384558+00:00",
   "bcfb643e9c0b32af8dd1eb5b13471ec5a6cae45b": "2026-12-22T01:31:38.681338+00:00",
+  "bd396ef319776b548ddcb7b1ec663ba9b9fbe1eb": "2026-12-24T06:41:25.997906+00:00",
   "bd70d73a8bed4ca5d7cd0eac741a576bef1b3b03": "2026-12-18T06:18:03.464817+00:00",
   "be4f82f6c9405c9a2262b75f968e4daea025054d": "2026-12-22T02:02:05.640633+00:00",
   "be98455cbb3f94aa9d151514188ea52b09708f2b": "2026-12-22T09:33:08.709031+00:00",
@@ -437,45 +435,6 @@
   "fefd0419c659b9ae888daa3700a7b1b1f53fb989": "2026-12-18T08:48:46.774878+00:00"
  },
  "stories": [
-  {
-   "first_seen": "2026-12-17T06:22:28.952492+00:00",
-   "group": "market",
-   "id": "233d83def9dea7fcfa3d1c9e2d75c938c9106214",
-   "outlets": [
-    "데일리연합"
-   ],
-   "posted_at": null,
-   "press": "데일리연합",
-   "published": "2026-12-17T04:10:03+00:00",
-   "source": "google",
-   "status": "digested",
-   "title": "[ESG특집] 영국 전기차 의무판매 목표 완화 논란…한국車 수출·배터리 투자에 던진 변수",
-   "titles_norm": [
-    "영국전기차의무판매목표완화논란한국수출배터리투자에던진변수"
-   ],
-   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1NS3pCRnZoeW1wdXBmcUFCQTk4ZnJhWWxXRUNHWlFuaVV2VHVzdWwyM1NRU1I3VFVPVHVFNmVZRkR4UkpxRVpmUVN1YzlsZzFJLVlkLWVxYWdnTFU?oc=5"
-  },
-  {
-   "first_seen": "2026-12-17T06:22:28.952492+00:00",
-   "group": "market",
-   "id": "60c43470d8207947cb63caefd9c48abd5490ba84",
-   "outlets": [
-    "뉴시스",
-    "KIPOST",
-    "지디넷코리아",
-    "이슈투데이"
-   ],
-   "posted_at": null,
-   "press": "뉴시스",
-   "published": "2026-12-17T05:11:08+00:00",
-   "source": "google",
-   "status": "digested",
-   "title": "견고한 접착과 정밀 탈착을 동시에…테사와 트럼프, 전기차 배터리 위해 접착과 레이저 기술 결합",
-   "titles_norm": [
-    "견고한접착과정밀탈착을동시에테사와트럼프전기차배터리위해접착과레이저기술결합"
-   ],
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBnSlVJWmppNjVRRV9faC1oSHNBakNMWWIzUkdkSFBuTDk0Vlctcm5pR0ktSi0taG8xMHIybTFhX2V6MFVhQTFOMVQweHhfV2FzWWtzUmhhMW1sby1Id2pRMw?oc=5"
-  },
   {
    "first_seen": "2026-12-17T07:22:29.825275+00:00",
    "group": "safety",
@@ -2606,7 +2565,8 @@
    "group": "market",
    "id": "94504a46e3074ecda82dd5c900b0e66ccd876cfd",
    "outlets": [
-    "뉴스와이어"
+    "뉴스와이어",
+    "elec4"
    ],
    "posted_at": null,
    "press": "뉴스와이어",
@@ -2615,7 +2575,8 @@
    "status": "queued",
    "title": "한스네트워크 컨소시엄, 제주서 워크숍 개최… ‘AI 중고 전기차 배터리 진단’ 과제 추진",
    "titles_norm": [
-    "한스네트워크컨소시엄제주서워크숍개최ai중고전기차배터리진단과제추진"
+    "한스네트워크컨소시엄제주서워크숍개최ai중고전기차배터리진단과제추진",
+    "한스네트워크컨소시엄ai중고전기차배터리진단추진"
    ],
    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBaT3RGTVh3ajUtYXVLRm1HYWItdERia3lSM3BaM3pCVms4aDVsMUhJdHc3T0dxUmh3b0pGR0VoVWRJdWtiaXdwVE1HR2ZoUXlETXQ2SVZubHM0UG9PTjI4?oc=5"
   },
