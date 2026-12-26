@@ -11,7 +11,7 @@
   "2026-12-26T08:30",
   "2026-12-26T17:30"
  ],
- "saved_at": "2026-12-26T08:59:26.915508+00:00",
+ "saved_at": "2026-12-26T15:39:03.225506+00:00",
  "seen_urls": {
   "0007c0ccabfc1d21156a9161d0d82c763cedab80": "2026-12-22T02:32:06.629669+00:00",
   "027ae5c668b32ed630804cd0b0ffc2e7a82f3a76": "2026-12-25T09:27:26.419209+00:00",
@@ -24,13 +24,12 @@
   "06bbf1307d15cdf54d268acc613b6f244c6de8de": "2026-12-21T05:28:33.603441+00:00",
   "07f4925f1a7a5ee238674052d835ac734fbda629": "2026-12-22T01:31:38.681338+00:00",
   "08457fd2a07be3669b188961890ef9caaafd87ca": "2026-12-22T05:32:21.914537+00:00",
+  "094d119c02bd8359066564a9138d26f7b60c7989": "2026-12-26T15:39:03.225506+00:00",
   "0986940cbbc134e945eb0b9320c9cf412297a150": "2026-12-21T05:58:44.874499+00:00",
   "0a38dbc6a6a740049557d96a5d313ab9a1127118": "2026-12-22T02:02:05.640633+00:00",
   "0a612801085f6602f5a8ca5e0d5e79783c258eda": "2026-12-22T01:31:38.681338+00:00",
   "0b56a2fbafcb4eed6eb8f7d0205f968b1c4fe5ed": "2026-12-21T00:57:23.392127+00:00",
   "0bb99562063ab128a529fc3e23bc51d11629bbb8": "2026-12-21T17:50:25.162274+00:00",
-  "0c521825200b6dfbaebc65f466a39d5ccf41a7fc": "2026-12-19T10:06:54.460312+00:00",
-  "0d8087023b1cd9beb344e1ed8d48ca52a90c7d85": "2026-12-19T09:37:07.463241+00:00",
   "0df8763cc61911a4a178a5b19052f98717cd5f78": "2026-12-23T06:37:27.276252+00:00",
   "0f776f89a3dce782dca61d875c059d2bd04e38ab": "2026-12-22T02:02:05.640633+00:00",
   "0fe113d56d326a61d7b4af175126a3be11d233a5": "2026-12-21T06:28:37.646143+00:00",
@@ -47,7 +46,6 @@
   "16bca7ee55bbb5e80f85b262b4b47d5464ea8e55": "2026-12-23T02:06:46.813911+00:00",
   "1709f32e22daeceb861954a6b704c58c8bf2cc18": "2026-12-23T09:38:08.973387+00:00",
   "1807fb4d19261dce2916680cd86bc0eb8036e5b5": "2026-12-22T01:01:31.312355+00:00",
-  "181709a01337f8eb7c7ad505f5a2d4d09cffb557": "2026-12-19T13:23:00.216884+00:00",
   "1820e5a39615c1526cf8ce3fc6a3839aeb0784e3": "2026-12-21T06:28:37.646143+00:00",
   "182d8d1a4faf86f66f23df7d409c2627982aa40c": "2026-12-20T13:26:13.500845+00:00",
   "1857558429bb490280aaa9180fb1319075b3d0a4": "2026-12-22T00:31:28.479847+00:00",
@@ -69,6 +67,7 @@
   "25057190a36f02cfedccd4c84ab33c1a4ddef807": "2026-12-22T05:32:21.914537+00:00",
   "259ebb63aae742147e17ba50452f831eb6d26e0e": "2026-12-22T02:32:06.629669+00:00",
   "264e72795049a8bbec6956ba657e121b00c38eb8": "2026-12-22T01:31:38.681338+00:00",
+  "2679e4e228735fd91a40f84dc2282a433fd712f6": "2026-12-26T15:39:03.225506+00:00",
   "272584dcbf0fb8b2033aa6934e320a2515435952": "2026-12-22T04:02:13.373395+00:00",
   "276b25275402e66f35d0c24dae17f0f05119fd50": "2026-12-22T05:32:21.914537+00:00",
   "2773c747a65a60a71d989d18061a2fe96de97f27": "2026-12-23T03:37:04.362441+00:00",
@@ -118,8 +117,10 @@
   "4ed375d42d31b25dd71c4522276ccb1719db3202": "2026-12-22T10:03:18.240680+00:00",
   "4fba5f7930d3199a97936260680bd5cb090f8d4f": "2026-12-19T22:23:10.507810+00:00",
   "4fcfe1474103344188ab2f5ff38d288e8040d70e": "2026-12-26T08:59:26.915508+00:00",
+  "50ca50b6498d04afb7e24d33f5e247526c28400e": "2026-12-26T15:39:03.225506+00:00",
   "50e885f14804092eab1e91851372756031208be2": "2026-12-20T10:55:40.242763+00:00",
   "558647b7e1c33a6bd0ebd14d0d442e7173ded234": "2026-12-22T09:03:12.221877+00:00",
+  "55dda122394e126fe57647625a3e0bc7d1073479": "2026-12-26T15:39:03.225506+00:00",
   "57022f4f7332fc988e0c0a165d68135621bff0db": "2026-12-21T01:57:39.534430+00:00",
   "5722e554f875eba26b9d3190512d33c25dd1c20c": "2026-12-22T02:02:05.640633+00:00",
   "57b053ba2a45c18e0d1f69df145e5ac9297f6842": "2026-12-23T03:06:51.696777+00:00",
@@ -139,7 +140,6 @@
   "6157ca19fc837b2e189c59eab3aa2f4acc0f6f20": "2026-12-23T16:29:32.790576+00:00",
   "61b6137a5b59cec2431a4f67d110dfd48d1eb3c1": "2026-12-19T22:23:10.507810+00:00",
   "6459c83546524dea900a8aaf3cab5ece1074cf2a": "2026-12-24T07:41:39.887767+00:00",
-  "651bd2be7f3ab2e8a61f32242a2a06a6f0c5c364": "2026-12-19T10:37:01.844059+00:00",
   "65b64d4e3bb063a4a6b9b78dfbb5679063d05629": "2026-12-21T05:58:44.874499+00:00",
   "692d94613fd7beb6634bf9d5f07c7b22925b57fb": "2026-12-22T02:32:06.629669+00:00",
   "69632d52a6b0c6272a1ecfc7867defcddef36b54": "2026-12-21T02:57:52.251078+00:00",
@@ -153,6 +153,7 @@
   "70b18923e1e5f5235910c05b4b3d9abea4a289b9": "2026-12-25T02:26:36.779286+00:00",
   "714dab7d26dad586738b3c65b77d6471bbb599cb": "2026-12-21T06:28:37.646143+00:00",
   "718023e91f642a3964e7c04edac78d38e23c4a4e": "2026-12-26T02:14:17.211284+00:00",
+  "7237249b73bb856837f4c1c090245cf2f6712a78": "2026-12-26T15:39:03.225506+00:00",
   "72e2d3f44cd7b9905a0da63ddca395df13101f5b": "2026-12-22T23:05:59.419098+00:00",
   "7452c435473220c47c597d44126915e0485256b7": "2026-12-21T23:31:20.249856+00:00",
   "7477ed99fc3573f669bd81570f819b5467907971": "2026-12-23T00:36:01.841889+00:00",
@@ -167,7 +168,6 @@
   "7c52adcb1e4c30f31220ffc9720f837fb7468c84": "2026-12-22T02:02:05.640633+00:00",
   "7c5869f6948a0f9f3df8f2dc6bad85b039f6bf31": "2026-12-23T12:38:43.653409+00:00",
   "7e274f8c7291a3049ca1df85fd43c52ddb9d9d5b": "2026-12-22T01:31:38.681338+00:00",
-  "7e58f84598d70874b8d920cf2927c1882d693422": "2026-12-19T12:07:18.147488+00:00",
   "7fcab89549b7c2eb52393899434cc101dea53447": "2026-12-21T09:59:20.762606+00:00",
   "805c0ac924e70815941fd74307b408aee07217c4": "2026-12-21T07:28:44.106722+00:00",
   "81676d5608bda9095619cf4898b3ded0400e6c92": "2026-12-20T12:49:07.458020+00:00",
@@ -183,13 +183,13 @@
   "89e09c099e9ac88fe06c93a7c4e0563514d89c4e": "2026-12-21T01:57:39.534430+00:00",
   "8af55c4a1f617058212c95f44b09b983adae4b74": "2026-12-21T05:58:44.874499+00:00",
   "8c33cf66e531f8142bbc103ba06ba8a00e17031f": "2026-12-22T23:05:59.419098+00:00",
+  "8d4a9c916f6644c7ab345bc48e7b91485a03ca17": "2026-12-26T15:39:03.225506+00:00",
   "8d8d2f0b035187888940c14a1ec658fd0a2e64a2": "2026-12-26T02:14:17.211284+00:00",
   "8f4f3792b5d804ef912143dd97922934f6a05d98": "2026-12-21T03:58:04.833502+00:00",
   "8fc4cb03856c6a721ddcd012772f259e338f54ed": "2026-12-20T12:49:07.458020+00:00",
   "8fcd22c39ba520998da5e6d1ad096362a33a0d4f": "2026-12-25T09:27:26.419209+00:00",
   "8fee6cdf78b59aec5961550ed7757f251223a650": "2026-12-22T01:31:38.681338+00:00",
   "9087d7321adac93dbd437a90ad86aec99a5e3631": "2026-12-21T09:59:20.762606+00:00",
-  "90d82f7fb4c3705379927ff9c52bcb3d89e36436": "2026-12-19T09:37:07.463241+00:00",
   "914e3eb984182db8f5fb546215a108e8325266d0": "2026-12-23T01:36:33.599261+00:00",
   "919a70461e4e46d10aa80631903db6ee4a2f52bf": "2026-12-21T06:28:37.646143+00:00",
   "937151f9d18cd51d77de0354e9ecce33e71b1d03": "2026-12-21T11:29:42.048744+00:00",
@@ -206,7 +206,6 @@
   "9ea46bc8c0ceb376d0aa98fca0994cb0603bc7f2": "2026-12-21T17:50:25.162274+00:00",
   "9ff615eee23e527665c1e3b4b442ed1cb502e0a8": "2026-12-19T22:23:10.507810+00:00",
   "a058e4cfa7ec20ce051eef769193423efbab2c2c": "2026-12-24T07:11:32.500776+00:00",
-  "a07f46b29c03f7dc5ddcfe2c524c43be699253d2": "2026-12-19T10:37:01.844059+00:00",
   "a0df938eb40be6730f852fec91bf85c34312f0b6": "2026-12-21T17:50:25.162274+00:00",
   "a1c7340b0dff3c2ee4f28bfc5e06bd1da782f176": "2026-12-24T00:39:46.038346+00:00",
   "a34daee8d421cce7fd826e2b8edb212b9bd7077e": "2026-12-22T01:31:38.681338+00:00",
@@ -276,7 +275,6 @@
   "ced9183568e8e4fb70ab8868e23aca94ca168311": "2026-12-20T01:53:54.276148+00:00",
   "d022107fbc624f9e933c76bac8e7d66096141fbe": "2026-12-20T11:55:50.819234+00:00",
   "d16d137597cb648dbf03fa21223e9265f71a5244": "2026-12-24T16:49:21.394096+00:00",
-  "d47fccba9f8beb5e520a715318e338101eb4e45f": "2026-12-19T12:52:40.362784+00:00",
   "d4d214bdb596674b1c4340b07edf542d88f85fc6": "2026-12-25T09:27:26.419209+00:00",
   "d677d75ac5e818c57015f7521a7df8578575aecb": "2026-12-22T22:35:37.678643+00:00",
   "d67c10c6f100c526a3752219f9e138d56357a11a": "2026-12-24T04:41:00.962172+00:00",
@@ -288,7 +286,6 @@
   "dadef6eb0e04b0019e58fa62b2bb9cbb0204989b": "2026-12-23T11:08:29.853538+00:00",
   "db047ea3670fc4f232bba2553377d6c206a540df": "2026-12-22T05:32:21.914537+00:00",
   "db3b5240446d82b13fbce8f35178b49780a38df6": "2026-12-22T04:02:13.373395+00:00",
-  "dc8dd3852ae23d2a6e552b1712622cffca117db6": "2026-12-19T14:23:14.332761+00:00",
   "dd299bb751755e0270db34c8ccdffd81f67c2568": "2026-12-25T09:27:26.419209+00:00",
   "de2a9d2f467e70f520f08e8d096e422e0c3dd3ee": "2026-12-21T00:27:14.730438+00:00",
   "df1492155028f6e16aa125ef7a3980a112b684a1": "2026-12-22T22:35:37.678643+00:00",
@@ -328,82 +325,6 @@
   "fd84416ccf58832aa7b7b5d44fca49161888f92f": "2026-12-22T02:02:05.640633+00:00"
  },
  "stories": [
-  {
-   "first_seen": "2026-12-19T09:37:07.463241+00:00",
-   "group": "policy",
-   "id": "90d82f7fb4c3705379927ff9c52bcb3d89e36436",
-   "outlets": [
-    "매일경제 마켓",
-    "매일경제"
-   ],
-   "posted_at": null,
-   "press": "매일경제",
-   "published": "2026-12-19T09:21:00+00:00",
-   "source": "naver",
-   "status": "digested",
-   "title": "“원전도 무탄소”라던 정부…전기차 보조금 우대선 ‘쏙’ 뺐다",
-   "titles_norm": [
-    "원전도무탄소라던정부전기차보조금우대선쏙뺐다"
-   ],
-   "url": "https://www.mk.co.kr/article/12238413"
-  },
-  {
-   "first_seen": "2026-12-19T10:06:54.460312+00:00",
-   "group": "policy",
-   "id": "0c521825200b6dfbaebc65f466a39d5ccf41a7fc",
-   "outlets": [
-    "이투데이"
-   ],
-   "posted_at": null,
-   "press": "이투데이",
-   "published": "2026-12-19T06:35:00+00:00",
-   "source": "google",
-   "status": "digested",
-   "title": "‘배터리 여권’ 앞두고 한·EU 협력…공",
-   "titles_norm": [
-    "배터리여권앞두고한eu협력공"
-   ],
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBhdEV6QlJXdHJaZ1hTa3ZDTlhKZ0djMjRieHlkOTdRVFo1OXNRWEx3Q0JhY0V4U1YtTHFhN3dMeFlPbEVSS2R6a2pSWDEyWVh1NnowdnRXYS1LYk41Q19taFNNZGxiU29L?oc=5"
-  },
-  {
-   "first_seen": "2026-12-19T13:23:00.216884+00:00",
-   "group": "policy",
-   "id": "181709a01337f8eb7c7ad505f5a2d4d09cffb557",
-   "outlets": [
-    "재경일보",
-    "ggilbo.com",
-    "금강일보"
-   ],
-   "posted_at": null,
-   "press": "재경일보",
-   "published": "2026-12-19T13:03:43+00:00",
-   "source": "google",
-   "status": "digested",
-   "title": "2027년 전기차 보조금 지역별 차등…원전 포함 여부 쟁점",
-   "titles_norm": [
-    "2027년전기차보조금지역별차등원전포함여부쟁점",
-    "전기차보조금차등화지역격차확대우려"
-   ],
-   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBJU3djLVdfVXNyb1puQTZMbllJNzJRVjVTTWQ0TXo2aTNtUnNjbWdCX1N0aTVaWi1EQ3BDVi1qX3FuTDU4UENSbHVyQQ?oc=5"
-  },
-  {
-   "first_seen": "2026-12-19T14:23:14.332761+00:00",
-   "group": "policy",
-   "id": "dc8dd3852ae23d2a6e552b1712622cffca117db6",
-   "outlets": [
-    "자치의정브리핑"
-   ],
-   "posted_at": null,
-   "press": "자치의정브리핑",
-   "published": "2026-12-19T14:00:18+00:00",
-   "source": "google",
-   "status": "digested",
-   "title": "김포시의회 김재상 의원, 전기차 보조금 52억 원 집행잔액 원인 점검…어린이 먹거리·농작업 안전도 챙겨",
-   "titles_norm": [
-    "김포시의회김재상의원전기차보조금52억원집행잔액원인점검어린이먹거리농작업안전도챙겨"
-   ],
-   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1nOWF5RXcwVFpvS1B0aksyZXBpTVB4MnEtdHpvQmVXcXFwQk9zVGJVeGxvektiRmFYZmVWRXI0dnVtOXZBTmJBSDJHX1AzcGc1eVZHVXF6aUxOdmw3WTdV?oc=5"
-  },
   {
    "first_seen": "2026-12-19T22:23:10.507810+00:00",
    "group": "market",
@@ -1683,7 +1604,8 @@
     "산업일보",
     "kidd.co.kr",
     "hankooki.com",
-    "데일리한국"
+    "데일리한국",
+    "다나와 자동차"
    ],
    "posted_at": null,
    "press": "news2day.co.kr",
@@ -1694,7 +1616,8 @@
    "titles_norm": [
     "배터리3사ai전력망ess로승부수전기차캐즘돌파",
     "미국전기차ess배터리시장동반확대",
-    "전기차에울고ess에웃었다k배터리성장전략대전환"
+    "전기차에울고ess에웃었다k배터리성장전략대전환",
+    "미국전기차시장신차는28감소중고차는11증가"
    ],
    "url": "https://www.news2day.co.kr/article/20261223500202"
   },
@@ -2081,7 +2004,8 @@
    "group": "core",
    "id": "dd299bb751755e0270db34c8ccdffd81f67c2568",
    "outlets": [
-    "초이스스탁US"
+    "초이스스탁US",
+    "다나와 자동차"
    ],
    "posted_at": "2026-12-25T09:27:26.419209+00:00",
    "press": "초이스스탁US",
@@ -2090,7 +2014,8 @@
    "status": "posted",
    "title": "테슬라, 전기차 판매 넘어 ‘자율주행 구독’ 수익 확대 승부",
    "titles_norm": [
-    "테슬라전기차판매넘어자율주행구독수익확대승부"
+    "테슬라전기차판매넘어자율주행구독수익확대승부",
+    "보조금중단에미국캘리포니아전기차판매급락테슬라판매24감소"
    ],
    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBSNTFRSUhveGgtM1lHVFpHWlNiZG9HT194VW91eUM1MTFHcjl1ajA5VWkzM0FJOWdWV0dMZTFXaVpPTmFwMEItcVFzNjdOemlxRlNtcjRiZVNzeDFFOVZkLUVfRm5Pb1U?oc=5"
   },
@@ -2240,6 +2165,60 @@
     "현대차그룹수도권아이오닉5법인택시배터리구독서비스실증"
    ],
    "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE82ekFtT3dYWlBtdWRFN2twcFgwOGh1b2hQeFBZN211X1pmWENVbWkxeTRObG1HYkx4S093cmp2TnhVWHdicUJHazdqeWU?oc=5"
+  },
+  {
+   "first_seen": "2026-12-26T15:39:03.225506+00:00",
+   "group": "policy",
+   "id": "55dda122394e126fe57647625a3e0bc7d1073479",
+   "outlets": [
+    "다나와 자동차"
+   ],
+   "posted_at": null,
+   "press": "다나와 자동차",
+   "published": "2026-12-26T03:43:56+00:00",
+   "source": "google",
+   "status": "queued",
+   "title": "BMW·MINI 전기차, 새로운 보조금 체계서 성능·안전성 인정받아 고보조금 확보",
+   "titles_norm": [
+    "bmwmini전기차새로운보조금체계서성능안전성인정받아고보조금확보"
+   ],
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9hRXV5YU40c0hNQzJhS3Q4b3BGVm5KWUVIQjdTNXdUWGJmOFFVeFpDR0NsQnFlcnFUMnI0SDFkdHN3OTFkbUhUNklnMi1mQ2tNV3VMVWYzOWxoaU93NUdVd3BodG13M3lVdkQxV0pjdTk?oc=5"
+  },
+  {
+   "first_seen": "2026-12-26T15:39:03.225506+00:00",
+   "group": "market",
+   "id": "2679e4e228735fd91a40f84dc2282a433fd712f6",
+   "outlets": [
+    "다나와 자동차"
+   ],
+   "posted_at": null,
+   "press": "다나와 자동차",
+   "published": "2026-12-26T07:34:43+00:00",
+   "source": "google",
+   "status": "queued",
+   "title": "배터리 팩 비용, 전기차 수익성 판가름하는 핵심 변수로 부상",
+   "titles_norm": [
+    "배터리팩비용전기차수익성판가름하는핵심변수로부상"
+   ],
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOejRPYzdJdzFGaFZ1QzI4TXhkRlRmTFdIeHVpdkhUZGdwc3ltRUNIc2J4eU85eXVGX2xDMjBfUW54UVF3dkhncWFjaDlQTEhZM0h3NUQwc1VKbHRldEdSS0s2OERlakJMZGFBbjRJUFZhOEZvZDdwOGdJYnFnRmYtZVVIekllQl8xOFpudXN0aGxKOE9lYjNFdDFqQTNBSUNhdXdsS0hJUQ?oc=5"
+  },
+  {
+   "first_seen": "2026-12-26T15:39:03.225506+00:00",
+   "group": "market",
+   "id": "50ca50b6498d04afb7e24d33f5e247526c28400e",
+   "outlets": [
+    "다나와 자동차"
+   ],
+   "posted_at": null,
+   "press": "다나와 자동차",
+   "published": "2026-12-26T07:57:19+00:00",
+   "source": "google",
+   "status": "queued",
+   "title": "EU, 8억 5천만 유로 투입…유럽 내 전기차 배터리 생산 박차",
+   "titles_norm": [
+    "eu8억5천만유로투입유럽내전기차배터리생산박차"
+   ],
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNUURiazFQUXVBRDNhcWE5dGVVRHZ0MzY4X2M2S21aQzJSNzZ6TVNLRlB6RHl6cGExR3RwTVhTQzF4Nmc3SnVUTUZSVjVoOVY1bnN1TF9kcGRyYnZ4SnhVbkp0TUxqQWpQUmo1OVhNVENkWnhheHJBbEtYRmNzczdmSkk0RnNveFlwc2pIanhqTzFzXzJ1TEcyLXZUZFY5WXBidnA1cHln?oc=5"
   }
  ],
  "version": 1
