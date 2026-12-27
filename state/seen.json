@@ -11,7 +11,7 @@
   "2026-12-26T17:30",
   "2026-12-27T08:30"
  ],
- "saved_at": "2026-12-27T01:23:50.285465+00:00",
+ "saved_at": "2026-12-27T07:44:10.533580+00:00",
  "seen_urls": {
   "0007c0ccabfc1d21156a9161d0d82c763cedab80": "2026-12-22T02:32:06.629669+00:00",
   "026c541562f563c9029bf636f4407977cca1cdfe": "2026-12-27T01:23:50.285465+00:00",
@@ -24,6 +24,7 @@
   "0687933b30e15059dbc2b3992e3e56b55886a69a": "2026-12-25T02:26:36.779286+00:00",
   "06ae07479b8a01bb8babfc351b962a01c061f10d": "2026-12-22T00:01:15.742954+00:00",
   "06bbf1307d15cdf54d268acc613b6f244c6de8de": "2026-12-21T05:28:33.603441+00:00",
+  "06cc074dbc32b6f2b19be165a1e7c87c33695c7a": "2026-12-27T07:44:10.533580+00:00",
   "07f4925f1a7a5ee238674052d835ac734fbda629": "2026-12-22T01:31:38.681338+00:00",
   "08457fd2a07be3669b188961890ef9caaafd87ca": "2026-12-22T05:32:21.914537+00:00",
   "094d119c02bd8359066564a9138d26f7b60c7989": "2026-12-26T15:39:03.225506+00:00",
@@ -75,6 +76,7 @@
   "276b25275402e66f35d0c24dae17f0f05119fd50": "2026-12-22T05:32:21.914537+00:00",
   "2773c747a65a60a71d989d18061a2fe96de97f27": "2026-12-23T03:37:04.362441+00:00",
   "293959f63462a50e5a49b3f9bd17ea48355bec3c": "2026-12-24T09:11:58.883949+00:00",
+  "2a8631e0dfdb17d9b8309cc1736185bb79692375": "2026-12-27T07:44:10.533580+00:00",
   "2b8e6fdf3bd08e5ce220a90680805fb4485d70b2": "2026-12-23T00:05:57.599229+00:00",
   "2c9e1e08f90566a75f612816158868b17235ad05": "2026-12-20T12:56:04.050124+00:00",
   "2e3eade16789b71c14a0fc78a340c3d9f60bae67": "2026-12-20T22:26:42.555682+00:00",
@@ -82,7 +84,6 @@
   "2ee1e06343705f8288875af6216fd232a62ec3fa": "2026-12-21T11:29:42.048744+00:00",
   "303980c2beaaebdfa5fdd00a023211f42710afc7": "2026-12-22T01:31:38.681338+00:00",
   "30820a09195a1048fb0f32674329e48ce5175314": "2026-12-20T11:25:44.319840+00:00",
-  "309cfbb3ce675d992702789a0f65a889cd2eef95": "2026-12-20T03:54:17.807433+00:00",
   "310754c482d01bac50dcbe626770796a388eec97": "2026-12-21T06:28:37.646143+00:00",
   "312f42704282346b83ff8f2fc91aa154961cc6cf": "2026-12-22T01:31:38.681338+00:00",
   "31369cb404f17d52e491cbf6de3c05da1ad95a91": "2026-12-22T04:02:13.373395+00:00",
@@ -94,6 +95,7 @@
   "34f14d65c6b8a4e32efcb3ee2159805552030f8b": "2026-12-23T23:09:27.099022+00:00",
   "35b71eeb223f9ca5dfe96d65466efe00b1577b6c": "2026-12-20T12:49:07.458020+00:00",
   "35e4dc66f02d9f9c8b99dffb7afb63530ccb435c": "2026-12-20T23:27:03.885358+00:00",
+  "3707467c21683ffcad8860975cefb65d3f3fd48f": "2026-12-27T07:44:10.533580+00:00",
   "37149ac14d1fcd2ccce43eae17b911f1f00f5f65": "2026-12-23T22:09:26.534545+00:00",
   "381b7dd8687c618cd47a80f0887d95560587c625": "2026-12-20T13:56:11.793278+00:00",
   "384d28cfa1ad78bf1e80bf7706a0c87e7bc3be82": "2026-12-24T16:49:21.394096+00:00",
@@ -108,6 +110,7 @@
   "44eea93c3eddd7858feb287e87e80e62f38e9569": "2026-12-21T01:57:39.534430+00:00",
   "450ebad23112a044db1268064b490c39a829cdbe": "2026-12-24T02:10:04.465220+00:00",
   "45e052aede9b512175c1ac6699ab382646cc3a1c": "2026-12-27T01:23:50.285465+00:00",
+  "4783fcaa77399390665feef8135e4be667c35566": "2026-12-27T07:44:10.533580+00:00",
   "47f2f87311b13025e166f742bd4ed63a1fbc626c": "2026-12-22T14:35:18.088556+00:00",
   "4851be859a54f3c77b6c27660a37ec9479dd2797": "2026-12-25T09:27:26.419209+00:00",
   "48782ba0de00f935c5e7e580dd5807c9bcc3c8ed": "2026-12-25T09:27:26.419209+00:00",
@@ -137,6 +140,7 @@
   "59c28f165d46b2d1609350a90c816ac5cc9296a7": "2026-12-22T01:31:38.681338+00:00",
   "59e0fb927bd63111d5250206c5e159ece6ddbe99": "2026-12-23T04:37:10.964532+00:00",
   "5a1aa34b75d606a870a2d391d0fa1106f6808ea3": "2026-12-21T11:29:42.048744+00:00",
+  "5a27956ad146724dc644d7a47ec27c363ec3365e": "2026-12-27T07:44:10.533580+00:00",
   "5ad0a2f8d9c029387a03fc54b6ca4a2987b9152c": "2026-12-26T02:14:17.211284+00:00",
   "5b082150989199f98bc6cef7867951af9e7aa63e": "2026-12-22T23:05:59.419098+00:00",
   "5b2114cbec6ae69794fbb088ebf5cb3e463bf6d8": "2026-12-22T01:01:31.312355+00:00",
@@ -154,7 +158,6 @@
   "6c162c734fd43907c50e7b5929e316502baa8f96": "2026-12-23T03:06:51.696777+00:00",
   "6c84ee222b3424dff191a0396d0969c6cd5f4cf9": "2026-12-20T23:57:09.119599+00:00",
   "6cb33b56d4db07ca905c87f3684d3351917c13a2": "2026-12-20T17:42:17.001932+00:00",
-  "6fa1d32b694a2f9c0f7a8931d9ee872de57be62d": "2026-12-20T04:54:27.572280+00:00",
   "7084606e1c058d849010de342943529950a5a920": "2026-12-20T08:55:18.705668+00:00",
   "70b18923e1e5f5235910c05b4b3d9abea4a289b9": "2026-12-25T02:26:36.779286+00:00",
   "714dab7d26dad586738b3c65b77d6471bbb599cb": "2026-12-21T06:28:37.646143+00:00",
@@ -190,6 +193,7 @@
   "89e09c099e9ac88fe06c93a7c4e0563514d89c4e": "2026-12-21T01:57:39.534430+00:00",
   "8af55c4a1f617058212c95f44b09b983adae4b74": "2026-12-21T05:58:44.874499+00:00",
   "8c33cf66e531f8142bbc103ba06ba8a00e17031f": "2026-12-22T23:05:59.419098+00:00",
+  "8cd78c8ca5282df30472a880ecb7c2f9bcb85ca8": "2026-12-27T07:44:10.533580+00:00",
   "8d27b14956538ac95cf5a5add8aec7da8b614d29": "2026-12-27T01:23:50.285465+00:00",
   "8d4a9c916f6644c7ab345bc48e7b91485a03ca17": "2026-12-26T15:39:03.225506+00:00",
   "8d8d2f0b035187888940c14a1ec658fd0a2e64a2": "2026-12-26T02:14:17.211284+00:00",
@@ -217,6 +221,7 @@
   "a0df938eb40be6730f852fec91bf85c34312f0b6": "2026-12-21T17:50:25.162274+00:00",
   "a1c7340b0dff3c2ee4f28bfc5e06bd1da782f176": "2026-12-24T00:39:46.038346+00:00",
   "a34daee8d421cce7fd826e2b8edb212b9bd7077e": "2026-12-22T01:31:38.681338+00:00",
+  "a37642013a4bb2572fa1c9a9aa29632e29dc4750": "2026-12-27T07:44:10.533580+00:00",
   "a38e11b0d3d4626b573e85b51a24562d89cdeceb": "2026-12-22T11:34:38.338524+00:00",
   "a4886c8748a71bb20aa3647406f1801405adfbf3": "2026-12-22T01:31:38.681338+00:00",
   "a4ee425fe8b5116cff33832d12bec19e4afc1592": "2026-12-25T09:27:26.419209+00:00",
@@ -238,12 +243,12 @@
   "b0001272fbe7b29e09a00027ab3881affed38db0": "2026-12-23T01:06:11.328975+00:00",
   "b06145a18c40f738c6bf184d3e94ae56b4094cfc": "2026-12-21T03:58:04.833502+00:00",
   "b0d1a445980c9e4178d802e4e487c9ff5c962790": "2026-12-22T01:31:38.681338+00:00",
+  "b15866819bdd9acbef1657f59dc3b4727dfbc785": "2026-12-27T07:44:10.533580+00:00",
   "b29be5f9ba28df7f7b784ec447827970f3725e12": "2026-12-22T00:01:15.742954+00:00",
   "b2a6ef166b8e87ab7d9c5320ad0bce765a5b7a97": "2026-12-24T07:41:39.887767+00:00",
   "b2b7942ebef57d06dcf5ec8faa7269281f33f26f": "2026-12-27T01:23:50.285465+00:00",
   "b5142e7042f5266e89d2b4ed3d2b4c6d9b23a402": "2026-12-21T06:28:37.646143+00:00",
   "b54dd7ca04fd3493a2521ef38874893914d07642": "2026-12-24T00:09:40.037803+00:00",
-  "b5a8812707bfe09c529c6853444e01ad7853e6dd": "2026-12-20T06:55:06.218632+00:00",
   "b5f0795b8148eaf50704296dd8b48d418478e2e3": "2026-12-21T13:30:12.607779+00:00",
   "b6f8b3cabefce03934425bfee84df5e460e80ca2": "2026-12-21T17:50:25.162274+00:00",
   "b7d967389feb2cf12301b22835fce2cb2c3eac70": "2026-12-21T11:29:42.048744+00:00",
@@ -279,7 +284,6 @@
   "cc84abb6b623eaa950d4de0612328ed42d90ac34": "2026-12-24T00:39:46.038346+00:00",
   "cdb82f0939b888c93ddbc18269e04a679210443d": "2026-12-22T01:31:38.681338+00:00",
   "cdded24858e25946b7fc46ca8c39e46b64154569": "2026-12-21T01:27:37.460295+00:00",
-  "ced9183568e8e4fb70ab8868e23aca94ca168311": "2026-12-20T01:53:54.276148+00:00",
   "d022107fbc624f9e933c76bac8e7d66096141fbe": "2026-12-20T11:55:50.819234+00:00",
   "d16d137597cb648dbf03fa21223e9265f71a5244": "2026-12-24T16:49:21.394096+00:00",
   "d4d214bdb596674b1c4340b07edf542d88f85fc6": "2026-12-25T09:27:26.419209+00:00",
@@ -332,42 +336,6 @@
   "fd84416ccf58832aa7b7b5d44fca49161888f92f": "2026-12-22T02:02:05.640633+00:00"
  },
  "stories": [
-  {
-   "first_seen": "2026-12-20T01:53:54.276148+00:00",
-   "group": "market",
-   "id": "ced9183568e8e4fb70ab8868e23aca94ca168311",
-   "outlets": [
-    "전자신문"
-   ],
-   "posted_at": null,
-   "press": "전자신문",
-   "published": "2026-12-20T00:17:07+00:00",
-   "source": "google",
-   "status": "digested",
-   "title": "[포토] FITI시험연구원 전기차 배터리 안전성 시험",
-   "titles_norm": [
-    "fiti시험연구원전기차배터리안전성시험"
-   ],
-   "url": "https://news.google.com/rss/articles/CBMi5AVBVV95cUxQY184SVd3RjhMNlE1M3VxN1VIVjNMcDgyb0FqRFI3cVJxbXRjaFptU2d5MFNpNUhROVp5V21Ba3p6eWg0eWM1cnlVc3c1Q3RYVG5FQTRqZ25nN2FOakhkMFVsNFlZU1hqalN6eEc3Vy1MdTlubWlGU0ZqT3puZkdjc0FxOXpESGRqWWcwaVJKb1VNZzBWdGNINk43YmZhX2lqWHFzek02cXlkM1llaF9GVkx5ZVBiNGZZR2hIMnA1bVhZdTBxd0pvSVF5XzFyamQxa2hROGJLUzF2SERKem5BbVpna1pZZ2EwTXhqUmRXd1M1bXNjQnpmTlRtVVdPNktNSXE2eVNBeHZUUEpvd1dqYW1Xd0czbE1jNHNoZU9qVGFuY1FCQjg4cy11NHg0S0VVc01ibkJsVElzMURxQ2l4eVVYYXB1eVRqZFI0dlB3S2pjS3Q3ZlVMejFqSUtTVjcxZ1F0V21GMjlDQVZvMDVYN0ZHanlrbW12U1dtZHR1WkdrOWtjek1RX0tOZE1hNW43NGJBYnNHQ29BY3lBUmR2bmU2WXF3UGk0Um5jbkhnaXRPcGJ2Y2NVX3NZYmZwYktSbGlIQVBDMWhnVTBxREN0aWdXbmdqUm0wUFladnRnS2hFR2tzR1lFeHdKejdVcDVGNng0MG1jdnp4SzloYVhMTV8zanplZWstSXh3bk9pSDVtSmFaZjZSelZLMFJzSlgyVlBqYlZVRTNINnFVa1dDcEE2akRDMW1Fc01TSUNTeWxhWkNjNXBxUHczRmEzVFZkeHdjdEhVNnFwMWlYd2gzUW1Cdnh0MEdxblFfSTdDcnVRcUhqcXVhWjZlclZVYlNkVTV5T2VJdUliMXlzUlNRSkRuRG5qS0h2NVMycXR2cENaVVVWZEozVkp2OVo4Q1JqRmRFY2VFcHFic0NNbERXYmxaT2NFcUlBeV9GU18yek0wSFBZekYwbUJqMlRkbWxFWlNUcw?oc=5"
-  },
-  {
-   "first_seen": "2026-12-20T06:55:06.218632+00:00",
-   "group": "market",
-   "id": "b5a8812707bfe09c529c6853444e01ad7853e6dd",
-   "outlets": [
-    "naeil.com"
-   ],
-   "posted_at": null,
-   "press": "naeil.com",
-   "published": "2026-12-20T06:48:00+00:00",
-   "source": "naver",
-   "status": "digested",
-   "title": "수원대·MPI, 전기차 배터리 이상 감지 기술 개발",
-   "titles_norm": [
-    "수원대mpi전기차배터리이상감지기술개발"
-   ],
-   "url": "https://www.naeil.com/news/read/613003?ref=naver"
-  },
   {
    "first_seen": "2026-12-20T08:55:18.705668+00:00",
    "group": "safety",
@@ -1800,7 +1768,8 @@
    "title": "현대모비스, 폭스바겐 전기차 배터리시스템 공급 위한 스페인 공장 착공",
    "titles_norm": [
     "현대모비스폭스바겐전기차배터리시스템공급위한스페인공장착공",
-    "폭스바겐3세대아마록배터리전기차전환"
+    "폭스바겐3세대아마록배터리전기차전환",
+    "폭스바겐전기차배터리이상징후모니터링ev스마트케어출시"
    ],
    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9hMlhrdUh6ODBhS1VsRTJJUnEwWVl3dll1M3M3QjdzbllIdm5tdVIxVlRPT004YnV6TmM5OXI4RndMTVZ6TFZrNk0zYXlXbmlrd1RWdzdkY3JCU1lCNXVhcXkzSXNyWmdGN1MtNVczSQ?oc=5"
   },
@@ -2316,6 +2285,96 @@
     "아이지식공장전기차도추위를탄다배터리가힘을못쓰는이유"
    ],
    "url": "http://www.inews24.com/view/9991893"
+  },
+  {
+   "first_seen": "2026-12-27T07:44:10.533580+00:00",
+   "group": "market",
+   "id": "06cc074dbc32b6f2b19be165a1e7c87c33695c7a",
+   "outlets": [
+    "다나와 자동차"
+   ],
+   "posted_at": null,
+   "press": "다나와 자동차",
+   "published": "2026-12-26T09:00:11+00:00",
+   "source": "google",
+   "status": "queued",
+   "title": "중국 SAIC MG모터, 2025년 반고체 배터리 탑재 전기차 출시한다",
+   "titles_norm": [
+    "중국saicmg모터2025년반고체배터리탑재전기차출시한다"
+   ],
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5jNk1GaHloSXZDcHdrdkN2NW9tbFNHSThIaVZvLXRBNHpnQjZmY3hyM09lVjkwYUpPeXFiQjJVQVJuZmxYZlN6c2hJdEFPbXBqMUZQa29acUN4NWtJUFdNS3MzcHpJU0VEeWF3YzJFOXY?oc=5"
+  },
+  {
+   "first_seen": "2026-12-27T07:44:10.533580+00:00",
+   "group": "market",
+   "id": "8cd78c8ca5282df30472a880ecb7c2f9bcb85ca8",
+   "outlets": [
+    "다나와 자동차"
+   ],
+   "posted_at": null,
+   "press": "다나와 자동차",
+   "published": "2026-12-26T11:35:03+00:00",
+   "source": "google",
+   "status": "queued",
+   "title": "한국자동차모빌리티안전학회, 사용후 배터리 안전관리 및 순환체계 제도 활성화 세미나 개최",
+   "titles_norm": [
+    "한국자동차모빌리티안전학회사용후배터리안전관리및순환체계제도활성화세미나개최"
+   ],
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5iVThCR1gzd2tmNm1rS0pXMEdpMUw2aTgtSXRMMFRva0FtaE1FVUVjbThBWHNHTnRGZTVfLTJ6R2kyMUdwWjFjWjRKaVlVM3ZLYzZPUVZYeWthZ1pv?oc=5"
+  },
+  {
+   "first_seen": "2026-12-27T07:44:10.533580+00:00",
+   "group": "market",
+   "id": "3707467c21683ffcad8860975cefb65d3f3fd48f",
+   "outlets": [
+    "다나와 자동차"
+   ],
+   "posted_at": null,
+   "press": "다나와 자동차",
+   "published": "2026-12-26T14:37:30+00:00",
+   "source": "google",
+   "status": "queued",
+   "title": "국토부, 차체 하부 전기차 배터리 보호 주차장 경사로 완화...안전기준 개정 추진",
+   "titles_norm": [
+    "국토부차체하부전기차배터리보호주차장경사로완화안전기준개정추진"
+   ],
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1SbnZfVk1sLXBiQjBBQmxOM3M5RWJjT1FaYTY5VnRQMzZUVThGQkJmV2hSdjRGOHFveHd0Y0pVRWF1YmNucmNHWUl2ZHp2VlBzbXhORzdnVktXUWh2MlE?oc=5"
+  },
+  {
+   "first_seen": "2026-12-27T07:44:10.533580+00:00",
+   "group": "market",
+   "id": "5a27956ad146724dc644d7a47ec27c363ec3365e",
+   "outlets": [
+    "중앙일보"
+   ],
+   "posted_at": null,
+   "press": "중앙일보",
+   "published": "2026-12-27T07:03:00+00:00",
+   "source": "naver",
+   "status": "queued",
+   "title": "핵심 소재값만 100배…‘꿈의 배터리’ 전고체, 전기차 대신 로봇부터",
+   "titles_norm": [
+    "핵심소재값만100배꿈의배터리전고체전기차대신로봇부터"
+   ],
+   "url": "https://www.joongang.co.kr/article/25491070"
+  },
+  {
+   "first_seen": "2026-12-27T07:44:10.533580+00:00",
+   "group": "safety",
+   "id": "2a8631e0dfdb17d9b8309cc1736185bb79692375",
+   "outlets": [
+    "이데일리"
+   ],
+   "posted_at": null,
+   "press": "이데일리",
+   "published": "2026-12-27T07:09:00+00:00",
+   "source": "naver",
+   "status": "queued",
+   "title": "“운전하지 마세요”…1억원대 르노 전기차에 '화재 위험' 경고",
+   "titles_norm": [
+    "운전하지마세요1억원대르노전기차에화재위험경고"
+   ],
+   "url": "https://www.edaily.co.kr/News/Read?newsId=01718726645682784&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article"
   }
  ],
  "version": 1
