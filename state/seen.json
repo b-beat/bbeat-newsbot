@@ -1,6 +1,5 @@
 {
  "digest_sent": [
-  "2026-12-23T08:30",
   "2026-12-23T17:30",
   "2026-12-24T08:30",
   "2026-12-24T17:30",
@@ -9,9 +8,10 @@
   "2026-12-26T08:30",
   "2026-12-26T17:30",
   "2026-12-27T08:30",
-  "2026-12-27T17:30"
+  "2026-12-27T17:30",
+  "2026-12-28T08:30"
  ],
- "saved_at": "2026-12-27T23:12:58.139303+00:00",
+ "saved_at": "2026-12-27T23:43:04.144206+00:00",
  "seen_urls": {
   "0007c0ccabfc1d21156a9161d0d82c763cedab80": "2026-12-22T02:32:06.629669+00:00",
   "026c541562f563c9029bf636f4407977cca1cdfe": "2026-12-27T01:23:50.285465+00:00",
@@ -21,6 +21,7 @@
   "04889bc8ef26db30bcf527834d3f046488efd5ed": "2026-12-21T07:28:44.106722+00:00",
   "04d7e1aa9c42d978cd063e56185ddca64a6ed9ab": "2026-12-22T01:31:38.681338+00:00",
   "0546ffccfc2081e706db41e235220f54d5c40bbc": "2026-12-21T22:00:48.122627+00:00",
+  "0649564ecb2eb49d26f84507ecdc4e106c645f5c": "2026-12-27T23:43:04.144206+00:00",
   "0687933b30e15059dbc2b3992e3e56b55886a69a": "2026-12-25T02:26:36.779286+00:00",
   "06ae07479b8a01bb8babfc351b962a01c061f10d": "2026-12-22T00:01:15.742954+00:00",
   "06bbf1307d15cdf54d268acc613b6f244c6de8de": "2026-12-21T05:28:33.603441+00:00",
@@ -90,7 +91,6 @@
   "33930b9e20d2d0c1acbbec78eeef1e2450bef06f": "2026-12-21T09:29:14.395573+00:00",
   "3407a3b1d87a2daf8fa59899a25d8897c9fea407": "2026-12-22T05:32:21.914537+00:00",
   "34f14d65c6b8a4e32efcb3ee2159805552030f8b": "2026-12-23T23:09:27.099022+00:00",
-  "35e4dc66f02d9f9c8b99dffb7afb63530ccb435c": "2026-12-20T23:27:03.885358+00:00",
   "3707467c21683ffcad8860975cefb65d3f3fd48f": "2026-12-27T07:44:10.533580+00:00",
   "37149ac14d1fcd2ccce43eae17b911f1f00f5f65": "2026-12-23T22:09:26.534545+00:00",
   "384d28cfa1ad78bf1e80bf7706a0c87e7bc3be82": "2026-12-24T16:49:21.394096+00:00",
@@ -336,25 +336,6 @@
   "fd84416ccf58832aa7b7b5d44fca49161888f92f": "2026-12-22T02:02:05.640633+00:00"
  },
  "stories": [
-  {
-   "first_seen": "2026-12-20T23:27:03.885358+00:00",
-   "group": "market",
-   "id": "35e4dc66f02d9f9c8b99dffb7afb63530ccb435c",
-   "outlets": [
-    "이투데이"
-   ],
-   "posted_at": null,
-   "press": "이투데이",
-   "published": "2026-12-20T23:24:00+00:00",
-   "source": "naver",
-   "status": "digested",
-   "title": "유진투자證 \"내년 K배터리, 최고의 투자처…美 전기차 반등에 BESS까지 ...",
-   "titles_norm": [
-    "유진투자내년k배터리최고의투자처전기차반등에bess까지",
-    "유진투자내년k배터리최고의투자처전기차반등에bess까지쌍끌이"
-   ],
-   "url": "https://www.etoday.co.kr/news/view/2663178"
-  },
   {
    "first_seen": "2026-12-21T00:27:14.730438+00:00",
    "group": "market",
@@ -2411,7 +2392,7 @@
    "press": "다나와 자동차",
    "published": "2026-12-27T08:57:29+00:00",
    "source": "google",
-   "status": "queued",
+   "status": "digested",
    "title": "T&E, 독일과 프랑스의 CO2 규제 완화 합의에 “배터리 및 전기차 주도권 무너뜨릴 역사적 실수” 경고",
    "titles_norm": [
     "te독일과프랑스의co2규제완화합의에배터리및전기차주도권무너뜨릴역사적실수경고"
@@ -2429,7 +2410,7 @@
    "press": "다나와 자동차",
    "published": "2026-12-27T12:58:18+00:00",
    "source": "google",
-   "status": "queued",
+   "status": "digested",
    "title": "미국 보조금 폐지에 전기차 시장 둔화…GM·포드 투자 축소 속 실용 노선 선회",
    "titles_norm": [
     "미국보조금폐지에전기차시장둔화gm포드투자축소속실용노선선회"
@@ -2448,7 +2429,7 @@
    "press": "shinailbo.co.kr",
    "published": "2026-12-27T20:00:00+00:00",
    "source": "naver",
-   "status": "queued",
+   "status": "digested",
    "title": "[2026결산-⑧배터리] LG·삼성·SK, 전기차서 'ESS'로…성장축 이동",
    "titles_norm": [
     "2026결산배터리lg삼성sk전기차서ess로성장축이동"
@@ -2467,7 +2448,7 @@
    "press": "조선일보",
    "published": "2026-12-27T20:00:00+00:00",
    "source": "naver",
-   "status": "queued",
+   "status": "digested",
    "title": "中 전기차 NIO… 커피 한잔 마실 시간에 배터리를 바꾼다 [중국 레드테크...",
    "titles_norm": [
     "전기차nio커피한잔마실시간에배터리를바꾼다중국레드테크",
@@ -2486,7 +2467,7 @@
    "press": "국민일보",
    "published": "2026-12-27T21:14:00+00:00",
    "source": "naver",
-   "status": "queued",
+   "status": "digested",
    "title": "[단독] 재활용 어쩌나… 반납의무 없는 전기차 배터리, 112만개 넘어서",
    "titles_norm": [
     "재활용어쩌나반납의무없는전기차배터리112만개넘어서"
@@ -2505,12 +2486,30 @@
    "press": "hapt.co.kr",
    "published": "2026-12-27T23:06:00+00:00",
    "source": "naver",
-   "status": "queued",
+   "status": "digested",
    "title": "초고층･전기차 시대 달라진 아파트 화재…'맞춤형 매뉴얼' 필수",
    "titles_norm": [
     "초고층전기차시대달라진아파트화재맞춤형매뉴얼필수"
    ],
    "url": "https://www.hapt.co.kr/news/articleView.html?idxno=170394"
+  },
+  {
+   "first_seen": "2026-12-27T23:43:04.144206+00:00",
+   "group": "market",
+   "id": "0649564ecb2eb49d26f84507ecdc4e106c645f5c",
+   "outlets": [
+    "M포스트"
+   ],
+   "posted_at": null,
+   "press": "M포스트",
+   "published": "2026-12-27T23:15:00+00:00",
+   "source": "google",
+   "status": "digested",
+   "title": "\"고전압 배터리 놔두고 왜 12V 배터리가 또 있을까?\" 전기차에 저전압 배터리가 필수인 이유",
+   "titles_norm": [
+    "고전압배터리놔두고왜12v배터리가또있을까전기차에저전압배터리가필수인이유"
+   ],
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFAwZ2hiQ0dma0E3RjJyTU9lODBtbVlTOEhYWFJVQTFRVGZtbmlHcFZDTUw4TkFvdFpIQ1FkU1hpb25QSjJsN1Vpc0tGQ3Y1VGVOU0xmTXY3SWVqeTBxQUJ4d2EyNzU2SDd4VV9CZ3VCYnU?oc=5"
   }
  ],
  "version": 1
