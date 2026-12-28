@@ -1,6 +1,5 @@
 {
  "digest_sent": [
-  "2026-12-23T17:30",
   "2026-12-24T08:30",
   "2026-12-24T17:30",
   "2026-12-25T08:30",
@@ -9,9 +8,10 @@
   "2026-12-26T17:30",
   "2026-12-27T08:30",
   "2026-12-27T17:30",
-  "2026-12-28T08:30"
+  "2026-12-28T08:30",
+  "2026-12-28T17:30"
  ],
- "saved_at": "2026-12-28T08:26:43.500623+00:00",
+ "saved_at": "2026-12-28T08:56:56.320733+00:00",
  "seen_urls": {
   "0007c0ccabfc1d21156a9161d0d82c763cedab80": "2026-12-22T02:32:06.629669+00:00",
   "026c541562f563c9029bf636f4407977cca1cdfe": "2026-12-27T01:23:50.285465+00:00",
@@ -183,7 +183,6 @@
   "989950b7936ac1a4e1978fd464a1aaf96d6144d5": "2026-12-25T02:26:36.779286+00:00",
   "98fd236c12afabeefab8703adc0889d60d1b4161": "2026-12-23T07:07:35.023141+00:00",
   "9965d81f0899a6e03cb6052835de3db75760344b": "2026-12-26T02:14:17.211284+00:00",
-  "9b06e269be7bcfee57322ed889c26bc831b032f0": "2026-12-21T08:29:01.478096+00:00",
   "9b8d8037d33a0827037797ffbee1fd1394176288": "2026-12-23T08:37:57.042458+00:00",
   "9bcd4c8a61408f066a58ebcf402aa32dd40b27d6": "2026-12-22T02:02:05.640633+00:00",
   "9c86edc423e5cf35f24f93800a2375da0f0f1d58": "2026-12-22T02:32:06.629669+00:00",
@@ -238,6 +237,7 @@
   "c007eebd431cb365b69fe177099cf4c121f5a455": "2026-12-22T03:02:11.796661+00:00",
   "c1528f2c2134883db8e29b0a2312a3db480376f4": "2026-12-25T02:26:36.779286+00:00",
   "c3a12b3559f61696ccf986968d88a017deb13871": "2026-12-24T04:41:00.962172+00:00",
+  "c590a2abad96dd810f6f9e311f4712d17c3b7c89": "2026-12-28T08:56:56.320733+00:00",
   "c5a40ddca96ba4dfebb12fbf12b5dae01840b25d": "2026-12-21T11:29:42.048744+00:00",
   "c5e2eab1722d28a3676760357b495648d3c8c801": "2026-12-22T02:02:05.640633+00:00",
   "c6394fbed8c176654a2e24bd3e6767775fa9a5df": "2026-12-21T23:31:20.249856+00:00",
@@ -291,24 +291,6 @@
   "fd84416ccf58832aa7b7b5d44fca49161888f92f": "2026-12-22T02:02:05.640633+00:00"
  },
  "stories": [
-  {
-   "first_seen": "2026-12-21T08:29:01.478096+00:00",
-   "group": "core",
-   "id": "9b06e269be7bcfee57322ed889c26bc831b032f0",
-   "outlets": [
-    "메가경제"
-   ],
-   "posted_at": "2026-12-21T08:29:01.478096+00:00",
-   "press": "메가경제",
-   "published": "2026-12-21T00:39:20+00:00",
-   "source": "google",
-   "status": "posted",
-   "title": "SK넥실리스, 美 이어 유럽서도 배터리 핵심소재 ′동박′ 특허 승소…기술 경쟁력 입증",
-   "titles_norm": [
-    "sk넥실리스이어유럽서도배터리핵심소재동박특허승소기술경쟁력입증"
-   ],
-   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9sMXpfQnFTRkZNQkNFTEE1bVd6Zk93VV9Od1FQc0p1S2NwSzktenNzOEpMNGcxTVAyRzN5dFJaMmZISFV6S19JLUpLblpWQlM4WUpuei1zOTI3OHdZam10aGJtcjJ4bGVDcTFzYjgtSk5mZ9IBckFVX3lxTE9sMXpfQnFTRkZNQkNFTEE1bVd6Zk93VV9Od1FQc0p1S2NwSzktenNzOEpMNGcxTVAyRzN5dFJaMmZISFV6S19JLUpLblpWQlM4WUpuei1zOTI3OHdZam10aGJtcjJ4bGVDcTFzYjgtSk5mZw?oc=5"
-  },
   {
    "first_seen": "2026-12-21T09:29:14.395573+00:00",
    "group": "policy",
@@ -2263,7 +2245,7 @@
    "press": "GeekNews",
    "published": "2026-12-27T21:50:30+00:00",
    "source": "google",
-   "status": "queued",
+   "status": "digested",
    "title": "토요타, 전기차용 전고체 배터리 2027~2028년 출시 계획 재확인",
    "titles_norm": [
     "토요타전기차용전고체배터리20272028년출시계획재확인"
@@ -2282,7 +2264,7 @@
    "press": "theguru.co.kr",
    "published": "2026-12-28T00:10:00+00:00",
    "source": "naver",
-   "status": "queued",
+   "status": "digested",
    "title": "현대차, 인도 전략 전기차 '아이오닉 P'에 中 에스볼트 배터리 품고 플...",
    "titles_norm": [
     "현대차인도전략전기차아이오닉p에에스볼트배터리품고플레오스커넥트첫탑재",
@@ -2301,7 +2283,7 @@
    "press": "헤럴드경제",
    "published": "2026-12-28T02:34:08+00:00",
    "source": "google",
-   "status": "queued",
+   "status": "digested",
    "title": "새해 전기차 갈아타볼까…반값 국산차 ‘배터리 월세’ 따져보니",
    "titles_norm": [
     "새해전기차갈아타볼까반값국산차배터리월세따져보니"
@@ -2320,7 +2302,7 @@
    "press": "metroseoul.co.kr",
    "published": "2026-12-28T05:44:00+00:00",
    "source": "naver",
-   "status": "queued",
+   "status": "digested",
    "title": "삼성SDI, 전기차 넘어 전력망·로봇까지…내년 배터리 수요처 넓힌다",
    "titles_norm": [
     "삼성sdi전기차넘어전력망로봇까지내년배터리수요처넓힌다"
@@ -2339,12 +2321,30 @@
    "press": "4th.kr",
    "published": "2026-12-28T07:46:00+00:00",
    "source": "naver",
-   "status": "queued",
+   "status": "digested",
    "title": "EU·英, 내년부터 전기차 원산지 강화…K배터리, 양극재 조달이 변수",
    "titles_norm": [
     "eu내년부터전기차원산지강화k배터리양극재조달이변수"
    ],
    "url": "http://www.4th.kr/news/articleView.html?idxno=2125030"
+  },
+  {
+   "first_seen": "2026-12-28T08:56:56.320733+00:00",
+   "group": "safety",
+   "id": "c590a2abad96dd810f6f9e311f4712d17c3b7c89",
+   "outlets": [
+    "서울신문"
+   ],
+   "posted_at": null,
+   "press": "서울신문",
+   "published": "2026-12-28T08:29:00+00:00",
+   "source": "naver",
+   "status": "digested",
+   "title": "케이피투, 전기차 화재 차단 신기술로 공공시장 공략",
+   "titles_norm": [
+    "케이피투전기차화재차단신기술로공공시장공략"
+   ],
+   "url": "https://www.seoul.co.kr/news/economy/industry/2026/12/28/20261228500224?wlog_tag3=naver"
   }
  ],
  "version": 1
