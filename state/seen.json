@@ -11,7 +11,7 @@
   "2026-12-28T08:30",
   "2026-12-28T17:30"
  ],
- "saved_at": "2026-12-28T22:01:23.402158+00:00",
+ "saved_at": "2026-12-28T22:31:35.244839+00:00",
  "seen_urls": {
   "0007c0ccabfc1d21156a9161d0d82c763cedab80": "2026-12-22T02:32:06.629669+00:00",
   "026c541562f563c9029bf636f4407977cca1cdfe": "2026-12-27T01:23:50.285465+00:00",
@@ -208,6 +208,7 @@
   "b86879b87b24dd4a7c6504ff0977352620ef24a0": "2026-12-28T08:26:43.500623+00:00",
   "b93f699a2b1681be0f0911ece48bb9bd9a1567af": "2026-12-22T01:31:38.681338+00:00",
   "ba8533752ab59829dff072e1ff08cf693eb809c3": "2026-12-23T03:06:51.696777+00:00",
+  "baf63483895b527e2a20ca37b3e25ec748426c6e": "2026-12-28T22:31:35.244839+00:00",
   "bb3ee2f0dbeafc41cb4447ec38eeb4c5f0cde8da": "2026-12-26T02:14:17.211284+00:00",
   "bcfb643e9c0b32af8dd1eb5b13471ec5a6cae45b": "2026-12-22T01:31:38.681338+00:00",
   "bd396ef319776b548ddcb7b1ec663ba9b9fbe1eb": "2026-12-24T06:41:25.997906+00:00",
@@ -2200,6 +2201,24 @@
     "중국전기차쓰나미넘으려면직접보조금상계관세총동원해야만"
    ],
    "url": "https://www.edaily.co.kr/News/Read?newsId=01790886645683440&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article"
+  },
+  {
+   "first_seen": "2026-12-28T22:31:35.244839+00:00",
+   "group": "market",
+   "id": "baf63483895b527e2a20ca37b3e25ec748426c6e",
+   "outlets": [
+    "einfomax.co.kr"
+   ],
+   "posted_at": null,
+   "press": "einfomax.co.kr",
+   "published": "2026-12-28T22:10:00+00:00",
+   "source": "naver",
+   "status": "queued",
+   "title": "[2027 산업전망②] 전기차 대신 전력망이 돌리는 K-배터리 공장",
+   "titles_norm": [
+    "2027산업전망전기차대신전력망이돌리는k배터리공장"
+   ],
+   "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4451582"
   }
  ],
  "version": 1
