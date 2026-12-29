@@ -11,7 +11,7 @@
   "2026-12-28T17:30",
   "2026-12-29T08:30"
  ],
- "saved_at": "2026-12-29T06:43:58.444511+00:00",
+ "saved_at": "2026-12-29T07:14:23.353561+00:00",
  "seen_urls": {
   "026c541562f563c9029bf636f4407977cca1cdfe": "2026-12-27T01:23:50.285465+00:00",
   "027ae5c668b32ed630804cd0b0ffc2e7a82f3a76": "2026-12-25T09:27:26.419209+00:00",
@@ -46,8 +46,10 @@
   "293959f63462a50e5a49b3f9bd17ea48355bec3c": "2026-12-24T09:11:58.883949+00:00",
   "2a8631e0dfdb17d9b8309cc1736185bb79692375": "2026-12-27T07:44:10.533580+00:00",
   "2b8e6fdf3bd08e5ce220a90680805fb4485d70b2": "2026-12-23T00:05:57.599229+00:00",
+  "2ba2fc7327d502867d27ab787d1e7b5f3df9ccdd": "2026-12-29T07:14:23.353561+00:00",
   "2df669c864c36243209894238514bf39527a7d52": "2026-12-29T04:11:42.246364+00:00",
   "2e6a8a667d1b32324aeeb325ddc7ad26a8ef8b84": "2026-12-25T09:27:26.419209+00:00",
+  "2f99628a989ac65a8b2bf072ba6e533d2b997574": "2026-12-29T07:14:23.353561+00:00",
   "30bee68bd4ae1148f2270941010176e64633962b": "2026-12-27T13:42:22.638464+00:00",
   "34f14d65c6b8a4e32efcb3ee2159805552030f8b": "2026-12-23T23:09:27.099022+00:00",
   "3707467c21683ffcad8860975cefb65d3f3fd48f": "2026-12-27T07:44:10.533580+00:00",
@@ -58,6 +60,7 @@
   "405a06f0b273370b1c12d98cdcd78f49b05dd3fc": "2026-12-22T09:03:12.221877+00:00",
   "40647a4b55c98fd8de3d227a9bfce1af353a701b": "2026-12-27T22:12:46.141693+00:00",
   "419c6ed7f27f04142640eac7d57b2a22fd8e9a54": "2026-12-27T01:23:50.285465+00:00",
+  "441980134affd7e95e3b7eca547d4886d347f79b": "2026-12-29T07:14:23.353561+00:00",
   "450ebad23112a044db1268064b490c39a829cdbe": "2026-12-24T02:10:04.465220+00:00",
   "45e052aede9b512175c1ac6699ab382646cc3a1c": "2026-12-27T01:23:50.285465+00:00",
   "4783fcaa77399390665feef8135e4be667c35566": "2026-12-27T07:44:10.533580+00:00",
@@ -78,11 +81,13 @@
   "54b295a288001b5aa37a07656189cdcf5583efe2": "2026-12-29T06:43:58.444511+00:00",
   "558647b7e1c33a6bd0ebd14d0d442e7173ded234": "2026-12-22T09:03:12.221877+00:00",
   "55dda122394e126fe57647625a3e0bc7d1073479": "2026-12-26T15:39:03.225506+00:00",
+  "5672dd8089886db3488244f25ac6a8a0526cfe3a": "2026-12-29T07:14:23.353561+00:00",
   "57b053ba2a45c18e0d1f69df145e5ac9297f6842": "2026-12-23T03:06:51.696777+00:00",
   "58c479481a63ca8d6eed132af7c61762b764fda7": "2026-12-27T13:42:22.638464+00:00",
   "59577942fe8e1b8ff0b414b74d025a1f2c1d2484": "2026-12-24T00:09:40.037803+00:00",
   "59e0fb927bd63111d5250206c5e159ece6ddbe99": "2026-12-23T04:37:10.964532+00:00",
   "5a27956ad146724dc644d7a47ec27c363ec3365e": "2026-12-27T07:44:10.533580+00:00",
+  "5aa70df789a107fa629c81f618b04a60d10aeb28": "2026-12-29T07:14:23.353561+00:00",
   "5ad0a2f8d9c029387a03fc54b6ca4a2987b9152c": "2026-12-26T02:14:17.211284+00:00",
   "5b082150989199f98bc6cef7867951af9e7aa63e": "2026-12-22T23:05:59.419098+00:00",
   "5c6399c911c145b5b1ee2e9b7daa9181952e3556": "2026-12-27T01:23:50.285465+00:00",
@@ -95,6 +100,7 @@
   "6b376c8c732e2c59a91631774546d81e64caa093": "2026-12-22T13:04:53.754850+00:00",
   "6b65a0dc3dfeaac515c64d458b56f39585a00e36": "2026-12-27T13:42:22.638464+00:00",
   "6c162c734fd43907c50e7b5929e316502baa8f96": "2026-12-23T03:06:51.696777+00:00",
+  "709383bcb00093132f06066b027e558c90097bb9": "2026-12-29T07:14:23.353561+00:00",
   "70b18923e1e5f5235910c05b4b3d9abea4a289b9": "2026-12-25T02:26:36.779286+00:00",
   "718023e91f642a3964e7c04edac78d38e23c4a4e": "2026-12-26T02:14:17.211284+00:00",
   "7237249b73bb856837f4c1c090245cf2f6712a78": "2026-12-26T15:39:03.225506+00:00",
@@ -120,6 +126,7 @@
   "8d4a9c916f6644c7ab345bc48e7b91485a03ca17": "2026-12-26T15:39:03.225506+00:00",
   "8d4c2b5df0a54eb71e1d2949bf74e7d8ad87caaf": "2026-12-27T13:42:22.638464+00:00",
   "8d8d2f0b035187888940c14a1ec658fd0a2e64a2": "2026-12-26T02:14:17.211284+00:00",
+  "8ecfc2bfde04956418f94a594ff7147eff22d3e0": "2026-12-29T07:14:23.353561+00:00",
   "8fcd22c39ba520998da5e6d1ad096362a33a0d4f": "2026-12-25T09:27:26.419209+00:00",
   "914e3eb984182db8f5fb546215a108e8325266d0": "2026-12-23T01:36:33.599261+00:00",
   "94504a46e3074ecda82dd5c900b0e66ccd876cfd": "2026-12-24T01:10:12.963748+00:00",
@@ -143,12 +150,14 @@
   "a7ee471a71d0db54811eebcd2b84994be259944f": "2026-12-23T01:36:33.599261+00:00",
   "a9f884faeba59300897316311587a06ed65ab902": "2026-12-22T17:56:10.505447+00:00",
   "aae3c021800a42deb1d541b00c3ee0b3f381e079": "2026-12-24T04:41:00.962172+00:00",
+  "ac47067b9976c83b136d093ca2d96585903a78b7": "2026-12-29T07:14:23.353561+00:00",
   "adf5f3461260c582e39b45ed677f12b8e3abdc4e": "2026-12-23T11:08:29.853538+00:00",
   "aeaac94a5e55ab7ffeb1d5b277e2789617ebdbba": "2026-12-23T22:09:26.534545+00:00",
   "aeef34c1b761a592567aa944290908cef090015c": "2026-12-23T03:06:51.696777+00:00",
   "af02e05da143b8457608d62e0d72db72c13b88df": "2026-12-26T02:14:17.211284+00:00",
   "b0001272fbe7b29e09a00027ab3881affed38db0": "2026-12-23T01:06:11.328975+00:00",
   "b15866819bdd9acbef1657f59dc3b4727dfbc785": "2026-12-27T07:44:10.533580+00:00",
+  "b2432ec4da69b7a13301ca6f0bee45820aa1b86f": "2026-12-29T07:14:23.353561+00:00",
   "b2a6ef166b8e87ab7d9c5320ad0bce765a5b7a97": "2026-12-24T07:41:39.887767+00:00",
   "b2b7942ebef57d06dcf5ec8faa7269281f33f26f": "2026-12-27T01:23:50.285465+00:00",
   "b333e5fadf2218b464dc7e377181f1e6941900d9": "2026-12-28T04:47:01.060645+00:00",
@@ -167,7 +176,9 @@
   "c31bd977aff298329d911263e500ba6fb9d7809b": "2026-12-29T04:11:42.246364+00:00",
   "c3a12b3559f61696ccf986968d88a017deb13871": "2026-12-24T04:41:00.962172+00:00",
   "c590a2abad96dd810f6f9e311f4712d17c3b7c89": "2026-12-28T08:56:56.320733+00:00",
+  "c88083dda408867e7fea8c1fd1874c27c51d8691": "2026-12-29T07:14:23.353561+00:00",
   "c99871f5a67f739a5eb5972e4aa9fe733979e7dc": "2026-12-22T22:05:30.741356+00:00",
+  "cb19b85065b2fe63b175afdd16b84a178ffe959d": "2026-12-29T07:14:23.353561+00:00",
   "cbd8f30c412957fbcc811712f16166edd2eb6b4a": "2026-12-26T02:14:17.211284+00:00",
   "cc6f2ea2bb9ac074cc455e491ad43c02f2ab8a3e": "2026-12-23T22:09:26.534545+00:00",
   "cc81bb131c4e7d6231a8078c55eeea7e9a88f51c": "2026-12-27T22:12:46.141693+00:00",
@@ -182,6 +193,7 @@
   "d9c95078cd0fa3e8a2652e747e9ab96465f8a27c": "2026-12-24T04:41:00.962172+00:00",
   "dadef6eb0e04b0019e58fa62b2bb9cbb0204989b": "2026-12-23T11:08:29.853538+00:00",
   "dbb78bad9e1d1e0e8ccd2601e9b5f4dd567d6be7": "2026-12-27T14:12:31.418165+00:00",
+  "dbf67bed6eda4f6d4b9b4cbf007c38a18e439f23": "2026-12-29T07:14:23.353561+00:00",
   "dd299bb751755e0270db34c8ccdffd81f67c2568": "2026-12-25T09:27:26.419209+00:00",
   "df1492155028f6e16aa125ef7a3980a112b684a1": "2026-12-22T22:35:37.678643+00:00",
   "e17891abc9c4f8dbaebf2401038be29637da868e": "2026-12-23T00:36:01.841889+00:00",
@@ -1887,7 +1899,8 @@
    "group": "market",
    "id": "baf63483895b527e2a20ca37b3e25ec748426c6e",
    "outlets": [
-    "einfomax.co.kr"
+    "einfomax.co.kr",
+    "연합인포맥스"
    ],
    "posted_at": null,
    "press": "einfomax.co.kr",
@@ -1905,7 +1918,8 @@
    "group": "market",
    "id": "b92620ea7e0d9d7ce4007393633c61cc6b24e949",
    "outlets": [
-    "vegannews.co.kr"
+    "vegannews.co.kr",
+    "비건뉴스"
    ],
    "posted_at": null,
    "press": "vegannews.co.kr",
@@ -1923,7 +1937,8 @@
    "group": "market",
    "id": "2df669c864c36243209894238514bf39527a7d52",
    "outlets": [
-    "enewstoday.co.kr"
+    "enewstoday.co.kr",
+    "이뉴스투데이"
    ],
    "posted_at": null,
    "press": "enewstoday.co.kr",
@@ -1959,7 +1974,9 @@
    "group": "market",
    "id": "54b295a288001b5aa37a07656189cdcf5583efe2",
    "outlets": [
-    "thedrive.co.kr"
+    "thedrive.co.kr",
+    "모터피디",
+    "더드라이브"
    ],
    "posted_at": null,
    "press": "thedrive.co.kr",
@@ -1968,9 +1985,101 @@
    "status": "queued",
    "title": "“중고 전기차도 괜찮다” 전기차 구매 의향자 10명 중 8명 관심",
    "titles_norm": [
-    "중고전기차도괜찮다전기차구매의향자10명중8명관심"
+    "중고전기차도괜찮다전기차구매의향자10명중8명관심",
+    "리본카조사전기차구매의향자813중고도고려"
    ],
    "url": "https://thedrive.co.kr/news/newsview.php?ncode=1065591609298805"
+  },
+  {
+   "first_seen": "2026-12-29T07:14:23.353561+00:00",
+   "group": "market",
+   "id": "2ba2fc7327d502867d27ab787d1e7b5f3df9ccdd",
+   "outlets": [
+    "다나와 자동차"
+   ],
+   "posted_at": null,
+   "press": "다나와 자동차",
+   "published": "2026-12-29T00:03:07+00:00",
+   "source": "google",
+   "status": "queued",
+   "title": "중국, 전기차 배터리 불만 전년 대비 60% 급증… 보증 분쟁·고가 수리비 논란 확산",
+   "titles_norm": [
+    "중국전기차배터리불만전년대비60급증보증분쟁고가수리비논란확산"
+   ],
+   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBzZnpQR0dINl9vVXh2YlVVQ1ZGcHk3alB5ci1DbGVRUzF6NHJsUl9UeV94bDFYTHJDTVVBRl9yS0k2eGlGd3ZEenNhRF8?oc=5"
+  },
+  {
+   "first_seen": "2026-12-29T07:14:23.353561+00:00",
+   "group": "market",
+   "id": "ac47067b9976c83b136d093ca2d96585903a78b7",
+   "outlets": [
+    "http://www.reporternside.com/"
+   ],
+   "posted_at": null,
+   "press": "http://www.reporternside.com/",
+   "published": "2026-12-29T00:25:27+00:00",
+   "source": "google",
+   "status": "queued",
+   "title": "횡성 전기차 배터리 시험 중 화재…4개 기관 재발 방지 대책 논의",
+   "titles_norm": [
+    "횡성전기차배터리시험중화재4개기관재발방지대책논의"
+   ],
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1MNUNzbVRyRGRoWVhMOUVZN1ZkT3hBZ3NmXzA4dVpFT1MwdUhhVHpUWXdaTGpkU2lJMGxyZUlMNDY2bTI0VERpcHZjSGo4dXF6VG1vSWIyVEp0bUNSYXNCS2ZlV195ZXNFVkZZVWV6Tk1HZw?oc=5"
+  },
+  {
+   "first_seen": "2026-12-29T07:14:23.353561+00:00",
+   "group": "market",
+   "id": "c88083dda408867e7fea8c1fd1874c27c51d8691",
+   "outlets": [
+    "제주뉴스"
+   ],
+   "posted_at": null,
+   "press": "제주뉴스",
+   "published": "2026-12-29T00:49:35+00:00",
+   "source": "google",
+   "status": "queued",
+   "title": "전기차 7만7천대 제주, 첫 전문 기술진단센터 개소…배터리·구동계 통합관리 시대 열어",
+   "titles_norm": [
+    "전기차7만7천대제주첫전문기술진단센터개소배터리구동계통합관리시대열어"
+   ],
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBwZkpadFVIYll3Y1ZMTjBVR1BtU24zWVhrc1FTdU5lckd0c0pxNWFRdFJDd010TjVWZG1nZGJPdXBoTFZodFBEcDNGS29nVlkwUmZhUlhNX3JHSkJuUDNYdHBFelRmMTlPTlVv0gFuQVVfeXFMUDNjTUQyMjVDeE9JLVUyUDkwUUFEWFI0VGdBWkFHcjNPXzU1Z1FXMFY5eUFPb2FQWTZkUUE3bllCWmNCT2w3cERsMzBtS0hNWGdmaTIzdlNrQ3dScUFDNmduTHZzOHR0RUZfUzVnNnc?oc=5"
+  },
+  {
+   "first_seen": "2026-12-29T07:14:23.353561+00:00",
+   "group": "market",
+   "id": "441980134affd7e95e3b7eca547d4886d347f79b",
+   "outlets": [
+    "모터매거진"
+   ],
+   "posted_at": null,
+   "press": "모터매거진",
+   "published": "2026-12-29T02:30:00+00:00",
+   "source": "google",
+   "status": "queued",
+   "title": "니오 ES9 누적 인도 5만 대, 배터리 임대는 중국 고급 전기차 시장을 어떻게 바꿨나",
+   "titles_norm": [
+    "니오es9누적인도5만대배터리임대는중국고급전기차시장을어떻게바꿨나"
+   ],
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9LcGxnRTUzTnZENlFqaGJNdUNDNkpZUHRtQ0otVFpxNnR2Ykh2TjJjVXR6ZkpUUDlIWFllcVJBMUVLZXRJNktFN1JYVXd6RUJjamhiY1p0eEVEU0lNdU93dXV1R2cxcFlJbnhLSQ?oc=5"
+  },
+  {
+   "first_seen": "2026-12-29T07:14:23.353561+00:00",
+   "group": "market",
+   "id": "2f99628a989ac65a8b2bf072ba6e533d2b997574",
+   "outlets": [
+    "글로벌이코노믹",
+    "g-enews.com"
+   ],
+   "posted_at": null,
+   "press": "g-enews.com",
+   "published": "2026-12-29T06:54:00+00:00",
+   "source": "naver",
+   "status": "queued",
+   "title": "전기차 투자 늦춘 K배터리, ESS로 무게중심 옮긴다",
+   "titles_norm": [
+    "전기차투자늦춘k배터리ess로무게중심옮긴다"
+   ],
+   "url": "https://www.g-enews.com/view.php?ud=202612291529385962139bf6e4b2_1"
   }
  ],
  "version": 1
