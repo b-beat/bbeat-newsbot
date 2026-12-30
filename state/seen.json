@@ -11,7 +11,7 @@
   "2026-12-30T08:30",
   "2026-12-30T17:30"
  ],
- "saved_at": "2026-12-30T10:33:54.503167+00:00",
+ "saved_at": "2026-12-30T17:58:39.875894+00:00",
  "seen_urls": {
   "026c541562f563c9029bf636f4407977cca1cdfe": "2026-12-27T01:23:50.285465+00:00",
   "027ae5c668b32ed630804cd0b0ffc2e7a82f3a76": "2026-12-25T09:27:26.419209+00:00",
@@ -104,18 +104,17 @@
   "5aa70df789a107fa629c81f618b04a60d10aeb28": "2026-12-29T07:14:23.353561+00:00",
   "5ad0a2f8d9c029387a03fc54b6ca4a2987b9152c": "2026-12-26T02:14:17.211284+00:00",
   "5c6399c911c145b5b1ee2e9b7daa9181952e3556": "2026-12-27T01:23:50.285465+00:00",
-  "5cd00dd75fa0c2c26eb57b9426673694385945cf": "2026-12-23T13:08:48.354596+00:00",
   "5daf0f1a04b4df6468dd1e6fcb7495b5378ba285": "2026-12-30T02:07:17.295594+00:00",
   "5e76e609b01dd5a87395e21caed022da85b30b77": "2026-12-24T06:11:18.477200+00:00",
   "5ea0e018bc931f99badd411e7a9daa0fcdc07c31": "2026-12-30T04:43:44.269175+00:00",
   "60495f7594b3fb12c426e8cf04936ead0d877208": "2026-12-27T22:12:46.141693+00:00",
-  "6157ca19fc837b2e189c59eab3aa2f4acc0f6f20": "2026-12-23T16:29:32.790576+00:00",
   "6459c83546524dea900a8aaf3cab5ece1074cf2a": "2026-12-24T07:41:39.887767+00:00",
   "64c88cceea027216b1a7c48e5202a8c345dfb8aa": "2026-12-30T08:09:08.753648+00:00",
   "64e149cdd0fc8107207a50b5cc954fdeda2da132": "2026-12-30T03:07:27.106295+00:00",
   "6655e4c6b692a53403cd21699faf39da77216a85": "2026-12-27T13:42:22.638464+00:00",
   "6a00aeea5f3f77a717ebf47f9c84570efe999659": "2026-12-30T04:43:44.269175+00:00",
   "6b65a0dc3dfeaac515c64d458b56f39585a00e36": "2026-12-27T13:42:22.638464+00:00",
+  "6f655f514956cf3e442fcab5fb545c39dcf6343b": "2026-12-30T17:58:39.875894+00:00",
   "703f6e777ff498992be1a240c8f5b9394dd8222f": "2026-12-30T07:39:03.363990+00:00",
   "709383bcb00093132f06066b027e558c90097bb9": "2026-12-29T07:14:23.353561+00:00",
   "70b18923e1e5f5235910c05b4b3d9abea4a289b9": "2026-12-25T02:26:36.779286+00:00",
@@ -128,7 +127,6 @@
   "78e7b8148f6403bef5c50218ebc2e22896f75901": "2026-12-27T13:42:22.638464+00:00",
   "79bdeb67f41b7636a7b0377b30dc260e8831811d": "2026-12-24T04:41:00.962172+00:00",
   "7bf7ad7a25a618568a5891a112035ce186557c02": "2026-12-25T09:27:26.419209+00:00",
-  "7c5869f6948a0f9f3df8f2dc6bad85b039f6bf31": "2026-12-23T12:38:43.653409+00:00",
   "7ebb033cd329b08c07121f4802c210f396ec1d39": "2026-12-27T14:42:37.132034+00:00",
   "7ee632cab62f52e59d911e40b1374810471e46b1": "2026-12-28T00:36:20.168803+00:00",
   "7f57697918eedbb8072b4babfb87db4b7393ac7d": "2026-12-27T22:12:46.141693+00:00",
@@ -164,7 +162,6 @@
   "a7ce8d285ef7da3533d71c67d7c2ed3fa3b934b0": "2026-12-26T02:14:17.211284+00:00",
   "aae3c021800a42deb1d541b00c3ee0b3f381e079": "2026-12-24T04:41:00.962172+00:00",
   "ac47067b9976c83b136d093ca2d96585903a78b7": "2026-12-29T07:14:23.353561+00:00",
-  "adf5f3461260c582e39b45ed677f12b8e3abdc4e": "2026-12-23T11:08:29.853538+00:00",
   "aeaac94a5e55ab7ffeb1d5b277e2789617ebdbba": "2026-12-23T22:09:26.534545+00:00",
   "af02e05da143b8457608d62e0d72db72c13b88df": "2026-12-26T02:14:17.211284+00:00",
   "afcfe7dd9d2132398759ae8ffd12950c9937a62d": "2026-12-30T02:07:17.295594+00:00",
@@ -181,6 +178,7 @@
   "b86879b87b24dd4a7c6504ff0977352620ef24a0": "2026-12-28T08:26:43.500623+00:00",
   "b8d21c3e1ded9944ff7d316edb44c5bf126e1795": "2026-12-30T02:07:17.295594+00:00",
   "b92620ea7e0d9d7ce4007393633c61cc6b24e949": "2026-12-29T04:11:42.246364+00:00",
+  "ba825b1650001b7fa2f730ec33c75adfa1578a9e": "2026-12-30T17:58:39.875894+00:00",
   "bab77a5c2f5760878c6688fa4f9bb0d8c66f2058": "2026-12-30T02:07:17.295594+00:00",
   "baf63483895b527e2a20ca37b3e25ec748426c6e": "2026-12-28T22:31:35.244839+00:00",
   "bb3ee2f0dbeafc41cb4447ec38eeb4c5f0cde8da": "2026-12-26T02:14:17.211284+00:00",
@@ -210,7 +208,6 @@
   "d4ef91c04aba232f628c41bb85ff30d2c128e43b": "2026-12-27T13:42:22.638464+00:00",
   "d67c10c6f100c526a3752219f9e138d56357a11a": "2026-12-24T04:41:00.962172+00:00",
   "d9c95078cd0fa3e8a2652e747e9ab96465f8a27c": "2026-12-24T04:41:00.962172+00:00",
-  "dadef6eb0e04b0019e58fa62b2bb9cbb0204989b": "2026-12-23T11:08:29.853538+00:00",
   "dbb78bad9e1d1e0e8ccd2601e9b5f4dd567d6be7": "2026-12-27T14:12:31.418165+00:00",
   "dbf67bed6eda4f6d4b9b4cbf007c38a18e439f23": "2026-12-29T07:14:23.353561+00:00",
   "dc1ef8c19193510aedbbda1f6723c7092b4eb78c": "2026-12-30T07:39:03.363990+00:00",
@@ -234,48 +231,13 @@
   "f65ec63e419c2122c652f8010922d87a646e285d": "2026-12-30T04:43:44.269175+00:00",
   "f6f17bfa941f44793bb7087af6466088c05637c1": "2026-12-30T07:39:03.363990+00:00",
   "f82511671e17555925181f03d2340790bd949347": "2026-12-23T22:09:26.534545+00:00",
+  "fa37e824d2e1fa3fbc180e45839daa0923d401e7": "2026-12-30T17:58:39.875894+00:00",
   "fbdc4b59ad70736bbcf803b1cf82e0c471f4f5d6": "2026-12-24T07:41:39.887767+00:00",
   "fc803c79b418ccecb70e1a33292d10192aa5ecf9": "2026-12-27T01:23:50.285465+00:00",
   "fd57207ae7ec9e4c7a97d2b9989eef12d90414c2": "2026-12-24T02:27:09.023421+00:00",
   "fd7568ce7bf4814d03c16f47610e27cbc00180a6": "2026-12-30T05:13:53.670599+00:00"
  },
  "stories": [
-  {
-   "first_seen": "2026-12-23T11:08:29.853538+00:00",
-   "group": "market",
-   "id": "dadef6eb0e04b0019e58fa62b2bb9cbb0204989b",
-   "outlets": [
-    "IDNFinancials"
-   ],
-   "posted_at": null,
-   "press": "IDNFinancials",
-   "published": "2026-12-23T11:00:00+00:00",
-   "source": "google",
-   "status": "digested",
-   "title": "LFP 배터리로 전기차 생산 비용 최대 29% 절감 가능성",
-   "titles_norm": [
-    "lfp배터리로전기차생산비용최대29절감가능성"
-   ],
-   "url": "https://news.google.com/rss/articles/CBMiwAJBVV95cUxOcmRkRkhSSjYyQzU5R1pBT3MxYVlabklZeDBzaHdfemRnclp5azRUUVF6MnFaVlRpX0Q1RUlZYThiWW5XaDZMMzQ1UVdZU3ZaRmNsckVXUjlaX3d1NmRNTzY4OWZvRUl5NWVIZExSdjdLdnlrZGNvTUZnN2U4eHUyV1U1dW0zTFpUUi04bWNnQUttelQ1UDFsM0s5UkV1dXVGTGN3MTVRbVBhUVpXUC1LV2ZqUW1GdU9ZR1dGVjVDVFQ0cjZhOERhYzZicFQteEJGLTRHUG9nX0IzUkdWQmwzZ1c3LWN6QkxTdEJtX19NMzlHczFOZUE5b1hVUDExenJyUlVIdWlrRWlIZnJLWFFrV0x3aXdMTFFVRmtEQlhTdldpSXhhTFhnYUdwdEdKTlBhNHcteWdzQzMzcW42MU9DaA?oc=5"
-  },
-  {
-   "first_seen": "2026-12-23T16:29:32.790576+00:00",
-   "group": "core",
-   "id": "6157ca19fc837b2e189c59eab3aa2f4acc0f6f20",
-   "outlets": [
-    "레저신문"
-   ],
-   "posted_at": "2026-12-23T16:29:32.790576+00:00",
-   "press": "레저신문",
-   "published": "2026-12-23T14:31:57+00:00",
-   "source": "google",
-   "status": "posted",
-   "title": "리비텍, 골프카용 배터리 구독·실시간 관제 시스템 현장 테스트 모집",
-   "titles_norm": [
-    "리비텍골프카용배터리구독실시간관제시스템현장테스트모집"
-   ],
-   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE44Nkp5WHI3cHJYZ1I0U0NaeWhyWEtzWXdoRV9lc2NzRENsa3FMR1FMYk5RWjdUQi1FV29Sb3h1dHlQWGtydFIxZTdXckdVQ0FranFPQTBnZlpGUS1iY3gwaVhpN1dwWFFBaWNpck0wbw?oc=5"
-  },
   {
    "first_seen": "2026-12-23T22:09:26.534545+00:00",
    "group": "safety",
@@ -2305,6 +2267,60 @@
     "마쓰다원통형배터리셀탑재한전기차일본에서생산계획"
    ],
    "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPSDJ1TGVwR3pMaVllclBhZHY4SWpxN092RVpVcHhDRUs0TExyeXhRTVZEWUs1TERwYWx1UFRnaDY1cVByLTFnMDZ1T2VZWWNRVzh4aHF0NFlCd0EyVnljek9McmZHb3hXQ2p0MFRIYUNwb0k0OWY1Q1U0eDhIU25yam40VUVzYlgtQk1BSHZlNmVEUkxIbkFOZ1FmUnBJVXhGVTB4VVpwUHBLRHp5WTg5SXN2cTMtNElXWjFBZDJSaUxiWUVNeG4yMEQwejV6Vk5aVEdweTlMY2k0dmMzWmJUNUE4YjI?oc=5"
+  },
+  {
+   "first_seen": "2026-12-30T17:58:39.875894+00:00",
+   "group": "market",
+   "id": "6f655f514956cf3e442fcab5fb545c39dcf6343b",
+   "outlets": [
+    "다나와 자동차"
+   ],
+   "posted_at": null,
+   "press": "다나와 자동차",
+   "published": "2026-12-30T12:33:12+00:00",
+   "source": "google",
+   "status": "queued",
+   "title": "아우디, 2025년 말까지 연중 상시 전기차 고전압 배터리 무상 안전점검 실시",
+   "titles_norm": [
+    "아우디2025년말까지연중상시전기차고전압배터리무상안전점검실시"
+   ],
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1HSmQtUWp1SXFockZSdVJsdFRaTlRXMHZRUlRfSFdaM3JuUmtwOVFvQTNSLS00S1ZyMExwSkZJLVRzR0k1bDBaUWc4eDNpVUd3TWpNamJKSzBpLWtVQVE?oc=5"
+  },
+  {
+   "first_seen": "2026-12-30T17:58:39.875894+00:00",
+   "group": "market",
+   "id": "fa37e824d2e1fa3fbc180e45839daa0923d401e7",
+   "outlets": [
+    "다나와 자동차"
+   ],
+   "posted_at": null,
+   "press": "다나와 자동차",
+   "published": "2026-12-30T12:33:21+00:00",
+   "source": "google",
+   "status": "queued",
+   "title": "폭스바겐, 전기차 배터리 전력망에 판매하는 V2G 양산화",
+   "titles_norm": [
+    "폭스바겐전기차배터리전력망에판매하는v2g양산화"
+   ],
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFB4Z2ZpamJQQTVlS0Jpd2l2XzNNNU5ZYnE0NHFlUGRzSWdXUTUyeWdLdGNINTV4TjlKZHZ2OWRna2lOb1VlWVJTSG5wYlFEbGZseEVTdmZGQXBTaEEtTUE?oc=5"
+  },
+  {
+   "first_seen": "2026-12-30T17:58:39.875894+00:00",
+   "group": "market",
+   "id": "ba825b1650001b7fa2f730ec33c75adfa1578a9e",
+   "outlets": [
+    "중앙일보"
+   ],
+   "posted_at": null,
+   "press": "중앙일보",
+   "published": "2026-12-30T15:02:00+00:00",
+   "source": "naver",
+   "status": "queued",
+   "title": "중고차 몸값 떨어진다, 전기차만 빼고…",
+   "titles_norm": [
+    "중고차몸값떨어진다전기차만빼고"
+   ],
+   "url": "https://www.joongang.co.kr/article/25492219"
   }
  ],
  "version": 1
