@@ -11,7 +11,7 @@
   "2026-12-30T08:30",
   "2026-12-30T17:30"
  ],
- "saved_at": "2026-12-30T09:09:19.879157+00:00",
+ "saved_at": "2026-12-30T10:33:54.503167+00:00",
  "seen_urls": {
   "026c541562f563c9029bf636f4407977cca1cdfe": "2026-12-27T01:23:50.285465+00:00",
   "027ae5c668b32ed630804cd0b0ffc2e7a82f3a76": "2026-12-25T09:27:26.419209+00:00",
@@ -31,9 +31,9 @@
   "12b3c0f414fe55d9615984a4b2d12062229a50a5": "2026-12-29T20:44:06.807981+00:00",
   "137101cba76c4b6c9b32683d55c02361c2b8b573": "2026-12-30T02:07:17.295594+00:00",
   "1392b16f448b7a6d83a09f4b8e2849a40ba5c7c4": "2026-12-27T01:23:50.285465+00:00",
+  "13ef67e98db49b2bd6502b967993484c511fa769": "2026-12-30T10:33:54.503167+00:00",
   "1408eaf78926bdf478ef6ac0bacaf864ad4b9257": "2026-12-30T07:39:03.363990+00:00",
   "1453e909543d5efcba5d6f123d31cf1ead4b85c0": "2026-12-25T02:26:36.779286+00:00",
-  "1709f32e22daeceb861954a6b704c58c8bf2cc18": "2026-12-23T09:38:08.973387+00:00",
   "18d99329f7de6ccd48b830a2445cd3badcbdac1c": "2026-12-29T20:44:06.807981+00:00",
   "19ae58c022e50a7ff41e6544c2f7109474af1a24": "2026-12-27T13:42:22.638464+00:00",
   "1a7714cdb7e69399ebbb558b3cf782592f1cdd7e": "2026-12-28T08:26:43.500623+00:00",
@@ -2287,6 +2287,24 @@
     "새해달라지는것들자동차전기차보조금기준5000만원으로완성차업계가격경쟁불붙나"
    ],
    "url": "http://www.paxetv.com/news/articleView.html?idxno=290646"
+  },
+  {
+   "first_seen": "2026-12-30T10:33:54.503167+00:00",
+   "group": "market",
+   "id": "13ef67e98db49b2bd6502b967993484c511fa769",
+   "outlets": [
+    "다나와 자동차"
+   ],
+   "posted_at": null,
+   "press": "다나와 자동차",
+   "published": "2026-12-30T05:24:48+00:00",
+   "source": "google",
+   "status": "queued",
+   "title": "마쓰다, 원통형 배터리 셀 탑재한 전기차 일본에서 생산 계획",
+   "titles_norm": [
+    "마쓰다원통형배터리셀탑재한전기차일본에서생산계획"
+   ],
+   "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPSDJ1TGVwR3pMaVllclBhZHY4SWpxN092RVpVcHhDRUs0TExyeXhRTVZEWUs1TERwYWx1UFRnaDY1cVByLTFnMDZ1T2VZWWNRVzh4aHF0NFlCd0EyVnljek9McmZHb3hXQ2p0MFRIYUNwb0k0OWY1Q1U0eDhIU25yam40VUVzYlgtQk1BSHZlNmVEUkxIbkFOZ1FmUnBJVXhGVTB4VVpwUHBLRHp5WTg5SXN2cTMtNElXWjFBZDJSaUxiWUVNeG4yMEQwejV6Vk5aVEdweTlMY2k0dmMzWmJUNUE4YjI?oc=5"
   }
  ],
  "version": 1
