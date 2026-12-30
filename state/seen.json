@@ -11,7 +11,7 @@
   "2026-12-29T17:30",
   "2026-12-30T08:30"
  ],
- "saved_at": "2026-12-30T07:39:03.363990+00:00",
+ "saved_at": "2026-12-30T08:09:08.753648+00:00",
  "seen_urls": {
   "026c541562f563c9029bf636f4407977cca1cdfe": "2026-12-27T01:23:50.285465+00:00",
   "027ae5c668b32ed630804cd0b0ffc2e7a82f3a76": "2026-12-25T09:27:26.419209+00:00",
@@ -22,6 +22,7 @@
   "0687933b30e15059dbc2b3992e3e56b55886a69a": "2026-12-25T02:26:36.779286+00:00",
   "06cc074dbc32b6f2b19be165a1e7c87c33695c7a": "2026-12-27T07:44:10.533580+00:00",
   "094d119c02bd8359066564a9138d26f7b60c7989": "2026-12-26T15:39:03.225506+00:00",
+  "0b87947391d2ecba288287bc88acc00af189a657": "2026-12-30T08:09:08.753648+00:00",
   "0c27cbb5d7539abc17f67987ec66afaa4b6437e4": "2026-12-28T07:56:35.854025+00:00",
   "0ecb6d4840002775394710d7ce0bc6711e3c3ca9": "2026-12-30T02:07:17.295594+00:00",
   "0f95896ca780b8e8f9166d49d5996fd08a20ba54": "2026-12-30T02:07:17.295594+00:00",
@@ -109,6 +110,7 @@
   "60495f7594b3fb12c426e8cf04936ead0d877208": "2026-12-27T22:12:46.141693+00:00",
   "6157ca19fc837b2e189c59eab3aa2f4acc0f6f20": "2026-12-23T16:29:32.790576+00:00",
   "6459c83546524dea900a8aaf3cab5ece1074cf2a": "2026-12-24T07:41:39.887767+00:00",
+  "64c88cceea027216b1a7c48e5202a8c345dfb8aa": "2026-12-30T08:09:08.753648+00:00",
   "64e149cdd0fc8107207a50b5cc954fdeda2da132": "2026-12-30T03:07:27.106295+00:00",
   "6655e4c6b692a53403cd21699faf39da77216a85": "2026-12-27T13:42:22.638464+00:00",
   "6a00aeea5f3f77a717ebf47f9c84570efe999659": "2026-12-30T04:43:44.269175+00:00",
@@ -135,6 +137,7 @@
   "86cf593de05dd52db233541ed2d5cd05f30e1394": "2026-12-30T04:43:44.269175+00:00",
   "8cc4d62c52b9bb4d4b563549db8a6d423a758e71": "2026-12-30T07:39:03.363990+00:00",
   "8cd78c8ca5282df30472a880ecb7c2f9bcb85ca8": "2026-12-27T07:44:10.533580+00:00",
+  "8cefcb5dc22a00754efb9e23b108629218e52f32": "2026-12-30T08:09:08.753648+00:00",
   "8d27b14956538ac95cf5a5add8aec7da8b614d29": "2026-12-27T01:23:50.285465+00:00",
   "8d4a9c916f6644c7ab345bc48e7b91485a03ca17": "2026-12-26T15:39:03.225506+00:00",
   "8d4c2b5df0a54eb71e1d2949bf74e7d8ad87caaf": "2026-12-27T13:42:22.638464+00:00",
@@ -185,6 +188,7 @@
   "bf61857e3a72875aa02c5dd5e9db2b3bdb7a0a0e": "2026-12-27T23:12:58.139303+00:00",
   "bfe81e988707529301d4bbb2800a1d3b7ba1dfde": "2026-12-28T00:36:20.168803+00:00",
   "c1528f2c2134883db8e29b0a2312a3db480376f4": "2026-12-25T02:26:36.779286+00:00",
+  "c2c750a256fc4044f3001dc9a0e30832b56c6ebf": "2026-12-30T08:09:08.753648+00:00",
   "c31bd977aff298329d911263e500ba6fb9d7809b": "2026-12-29T04:11:42.246364+00:00",
   "c3a12b3559f61696ccf986968d88a017deb13871": "2026-12-24T04:41:00.962172+00:00",
   "c590a2abad96dd810f6f9e311f4712d17c3b7c89": "2026-12-28T08:56:56.320733+00:00",
@@ -1372,7 +1376,8 @@
     "straightnews.co.kr",
     "쿠키뉴스",
     "kukinews.com",
-    "bloter.net"
+    "bloter.net",
+    "블로터"
    ],
    "posted_at": null,
    "press": "shinailbo.co.kr",
@@ -2230,7 +2235,8 @@
    "group": "safety",
    "id": "4466ec14e8a0acc0966d1d0b83bdd412265e14a6",
    "outlets": [
-    "00news.co.kr"
+    "00news.co.kr",
+    "공공뉴스"
    ],
    "posted_at": null,
    "press": "00news.co.kr",
@@ -2242,6 +2248,42 @@
     "해마다늘어나는전기차화재대응나선양산시청"
    ],
    "url": "http://www.00news.co.kr/news/articleView.html?idxno=109165"
+  },
+  {
+   "first_seen": "2026-12-30T08:09:08.753648+00:00",
+   "group": "safety",
+   "id": "8cefcb5dc22a00754efb9e23b108629218e52f32",
+   "outlets": [
+    "래디언스리포트"
+   ],
+   "posted_at": null,
+   "press": "래디언스리포트",
+   "published": "2026-12-30T03:23:00+00:00",
+   "source": "google",
+   "status": "queued",
+   "title": "아이오닉5 리콜 후 정비소 가도 ICCU 15년 보증과 달리 배터리 파손은 제외",
+   "titles_norm": [
+    "아이오닉5리콜후정비소가도iccu15년보증과달리배터리파손은제외"
+   ],
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE83bV9fT1VfUVQzb2k1NVpFXzluZWNKRDNvOFBxTGhTcWZYQUEzNUlSNngzU0JhNHk2ZXBjX0RtZmpqMjlkQWpqZ3NSeU5hVGhNTWRTRzBuTWVPYXdCcm4xSGFDWldhSjk3eHhVdERtVjfSAXRBVV95cUxPdmpkY3hpQUc1VXExLWdwUkNDTFVRS2lQOXkzZ1JzQ3FUaW0wZHhYNmhzUkl1bWJYUDFtWW1jRjQ4by13di1UckNTRDdOWS1JMkJtb25zWmt3SGRMM2twWGNvZV90X2NuS29wWE11T2Q3LWZNMg?oc=5"
+  },
+  {
+   "first_seen": "2026-12-30T08:09:08.753648+00:00",
+   "group": "policy",
+   "id": "c2c750a256fc4044f3001dc9a0e30832b56c6ebf",
+   "outlets": [
+    "paxetv.com"
+   ],
+   "posted_at": null,
+   "press": "paxetv.com",
+   "published": "2026-12-30T08:08:00+00:00",
+   "source": "naver",
+   "status": "queued",
+   "title": "[새해 달라지는 것들-자동차] 전기차 보조금 기준 5000만원으로…완성차...",
+   "titles_norm": [
+    "새해달라지는것들자동차전기차보조금기준5000만원으로완성차"
+   ],
+   "url": "http://www.paxetv.com/news/articleView.html?idxno=290646"
   }
  ],
  "version": 1
