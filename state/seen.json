@@ -11,7 +11,7 @@
   "2026-12-30T17:30",
   "2026-12-31T08:30"
  ],
- "saved_at": "2026-12-31T07:43:55.816132+00:00",
+ "saved_at": "2026-12-31T08:14:00.432663+00:00",
  "seen_urls": {
   "026c541562f563c9029bf636f4407977cca1cdfe": "2026-12-27T01:23:50.285465+00:00",
   "027ae5c668b32ed630804cd0b0ffc2e7a82f3a76": "2026-12-25T09:27:26.419209+00:00",
@@ -106,6 +106,7 @@
   "4a9e54599f660f2dd862d9b368757560dcbde8a7": "2026-12-31T05:43:32.959078+00:00",
   "4b6411f6d10656aa35fc39dd196f63c890a2c2bf": "2026-12-28T08:26:43.500623+00:00",
   "4ba809ca2462cd968f5ac035c3416357d608db06": "2026-12-28T09:26:56.890708+00:00",
+  "4c24f30852dab3e7fc64b0a5e8336ff3b69c97ff": "2026-12-31T08:14:00.432663+00:00",
   "4c902db014d6e87aaf71812f776950ed9469ffb7": "2026-12-25T02:26:36.779286+00:00",
   "4e79ce09bfa2a27e6f1c63c666d3340a5c601960": "2026-12-29T20:44:06.807981+00:00",
   "4fcfe1474103344188ab2f5ff38d288e8040d70e": "2026-12-26T08:59:26.915508+00:00",
@@ -149,6 +150,7 @@
   "7237249b73bb856837f4c1c090245cf2f6712a78": "2026-12-26T15:39:03.225506+00:00",
   "72872c267c327520d0a4fdbe781d8a8bd0deb484": "2026-12-31T02:13:02.473832+00:00",
   "72e23953a7a5226810075672e8ecbd033d710714": "2026-12-28T20:45:28.966768+00:00",
+  "7427873fd8dbd5f87ec13a1415d423fa2de8cf51": "2026-12-31T08:14:00.432663+00:00",
   "748a90dbcb3b81a34b08569bb58795eb8eaa43da": "2026-12-31T01:42:41.867556+00:00",
   "74c1f9d4d69431735c93ce34f34c443eccf8ec4f": "2026-12-27T23:12:58.139303+00:00",
   "783a89753ea15930619b1faa9954ab6c3c774f69": "2026-12-24T16:49:21.394096+00:00",
@@ -2927,6 +2929,24 @@
     "현대차그룹자체전기차배터리개발본격추진"
    ],
    "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1nM2E2SlJ5OGJvbmVNRFRDb0NmLXphUlBrS2tOYXdsaDlnejl6ZWtQWDloUUZKMjBnWFg4VE9Ma2tRV1ByLVVja2NUOWo?oc=5"
+  },
+  {
+   "first_seen": "2026-12-31T08:14:00.432663+00:00",
+   "group": "market",
+   "id": "4c24f30852dab3e7fc64b0a5e8336ff3b69c97ff",
+   "outlets": [
+    "다나와 자동차"
+   ],
+   "posted_at": null,
+   "press": "다나와 자동차",
+   "published": "2026-12-31T03:40:40+00:00",
+   "source": "google",
+   "status": "queued",
+   "title": "중국, 전기차 배터리 안전 기준 대폭 강화…2026년 7월부터 시행",
+   "titles_norm": [
+    "중국전기차배터리안전기준대폭강화2026년7월부터시행"
+   ],
+   "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNd0JMYnN1QmFhWndyVU1BSmc5bEg3d3RUbmg5ME5mR2diUVQwcjRCZnBRWnpCNzFKcTN2bHZKVVp6dHZMcGdEbHYxMS1JYUoyV0VHZEp5WEJIZHpjYlo1M3BYNnZvNkFIRHFlVGlyNkNhTURzWmpZQ0ZTbEZSVXNfc3hhYUNVbkl1SWpzLTVqQ180cXJSTUxhcVIwM0hISGJqN1l5WDNDNWZfdlRYVW9JeUo1dUpmTlFTb0FYVlI5Vk1NMG5PNlV3MHdPRFRiNE5tcmotWk1mSzlfT1R2NE15bWNsUE5PNjFXTWFyOVVZSjZBX3FyZlMw?oc=5"
   }
  ],
  "version": 1
