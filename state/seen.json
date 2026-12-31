@@ -11,12 +11,11 @@
   "2026-12-31T08:30",
   "2026-12-31T17:30"
  ],
- "saved_at": "2026-12-31T08:44:06.205226+00:00",
+ "saved_at": "2026-12-31T09:14:08.683289+00:00",
  "seen_urls": {
   "026c541562f563c9029bf636f4407977cca1cdfe": "2026-12-27T01:23:50.285465+00:00",
   "027ae5c668b32ed630804cd0b0ffc2e7a82f3a76": "2026-12-25T09:27:26.419209+00:00",
   "03bcf332b42aa78e4b0c37f39021fa09806617ec": "2026-12-27T01:23:50.285465+00:00",
-  "047aa58ac34a2c5ec1c20f3b126c3d5e2d46c833": "2026-12-24T09:11:58.883949+00:00",
   "04ad14219e808b2be9699d630bb9e236585a109b": "2026-12-30T07:39:03.363990+00:00",
   "0649564ecb2eb49d26f84507ecdc4e106c645f5c": "2026-12-27T23:43:04.144206+00:00",
   "0687933b30e15059dbc2b3992e3e56b55886a69a": "2026-12-25T02:26:36.779286+00:00",
@@ -59,7 +58,6 @@
   "23b8ed573689e21a9cc8a227db20a0594a66fedf": "2026-12-28T07:56:35.854025+00:00",
   "23e6f093936c76b743795ae2ce21fbc7e3b758d1": "2026-12-27T22:12:46.141693+00:00",
   "2679e4e228735fd91a40f84dc2282a433fd712f6": "2026-12-26T15:39:03.225506+00:00",
-  "293959f63462a50e5a49b3f9bd17ea48355bec3c": "2026-12-24T09:11:58.883949+00:00",
   "29767394a007f9a1aae3ac6c039f6e9b77f8ef4f": "2026-12-30T07:39:03.363990+00:00",
   "2a7fb54b3b6c4eeee20784e5c66b9a7f97c5b444": "2026-12-30T02:07:17.295594+00:00",
   "2a8631e0dfdb17d9b8309cc1736185bb79692375": "2026-12-27T07:44:10.533580+00:00",
@@ -105,6 +103,7 @@
   "4a24cbd9a7470fba4496778abc6daf9bf08792e8": "2026-12-30T02:07:17.295594+00:00",
   "4a34634f6c5bccd384635384993eff4aea32dda7": "2026-12-30T04:43:44.269175+00:00",
   "4a9e54599f660f2dd862d9b368757560dcbde8a7": "2026-12-31T05:43:32.959078+00:00",
+  "4b3261a23d37f6cadf58eaa4e430189b173864f4": "2026-12-31T09:14:08.683289+00:00",
   "4b6411f6d10656aa35fc39dd196f63c890a2c2bf": "2026-12-28T08:26:43.500623+00:00",
   "4ba809ca2462cd968f5ac035c3416357d608db06": "2026-12-28T09:26:56.890708+00:00",
   "4c24f30852dab3e7fc64b0a5e8336ff3b69c97ff": "2026-12-31T08:14:00.432663+00:00",
@@ -120,6 +119,7 @@
   "55dda122394e126fe57647625a3e0bc7d1073479": "2026-12-26T15:39:03.225506+00:00",
   "564ab7a38ba3de65e13125a70e5f866250686a28": "2026-12-31T02:13:02.473832+00:00",
   "5672dd8089886db3488244f25ac6a8a0526cfe3a": "2026-12-29T07:14:23.353561+00:00",
+  "568a272cecec328e16d9434c805a3f3ee7333b58": "2026-12-31T09:14:08.683289+00:00",
   "58c479481a63ca8d6eed132af7c61762b764fda7": "2026-12-27T13:42:22.638464+00:00",
   "5a27956ad146724dc644d7a47ec27c363ec3365e": "2026-12-27T07:44:10.533580+00:00",
   "5aa70df789a107fa629c81f618b04a60d10aeb28": "2026-12-29T07:14:23.353561+00:00",
@@ -269,7 +269,6 @@
   "e257dd34aa15431cce5e58996e394744e8a75bb1": "2026-12-31T01:42:41.867556+00:00",
   "e44b0a695734e577fe9a52ee2c4211f451e9642f": "2026-12-30T02:07:17.295594+00:00",
   "e4f516fc0b547715d537a736364b53f9c4f35931": "2026-12-24T09:42:23.755485+00:00",
-  "e54803cd74990b3b852d6f01e7d73e7cd589663d": "2026-12-24T09:11:58.883949+00:00",
   "e5784a89963117007b08ff831d1163e82b63bbe2": "2026-12-27T22:12:46.141693+00:00",
   "e70edf2f2bef82deef2fef3567f81ad5de5e9834": "2026-12-29T20:44:06.807981+00:00",
   "e75e26e55444aab1fea1ac1777b1295333585b3d": "2026-12-28T00:36:20.168803+00:00",
@@ -299,24 +298,6 @@
   "ffe4d4b71fa5d3369de6faa2df2580356142e0de": "2026-12-31T06:13:37.556712+00:00"
  },
  "stories": [
-  {
-   "first_seen": "2026-12-24T09:11:58.883949+00:00",
-   "group": "market",
-   "id": "293959f63462a50e5a49b3f9bd17ea48355bec3c",
-   "outlets": [
-    "알파경제"
-   ],
-   "posted_at": null,
-   "press": "알파경제",
-   "published": "2026-12-24T08:41:27+00:00",
-   "source": "google",
-   "status": "digested",
-   "title": "샤오미, 중촹신항 신주 인수…전기차 배터리 공급망 협력 강화",
-   "titles_norm": [
-    "샤오미중촹신항신주인수전기차배터리공급망협력강화"
-   ],
-   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1OMEtqTFh1MEVpbzIweEtqUV9lSVNINU55a3diS1NwMzFpdENxRFNySFdROXpPYWNaY3B4SGVQcTVLUVVsMXYzRUNELURma1g2Q3EtaU5oc0FRQTY0QVJiZXRha0c2czlYOURySjZB?oc=5"
-  },
   {
    "first_seen": "2026-12-24T09:42:23.755485+00:00",
    "group": "market",
@@ -2968,6 +2949,24 @@
     "영국8월배터리전기차점유율30돌파시장성장에도규제완화논의되는배경"
    ],
    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPb0xRbTJJVHY1MFJkVWZHUm90VlJnTDBjVmtFSHU0UmJBdmxRSnJpV3NUcnZZZXBvajNxY3F4WXlzb2lkaWhPVWVDaVVpQVBNY2FyX3ppMk5IdTFzSnRKa21Kc0VnYXFYS1VhN29tbkpDRDFBUnZWcUhCcXBDTjNmSGxieTVNWW5nSk5nRUFnTDktY1hxSW84RmFIVlZJaVFJejRlcA?oc=5"
+  },
+  {
+   "first_seen": "2026-12-31T09:14:08.683289+00:00",
+   "group": "market",
+   "id": "4b3261a23d37f6cadf58eaa4e430189b173864f4",
+   "outlets": [
+    "다나와 자동차"
+   ],
+   "posted_at": null,
+   "press": "다나와 자동차",
+   "published": "2026-12-31T04:27:04+00:00",
+   "source": "google",
+   "status": "queued",
+   "title": "현대차·기아-K배터리 3사, 세계 최고 수준 전기차 안전기술 강화 협력",
+   "titles_norm": [
+    "현대차기아k배터리3사세계최고수준전기차안전기술강화협력"
+   ],
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQeHpHcXpWT2VSMmJlQUtGa1FOY3lpVUFhMm1vczV6VG5zVndWZl9nY0tSTGd3ZG81aE5sLWJfSnNwS2ZjUXVtOFhzd0JobTY1bUVtNUZvbHg5TER2aHVrNU5vSzBlaXFMVUt4c3RJVU1TWFZscVJIVEJOUWswRV9FWURQYnRGbE5BcDlHU2lmYnA1MjFzZGh1M29USmI0aTZrMFY4Uw?oc=5"
   }
  ],
  "version": 1
