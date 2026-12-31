@@ -1,6 +1,5 @@
 {
  "digest_sent": [
-  "2026-12-26T17:30",
   "2026-12-27T08:30",
   "2026-12-27T17:30",
   "2026-12-28T08:30",
@@ -9,9 +8,10 @@
   "2026-12-29T17:30",
   "2026-12-30T08:30",
   "2026-12-30T17:30",
-  "2026-12-31T08:30"
+  "2026-12-31T08:30",
+  "2026-12-31T17:30"
  ],
- "saved_at": "2026-12-31T08:14:00.432663+00:00",
+ "saved_at": "2026-12-31T08:44:06.205226+00:00",
  "seen_urls": {
   "026c541562f563c9029bf636f4407977cca1cdfe": "2026-12-27T01:23:50.285465+00:00",
   "027ae5c668b32ed630804cd0b0ffc2e7a82f3a76": "2026-12-25T09:27:26.419209+00:00",
@@ -82,6 +82,7 @@
   "34ed56c465286107e96af0dbbd4117b02dc24238": "2026-12-31T04:43:21.010336+00:00",
   "35ad2c568ded35f80ad171de342a7314b4ffd472": "2026-12-30T07:39:03.363990+00:00",
   "3689e7ac04666e925c1584319c9f0d0a142b7394": "2026-12-30T02:07:17.295594+00:00",
+  "36a494ba75956fe15f274be164e04088dd0c728b": "2026-12-31T08:44:06.205226+00:00",
   "3707467c21683ffcad8860975cefb65d3f3fd48f": "2026-12-27T07:44:10.533580+00:00",
   "37783458d01c7118590a9b32e0003ba519861a91": "2026-12-30T04:43:44.269175+00:00",
   "384d28cfa1ad78bf1e80bf7706a0c87e7bc3be82": "2026-12-24T16:49:21.394096+00:00",
@@ -184,6 +185,7 @@
   "8f1e81ffc6759d7f92442e9fa02144a4823391d0": "2026-12-31T04:43:21.010336+00:00",
   "8fcd22c39ba520998da5e6d1ad096362a33a0d4f": "2026-12-25T09:27:26.419209+00:00",
   "90394c39a90afbdea99037b3dac2368ffa1b07ab": "2026-12-31T06:43:43.969262+00:00",
+  "950e65677d9e7747ba54445183849dd34db299d0": "2026-12-31T08:44:06.205226+00:00",
   "954cdb628059d4a6192b4122ddbfc874237808df": "2026-12-30T02:07:17.295594+00:00",
   "966afbc88a43da0833d7b8d1ba49f7932a40152f": "2026-12-31T06:13:37.556712+00:00",
   "970f0698d1668d90c415a10873a6e8e24ac5e395": "2026-12-25T09:27:26.419209+00:00",
@@ -2114,7 +2116,8 @@
    "status": "digested",
    "title": "폭스바겐, 전기차 배터리 전력망에 판매하는 V2G 양산화",
    "titles_norm": [
-    "폭스바겐전기차배터리전력망에판매하는v2g양산화"
+    "폭스바겐전기차배터리전력망에판매하는v2g양산화",
+    "폭스바겐3세대아마록배터리전기차전환"
    ],
    "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFB4Z2ZpamJQQTVlS0Jpd2l2XzNNNU5ZYnE0NHFlUGRzSWdXUTUyeWdLdGNINTV4TjlKZHZ2OWRna2lOb1VlWVJTSG5wYlFEbGZseEVTdmZGQXBTaEEtTUE?oc=5"
   },
@@ -2186,7 +2189,7 @@
    "press": "다나와 자동차",
    "published": "2026-12-30T04:51:44+00:00",
    "source": "google",
-   "status": "queued",
+   "status": "digested",
    "title": "현대차, 전기차 보조금 공모 맞춰 부담 Down 금리 대폭 인하… 월 20만 원대 구매 가능",
    "titles_norm": [
     "현대차전기차보조금공모맞춰부담down금리대폭인하월20만원대구매가능"
@@ -2204,7 +2207,7 @@
    "press": "다나와 자동차",
    "published": "2026-12-30T07:36:30+00:00",
    "source": "google",
-   "status": "queued",
+   "status": "digested",
    "title": "토요타, 3월 배터리 전기차 판매 139% 급증",
    "titles_norm": [
     "토요타3월배터리전기차판매139급증",
@@ -2223,7 +2226,7 @@
    "press": "다나와 자동차",
    "published": "2026-12-30T07:58:15+00:00",
    "source": "google",
-   "status": "queued",
+   "status": "digested",
    "title": "독일, 소득 맞춤형 전기차 보조금 확정… 저소득층 최대 6,000유로 지원",
    "titles_norm": [
     "독일소득맞춤형전기차보조금확정저소득층최대6000유로지원",
@@ -2242,7 +2245,7 @@
    "press": "다나와 자동차",
    "published": "2026-12-30T10:06:23+00:00",
    "source": "google",
-   "status": "queued",
+   "status": "digested",
    "title": "프랑스, 전기차 보조금 기준 개편 추진… 대형차 카테고리 신설로 일반 모델 탄소 배출 규제 강화",
    "titles_norm": [
     "프랑스전기차보조금기준개편추진대형차카테고리신설로일반모델탄소배출규제강화"
@@ -2260,7 +2263,7 @@
    "press": "다나와 자동차",
    "published": "2026-12-30T10:14:41+00:00",
    "source": "google",
-   "status": "queued",
+   "status": "digested",
    "title": "독일, 전기차 보조금 승인 10만 건 돌파… 저소득·중산층 실구매 견인",
    "titles_norm": [
     "독일전기차보조금승인10만건돌파저소득중산층실구매견인"
@@ -2278,7 +2281,7 @@
    "press": "다나와 자동차",
    "published": "2026-12-30T11:08:15+00:00",
    "source": "google",
-   "status": "queued",
+   "status": "digested",
    "title": "캐딜락, 전기차 전환 가속…3분기 판매량 40%가 배터리 전기차",
    "titles_norm": [
     "캐딜락전기차전환가속3분기판매량40가배터리전기차"
@@ -2296,7 +2299,7 @@
    "press": "다나와 자동차",
    "published": "2026-12-30T11:13:52+00:00",
    "source": "google",
-   "status": "queued",
+   "status": "digested",
    "title": "배터리 가격 하락·유류비 상승, 유럽 전기차 경제성 확보 견인",
    "titles_norm": [
     "배터리가격하락유류비상승유럽전기차경제성확보견인"
@@ -2314,7 +2317,7 @@
    "press": "다나와 자동차",
    "published": "2026-12-30T11:39:58+00:00",
    "source": "google",
-   "status": "queued",
+   "status": "digested",
    "title": "美 중고차 시장에 나타난 뚜렷한 변화 '전기차 여기에 테슬라는 X값'",
    "titles_norm": [
     "중고차시장에나타난뚜렷한변화전기차여기에테슬라는x값"
@@ -2332,7 +2335,7 @@
    "press": "전남타임스",
    "published": "2026-12-30T12:23:35+00:00",
    "source": "google",
-   "status": "queued",
+   "status": "digested",
    "title": "‘사용후 배터리’ 나주 유치 본격화…“신성장 동력으로”",
    "titles_norm": [
     "사용후배터리나주유치본격화신성장동력으로"
@@ -2368,7 +2371,7 @@
    "press": "다나와 자동차",
    "published": "2026-12-30T16:30:30+00:00",
    "source": "google",
-   "status": "queued",
+   "status": "digested",
    "title": "[칼럼] 아파트 지하 주차장, 전기차 화재 걱정없이 살 수 있는 방법은?",
    "titles_norm": [
     "아파트지하주차장전기차화재걱정없이살수있는방법은"
@@ -2386,7 +2389,7 @@
    "press": "다나와 자동차",
    "published": "2026-12-30T18:34:11+00:00",
    "source": "google",
-   "status": "queued",
+   "status": "digested",
    "title": "[EV 트렌드] 45% 관세 장벽도 뚫어....중국산 중고 전기차, 유럽 판매 급증",
    "titles_norm": [
     "45관세장벽도뚫어중국산중고전기차유럽판매급증"
@@ -2404,7 +2407,7 @@
    "press": "에너지안전신문",
    "published": "2026-12-30T20:41:44+00:00",
    "source": "google",
-   "status": "queued",
+   "status": "digested",
    "title": "EU 배터리 여권 시행 임박…韓 수출기업 준비됐나",
    "titles_norm": [
     "eu배터리여권시행임박수출기업준비됐나"
@@ -2422,7 +2425,7 @@
    "press": "다나와 자동차",
    "published": "2026-12-31T00:19:05+00:00",
    "source": "google",
-   "status": "queued",
+   "status": "digested",
    "title": "차령ㆍ주행거리, 웬만한 전기차 배터리 '이상무'... 그런데 이 연식은 주의해야",
    "titles_norm": [
     "차령ㆍ주행거리웬만한전기차배터리이상무그런데이연식은주의해야"
@@ -2449,7 +2452,7 @@
    "press": "jejudomin.co.kr",
    "published": "2026-12-31T05:30:00+00:00",
    "source": "naver",
-   "status": "queued",
+   "status": "digested",
    "title": "제주TP, 사용후 배터리 활용제품 100대 보급 완료",
    "titles_norm": [
     "제주테크노파크사용후배터리활용제품100대보급완료",
@@ -2471,7 +2474,7 @@
    "press": "다나와 자동차",
    "published": "2026-12-30T09:22:28+00:00",
    "source": "google",
-   "status": "queued",
+   "status": "digested",
    "title": "혼다, 첫 번째 양산 배터리 전기차 프롤로그 2024년 출시",
    "titles_norm": [
     "혼다첫번째양산배터리전기차프롤로그2024년출시"
@@ -2490,7 +2493,7 @@
    "press": "모터매거진",
    "published": "2026-12-31T02:08:52+00:00",
    "source": "google",
-   "status": "queued",
+   "status": "digested",
    "title": "중국 2027년 전기차 보조금, 헌 차 없이 사도 최대 1만3000위안",
    "titles_norm": [
     "중국2027년전기차보조금헌차없이사도최대1만3000위안",
@@ -2509,7 +2512,7 @@
    "press": "데일리안",
    "published": "2026-12-31T03:03:00+00:00",
    "source": "naver",
-   "status": "queued",
+   "status": "digested",
    "title": "전기차 호황 때 손잡았는데…북미서 홀로서기 나선 K배터리 3사",
    "titles_norm": [
     "전기차호황때손잡았는데북미서홀로서기나선k배터리3사"
@@ -2527,7 +2530,7 @@
    "press": "다나와 자동차",
    "published": "2026-12-30T07:30:00+00:00",
    "source": "google",
-   "status": "queued",
+   "status": "digested",
    "title": "이렇게 불안해서 전기차 사겠나... 전기차 배터리 화재 원인은?",
    "titles_norm": [
     "이렇게불안해서전기차사겠나전기차배터리화재원인은"
@@ -2545,7 +2548,7 @@
    "press": "다나와 자동차",
    "published": "2026-12-30T08:24:09+00:00",
    "source": "google",
-   "status": "queued",
+   "status": "digested",
    "title": "중국, 전기차 보조금 현황 공개…국영기업이 최대 수혜자였다",
    "titles_norm": [
     "중국전기차보조금현황공개국영기업이최대수혜자였다"
@@ -2563,7 +2566,7 @@
    "press": "다나와 자동차",
    "published": "2026-12-30T11:02:13+00:00",
    "source": "google",
-   "status": "queued",
+   "status": "digested",
    "title": "중국 전기차 430만 대 사상 최대 리콜, 문 손잡이 결함 대응",
    "titles_norm": [
     "중국전기차430만대사상최대리콜문손잡이결함대응"
@@ -2581,7 +2584,7 @@
    "press": "다나와 자동차",
    "published": "2026-12-30T11:05:38+00:00",
    "source": "google",
-   "status": "queued",
+   "status": "digested",
    "title": "미국 보조금 폐지에 전기차 시장 둔화…GM·포드 투자 축소 속 실용 노선 선회",
    "titles_norm": [
     "미국보조금폐지에전기차시장둔화gm포드투자축소속실용노선선회"
@@ -2599,7 +2602,7 @@
    "press": "다나와 자동차",
    "published": "2026-12-30T11:36:23+00:00",
    "source": "google",
-   "status": "queued",
+   "status": "digested",
    "title": "KGM, 토레스 EVX 전기차 추가 보조금 혜택 제공",
    "titles_norm": [
     "kgm토레스evx전기차추가보조금혜택제공"
@@ -2617,7 +2620,7 @@
    "press": "다나와 자동차",
    "published": "2026-12-30T11:41:31+00:00",
    "source": "google",
-   "status": "queued",
+   "status": "digested",
    "title": "영국, 6.5억 파운드 전기차 보조금 재개…'친환경 생산' 차량 할인",
    "titles_norm": [
     "영국65억파운드전기차보조금재개친환경생산차량할인"
@@ -2635,7 +2638,7 @@
    "press": "다나와 자동차",
    "published": "2026-12-30T12:38:53+00:00",
    "source": "google",
-   "status": "queued",
+   "status": "digested",
    "title": "니오, 배터리 평생 보증 · 무제한 교체 중단…악용 사례 급증 정책 철회",
    "titles_norm": [
     "니오배터리평생보증무제한교체중단악용사례급증정책철회"
@@ -2653,7 +2656,7 @@
    "press": "다나와 자동차",
    "published": "2026-12-30T18:03:22+00:00",
    "source": "google",
-   "status": "queued",
+   "status": "digested",
    "title": "한국자동차모빌리티안전학회, 사용후 배터리 안전관리 및 순환체계 제도 활성화 세미나 개최",
    "titles_norm": [
     "한국자동차모빌리티안전학회사용후배터리안전관리및순환체계제도활성화세미나개최"
@@ -2671,7 +2674,7 @@
    "press": "다나와 자동차",
    "published": "2026-12-30T21:32:42+00:00",
    "source": "google",
-   "status": "queued",
+   "status": "digested",
    "title": "포드, 쾰른 공장서 전기차 배터리팩 자체 생산 돌입… 20억 달러 투자 '미래 공장' 구현",
    "titles_norm": [
     "포드쾰른공장서전기차배터리팩자체생산돌입20억달러투자미래공장구현"
@@ -2689,7 +2692,7 @@
    "press": "다나와 자동차",
    "published": "2026-12-30T23:34:16+00:00",
    "source": "google",
-   "status": "queued",
+   "status": "digested",
    "title": "‘전기차 효율의 발목’ 잡았던 공랭식 배터리, 신형 닛산 리프가 바꾼다",
    "titles_norm": [
     "전기차효율의발목잡았던공랭식배터리신형닛산리프가바꾼다"
@@ -2707,7 +2710,7 @@
    "press": "다나와 자동차",
    "published": "2026-12-31T02:32:01+00:00",
    "source": "google",
-   "status": "queued",
+   "status": "digested",
    "title": "배터리 가격 인하로 전기차 판매 본격 상승한다?",
    "titles_norm": [
     "배터리가격인하로전기차판매본격상승한다"
@@ -2725,7 +2728,7 @@
    "press": "graynews.co.kr",
    "published": "2026-12-31T03:31:04+00:00",
    "source": "google",
-   "status": "queued",
+   "status": "digested",
    "title": "'5299만원의 덫'…내년 전기차 보조금 반토막에 벤츠·현대차 '초비상'",
    "titles_norm": [
     "5299만원의덫내년전기차보조금반토막에벤츠현대차초비상"
@@ -2743,7 +2746,7 @@
    "press": "다나와 자동차",
    "published": "2026-12-31T04:32:04+00:00",
    "source": "google",
-   "status": "queued",
+   "status": "digested",
    "title": "[모빌리티 인사이트] '보조금 없앤 美, 지원 늘리는 中' 달라지는 전기차 투자 지도",
    "titles_norm": [
     "모빌리티인사이트보조금없앤지원늘리는달라지는전기차투자지도"
@@ -2761,7 +2764,7 @@
    "press": "다나와 자동차",
    "published": "2026-12-30T21:31:31+00:00",
    "source": "google",
-   "status": "queued",
+   "status": "digested",
    "title": "유럽 포드, 퓨마 배터리 전기차 Gen-E 공개…부족한 가격 경쟁력",
    "titles_norm": [
     "유럽포드퓨마배터리전기차gene공개부족한가격경쟁력"
@@ -2779,7 +2782,7 @@
    "press": "다나와 자동차",
    "published": "2026-12-31T02:08:22+00:00",
    "source": "google",
-   "status": "queued",
+   "status": "digested",
    "title": "중국 7월 자동차 시장, 배터리 전기차 성장 내연기관차 하락 가속",
    "titles_norm": [
     "중국7월자동차시장배터리전기차성장내연기관차하락가속"
@@ -2797,7 +2800,7 @@
    "press": "파인드비",
    "published": "2026-12-31T03:35:00+00:00",
    "source": "google",
-   "status": "queued",
+   "status": "digested",
    "title": "[2027 환경지도] QR 찍으면 정보 한눈에… 2월 배터리 여권 의무화",
    "titles_norm": [
     "2027환경지도qr찍으면정보한눈에2월배터리여권의무화"
@@ -2815,7 +2818,7 @@
    "press": "다나와 자동차",
    "published": "2026-12-31T03:42:05+00:00",
    "source": "google",
-   "status": "queued",
+   "status": "digested",
    "title": "현대성우쏠라이트, 국내 최초 전기차 전용 배터리 ‘eAGM60’ 출시",
    "titles_norm": [
     "현대성우쏠라이트국내최초전기차전용배터리eagm60출시"
@@ -2833,7 +2836,7 @@
    "press": "businesspost.co.kr",
    "published": "2026-12-31T05:58:00+00:00",
    "source": "naver",
-   "status": "queued",
+   "status": "digested",
    "title": "엘앤에프 허제홍은 전기차 '캐즘' 이렇게 극복, '고성능 배터리용 양극...",
    "titles_norm": [
     "엘앤에프허제홍은전기차캐즘이렇게극복고성능배터리용양극"
@@ -2851,7 +2854,7 @@
    "press": "다나와 자동차",
    "published": "2026-12-30T14:48:45+00:00",
    "source": "google",
-   "status": "queued",
+   "status": "digested",
    "title": "성능 좋은 재제조 배터리, 새 전기차 사용 가능해진다...전주기 이력 관리추진",
    "titles_norm": [
     "성능좋은재제조배터리새전기차사용가능해진다전주기이력관리추진"
@@ -2869,7 +2872,7 @@
    "press": "디지털투데이",
    "published": "2026-12-31T00:38:06+00:00",
    "source": "google",
-   "status": "queued",
+   "status": "digested",
    "title": "中 전기차 협력사 대금 관행 손본다…완성차 이어 배터리 업체도 점검",
    "titles_norm": [
     "전기차협력사대금관행손본다완성차이어배터리업체도점검"
@@ -2887,7 +2890,7 @@
    "press": "다나와 자동차",
    "published": "2026-12-31T01:13:21+00:00",
    "source": "google",
-   "status": "queued",
+   "status": "digested",
    "title": "독일 정부, 전기차 구매 보조금 최대 7,000달러 지원 계획 발표",
    "titles_norm": [
     "독일정부전기차구매보조금최대7000달러지원계획발표"
@@ -2905,7 +2908,7 @@
    "press": "asiatime.co.kr",
    "published": "2026-12-31T06:32:00+00:00",
    "source": "naver",
-   "status": "queued",
+   "status": "digested",
    "title": "전기차·배터리 등 7대 산업, 국내 생산 세금 깎아준다…SMR·MMR도 세제 ...",
    "titles_norm": [
     "전기차배터리등7대산업국내생산세금깎아준다smrmmr도세제"
@@ -2923,7 +2926,7 @@
    "press": "다나와 자동차",
    "published": "2026-12-31T01:28:36+00:00",
    "source": "google",
-   "status": "queued",
+   "status": "digested",
    "title": "현대차그룹, 자체 전기차 배터리 개발 본격 추진",
    "titles_norm": [
     "현대차그룹자체전기차배터리개발본격추진"
@@ -2941,12 +2944,30 @@
    "press": "다나와 자동차",
    "published": "2026-12-31T03:40:40+00:00",
    "source": "google",
-   "status": "queued",
+   "status": "digested",
    "title": "중국, 전기차 배터리 안전 기준 대폭 강화…2026년 7월부터 시행",
    "titles_norm": [
     "중국전기차배터리안전기준대폭강화2026년7월부터시행"
    ],
    "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNd0JMYnN1QmFhWndyVU1BSmc5bEg3d3RUbmg5ME5mR2diUVQwcjRCZnBRWnpCNzFKcTN2bHZKVVp6dHZMcGdEbHYxMS1JYUoyV0VHZEp5WEJIZHpjYlo1M3BYNnZvNkFIRHFlVGlyNkNhTURzWmpZQ0ZTbEZSVXNfc3hhYUNVbkl1SWpzLTVqQ180cXJSTUxhcVIwM0hISGJqN1l5WDNDNWZfdlRYVW9JeUo1dUpmTlFTb0FYVlI5Vk1NMG5PNlV3MHdPRFRiNE5tcmotWk1mSzlfT1R2NE15bWNsUE5PNjFXTWFyOVVZSjZBX3FyZlMw?oc=5"
+  },
+  {
+   "first_seen": "2026-12-31T08:44:06.205226+00:00",
+   "group": "market",
+   "id": "36a494ba75956fe15f274be164e04088dd0c728b",
+   "outlets": [
+    "다나와 자동차"
+   ],
+   "posted_at": null,
+   "press": "다나와 자동차",
+   "published": "2026-12-31T03:36:02+00:00",
+   "source": "google",
+   "status": "digested",
+   "title": "영국 8월 배터리 전기차 점유율 30% 돌파… 시장 성장에도 규제 완화 논의되는 배경",
+   "titles_norm": [
+    "영국8월배터리전기차점유율30돌파시장성장에도규제완화논의되는배경"
+   ],
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPb0xRbTJJVHY1MFJkVWZHUm90VlJnTDBjVmtFSHU0UmJBdmxRSnJpV3NUcnZZZXBvajNxY3F4WXlzb2lkaWhPVWVDaVVpQVBNY2FyX3ppMk5IdTFzSnRKa21Kc0VnYXFYS1VhN29tbkpDRDFBUnZWcUhCcXBDTjNmSGxieTVNWW5nSk5nRUFnTDktY1hxSW84RmFIVlZJaVFJejRlcA?oc=5"
   }
  ],
  "version": 1
