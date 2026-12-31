@@ -11,7 +11,7 @@
   "2026-12-30T17:30",
   "2026-12-31T08:30"
  ],
- "saved_at": "2026-12-31T05:43:32.959078+00:00",
+ "saved_at": "2026-12-31T06:13:37.556712+00:00",
  "seen_urls": {
   "026c541562f563c9029bf636f4407977cca1cdfe": "2026-12-27T01:23:50.285465+00:00",
   "027ae5c668b32ed630804cd0b0ffc2e7a82f3a76": "2026-12-25T09:27:26.419209+00:00",
@@ -61,6 +61,7 @@
   "2a7fb54b3b6c4eeee20784e5c66b9a7f97c5b444": "2026-12-30T02:07:17.295594+00:00",
   "2a8631e0dfdb17d9b8309cc1736185bb79692375": "2026-12-27T07:44:10.533580+00:00",
   "2ba2fc7327d502867d27ab787d1e7b5f3df9ccdd": "2026-12-29T07:14:23.353561+00:00",
+  "2c23b069f7eb6c967b6a8c701599c1a606bd57ed": "2026-12-31T06:13:37.556712+00:00",
   "2c4bbba9f0564370ef0cdbda7b6d644ae51e459c": "2026-12-30T09:09:19.879157+00:00",
   "2cbb64f9dd428f3cc8eda6676dec05d1414a6315": "2026-12-30T02:07:17.295594+00:00",
   "2df669c864c36243209894238514bf39527a7d52": "2026-12-29T04:11:42.246364+00:00",
@@ -119,7 +120,6 @@
   "5c6399c911c145b5b1ee2e9b7daa9181952e3556": "2026-12-27T01:23:50.285465+00:00",
   "5daf0f1a04b4df6468dd1e6fcb7495b5378ba285": "2026-12-30T02:07:17.295594+00:00",
   "5dc287aad74c6db9513c37856ec69a9a7bb01e3f": "2026-12-31T02:13:02.473832+00:00",
-  "5e76e609b01dd5a87395e21caed022da85b30b77": "2026-12-24T06:11:18.477200+00:00",
   "5ea0e018bc931f99badd411e7a9daa0fcdc07c31": "2026-12-30T04:43:44.269175+00:00",
   "5fd416426a260ce6e0897c3bcd77ea57f71e0d5b": "2026-12-31T04:43:21.010336+00:00",
   "60495f7594b3fb12c426e8cf04936ead0d877208": "2026-12-27T22:12:46.141693+00:00",
@@ -175,6 +175,7 @@
   "8f1e81ffc6759d7f92442e9fa02144a4823391d0": "2026-12-31T04:43:21.010336+00:00",
   "8fcd22c39ba520998da5e6d1ad096362a33a0d4f": "2026-12-25T09:27:26.419209+00:00",
   "954cdb628059d4a6192b4122ddbfc874237808df": "2026-12-30T02:07:17.295594+00:00",
+  "966afbc88a43da0833d7b8d1ba49f7932a40152f": "2026-12-31T06:13:37.556712+00:00",
   "96bca590e5623365507d4159ea659e28abd51dfe": "2026-12-24T07:41:39.887767+00:00",
   "970f0698d1668d90c415a10873a6e8e24ac5e395": "2026-12-25T09:27:26.419209+00:00",
   "989950b7936ac1a4e1978fd464a1aaf96d6144d5": "2026-12-25T02:26:36.779286+00:00",
@@ -186,6 +187,7 @@
   "9f23e316d2f67670cb6189aa9cd14bb2263d1827": "2026-12-28T07:56:35.854025+00:00",
   "a00c5cdbeebe2daa628d337312a6a7086a2068cb": "2026-12-27T01:23:50.285465+00:00",
   "a058e4cfa7ec20ce051eef769193423efbab2c2c": "2026-12-24T07:11:32.500776+00:00",
+  "a1767277406712c1a0c562b904f5b6587684b5b9": "2026-12-31T06:13:37.556712+00:00",
   "a1b35690328ccecd1c7caa3fe7e7a334068bc137": "2026-12-31T02:13:02.473832+00:00",
   "a2d630c9f8ae01c116c66dbd6e13d917a4642f73": "2026-12-30T02:07:17.295594+00:00",
   "a37642013a4bb2572fa1c9a9aa29632e29dc4750": "2026-12-27T07:44:10.533580+00:00",
@@ -194,6 +196,7 @@
   "a73953569a235f14c01800f85129e1e07abdebb3": "2026-12-28T08:26:43.500623+00:00",
   "a7ce8d285ef7da3533d71c67d7c2ed3fa3b934b0": "2026-12-26T02:14:17.211284+00:00",
   "ac47067b9976c83b136d093ca2d96585903a78b7": "2026-12-29T07:14:23.353561+00:00",
+  "adbeb7319a3f4f40da9ebaff577abffb6ed873f2": "2026-12-31T06:13:37.556712+00:00",
   "ae0dfbc4b3178e5f2ebfe7f07a15b76c4019a69d": "2026-12-31T04:43:21.010336+00:00",
   "af02e05da143b8457608d62e0d72db72c13b88df": "2026-12-26T02:14:17.211284+00:00",
   "afcfe7dd9d2132398759ae8ffd12950c9937a62d": "2026-12-30T02:07:17.295594+00:00",
@@ -248,6 +251,7 @@
   "dbb78bad9e1d1e0e8ccd2601e9b5f4dd567d6be7": "2026-12-27T14:12:31.418165+00:00",
   "dbf67bed6eda4f6d4b9b4cbf007c38a18e439f23": "2026-12-29T07:14:23.353561+00:00",
   "dc1ef8c19193510aedbbda1f6723c7092b4eb78c": "2026-12-30T07:39:03.363990+00:00",
+  "dc789f391c69610fb0b451df400abef0d7413cbd": "2026-12-31T06:13:37.556712+00:00",
   "dd299bb751755e0270db34c8ccdffd81f67c2568": "2026-12-25T09:27:26.419209+00:00",
   "dd7c099eda7d2f1f714c23e5f66308cc87b56441": "2026-12-30T03:07:27.106295+00:00",
   "de40605ce77934ed99b8c986d6d1518d988e4ca7": "2026-12-31T02:13:02.473832+00:00",
@@ -282,7 +286,8 @@
   "fbdc4b59ad70736bbcf803b1cf82e0c471f4f5d6": "2026-12-24T07:41:39.887767+00:00",
   "fc803c79b418ccecb70e1a33292d10192aa5ecf9": "2026-12-27T01:23:50.285465+00:00",
   "fd7568ce7bf4814d03c16f47610e27cbc00180a6": "2026-12-30T05:13:53.670599+00:00",
-  "ff2ca9755b8172ade0716c19446b2dd9a1c23d9f": "2026-12-31T05:43:32.959078+00:00"
+  "ff2ca9755b8172ade0716c19446b2dd9a1c23d9f": "2026-12-31T05:43:32.959078+00:00",
+  "ffe4d4b71fa5d3369de6faa2df2580356142e0de": "2026-12-31T06:13:37.556712+00:00"
  },
  "stories": [
   {
@@ -2462,7 +2467,9 @@
     "뉴스미터",
     "제주도민일보",
     "jejudomin.co.kr",
-    "한국시사경제"
+    "한국시사경제",
+    "시사일보",
+    "제주교통복지신문"
    ],
    "posted_at": null,
    "press": "jejudomin.co.kr",
@@ -2473,7 +2480,8 @@
    "titles_norm": [
     "제주테크노파크사용후배터리활용제품100대보급완료",
     "제주테크노파크전기차사용후배터리활용한이동형농기계100대무상보급",
-    "제주tp사용후배터리활용제품100대보급완료"
+    "제주tp사용후배터리활용제품100대보급완료",
+    "제주전기차사용후배터리로만든농기계100대16개마을조합보급"
    ],
    "url": "https://www.jejudomin.co.kr/news/articleView.html?idxno=403886"
   },
@@ -2800,6 +2808,60 @@
     "중국7월자동차시장배터리전기차성장내연기관차하락가속"
    ],
    "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE51YjdaX1R4N05MM2ZwNzBPYkhEcE1JcUU0aDZ5YUNLUTFhT1BfUGhUMHU4QktYbk1YVm1lZEk0NVVxdzhKWkNQdFcyQzM4M0R5VGR1Q0taRnV3QloyZ2c?oc=5"
+  },
+  {
+   "first_seen": "2026-12-31T06:13:37.556712+00:00",
+   "group": "policy",
+   "id": "2c23b069f7eb6c967b6a8c701599c1a606bd57ed",
+   "outlets": [
+    "파인드비"
+   ],
+   "posted_at": null,
+   "press": "파인드비",
+   "published": "2026-12-31T03:35:00+00:00",
+   "source": "google",
+   "status": "queued",
+   "title": "[2027 환경지도] QR 찍으면 정보 한눈에… 2월 배터리 여권 의무화",
+   "titles_norm": [
+    "2027환경지도qr찍으면정보한눈에2월배터리여권의무화"
+   ],
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE4yTmw2RUxvYUlTdG85MGFqNFAwZnQybndVRGNFRXpMWnV5LTBLTjd2SlNPa2s4dXphVEI3bVRyblVQOGNSVzFDOVpWRWVOdlNpdW9PNWF5V1lrY3FxMHV0NkZoOERkQkHSAWpBVV95cUxQdlMwakd0QUIzZWNERlE0cGlkTktyNzNEc29Kc1Z0WHZtVFJhV3RGMjJQVy1ma0gzYUd6alBPT2x6bGZkSUtqYlg5R3Vvd0JaRzJhRGpGclY5VnBlZFlrUHhwNjc0UFVJZkRB?oc=5"
+  },
+  {
+   "first_seen": "2026-12-31T06:13:37.556712+00:00",
+   "group": "market",
+   "id": "a1767277406712c1a0c562b904f5b6587684b5b9",
+   "outlets": [
+    "다나와 자동차"
+   ],
+   "posted_at": null,
+   "press": "다나와 자동차",
+   "published": "2026-12-31T03:42:05+00:00",
+   "source": "google",
+   "status": "queued",
+   "title": "현대성우쏠라이트, 국내 최초 전기차 전용 배터리 ‘eAGM60’ 출시",
+   "titles_norm": [
+    "현대성우쏠라이트국내최초전기차전용배터리eagm60출시"
+   ],
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOcG5wZ2VZZWhibllFUml2dFktalZ4c1R3U2RBa1poa05EZGlwb1p1TkFSV21NUkJoeWlhN2pjbVNGdFVLbDhMWlRWaVo0R1FVLXNWcTFMWFpfa1hNZ0J4SVQzZzVidVFxZmJKSjYxVDJBUzVOTnNkX1FHa0tNcDZNNDhDYw?oc=5"
+  },
+  {
+   "first_seen": "2026-12-31T06:13:37.556712+00:00",
+   "group": "market",
+   "id": "ffe4d4b71fa5d3369de6faa2df2580356142e0de",
+   "outlets": [
+    "businesspost.co.kr"
+   ],
+   "posted_at": null,
+   "press": "businesspost.co.kr",
+   "published": "2026-12-31T05:58:00+00:00",
+   "source": "naver",
+   "status": "queued",
+   "title": "엘앤에프 허제홍은 전기차 '캐즘' 이렇게 극복, '고성능 배터리용 양극...",
+   "titles_norm": [
+    "엘앤에프허제홍은전기차캐즘이렇게극복고성능배터리용양극"
+   ],
+   "url": "https://www.businesspost.co.kr/BP?command=article_view&num=455702"
   }
  ],
  "version": 1
