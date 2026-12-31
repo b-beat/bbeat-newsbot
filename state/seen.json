@@ -11,7 +11,7 @@
   "2026-12-30T17:30",
   "2026-12-31T08:30"
  ],
- "saved_at": "2026-12-31T06:13:37.556712+00:00",
+ "saved_at": "2026-12-31T06:43:43.969262+00:00",
  "seen_urls": {
   "026c541562f563c9029bf636f4407977cca1cdfe": "2026-12-27T01:23:50.285465+00:00",
   "027ae5c668b32ed630804cd0b0ffc2e7a82f3a76": "2026-12-25T09:27:26.419209+00:00",
@@ -21,6 +21,7 @@
   "0649564ecb2eb49d26f84507ecdc4e106c645f5c": "2026-12-27T23:43:04.144206+00:00",
   "0687933b30e15059dbc2b3992e3e56b55886a69a": "2026-12-25T02:26:36.779286+00:00",
   "06cc074dbc32b6f2b19be165a1e7c87c33695c7a": "2026-12-27T07:44:10.533580+00:00",
+  "087eb6a3e0c65617ae63a4bf7b7576c5b9f198e8": "2026-12-31T06:43:43.969262+00:00",
   "094d119c02bd8359066564a9138d26f7b60c7989": "2026-12-26T15:39:03.225506+00:00",
   "09b19812e64f0d0e5bd6cb306fd4b388986b9f55": "2026-12-31T05:43:32.959078+00:00",
   "0b87947391d2ecba288287bc88acc00af189a657": "2026-12-30T08:09:08.753648+00:00",
@@ -39,6 +40,7 @@
   "1408eaf78926bdf478ef6ac0bacaf864ad4b9257": "2026-12-30T07:39:03.363990+00:00",
   "1453e909543d5efcba5d6f123d31cf1ead4b85c0": "2026-12-25T02:26:36.779286+00:00",
   "157b12c123f4cf204e169ab0c636935ad42961fd": "2026-12-31T02:13:02.473832+00:00",
+  "18c055094490d101f63de41a3025bc7e879b86c4": "2026-12-31T06:43:43.969262+00:00",
   "18d99329f7de6ccd48b830a2445cd3badcbdac1c": "2026-12-29T20:44:06.807981+00:00",
   "19812282383a8cc1edf35b93e33105297a3f16d8": "2026-12-31T04:43:21.010336+00:00",
   "19ae58c022e50a7ff41e6544c2f7109474af1a24": "2026-12-27T13:42:22.638464+00:00",
@@ -93,6 +95,7 @@
   "4783fcaa77399390665feef8135e4be667c35566": "2026-12-27T07:44:10.533580+00:00",
   "4851be859a54f3c77b6c27660a37ec9479dd2797": "2026-12-25T09:27:26.419209+00:00",
   "48782ba0de00f935c5e7e580dd5807c9bcc3c8ed": "2026-12-25T09:27:26.419209+00:00",
+  "487ca30a5a48281d136ad1bcd7c20cdd8409e080": "2026-12-31T06:43:43.969262+00:00",
   "48a04e458cdecfdeffdf51ff7d27dfe9d4329d95": "2026-12-31T02:13:02.473832+00:00",
   "491e9b1ab95f7fb4ad5f3b0c939a3148e5d14a05": "2026-12-27T01:23:50.285465+00:00",
   "4a24cbd9a7470fba4496778abc6daf9bf08792e8": "2026-12-30T02:07:17.295594+00:00",
@@ -174,6 +177,7 @@
   "8ecfc2bfde04956418f94a594ff7147eff22d3e0": "2026-12-29T07:14:23.353561+00:00",
   "8f1e81ffc6759d7f92442e9fa02144a4823391d0": "2026-12-31T04:43:21.010336+00:00",
   "8fcd22c39ba520998da5e6d1ad096362a33a0d4f": "2026-12-25T09:27:26.419209+00:00",
+  "90394c39a90afbdea99037b3dac2368ffa1b07ab": "2026-12-31T06:43:43.969262+00:00",
   "954cdb628059d4a6192b4122ddbfc874237808df": "2026-12-30T02:07:17.295594+00:00",
   "966afbc88a43da0833d7b8d1ba49f7932a40152f": "2026-12-31T06:13:37.556712+00:00",
   "96bca590e5623365507d4159ea659e28abd51dfe": "2026-12-24T07:41:39.887767+00:00",
@@ -221,7 +225,6 @@
   "bb8bedad6f3543da9173c3829cc225d5bea4b66f": "2026-12-31T01:42:41.867556+00:00",
   "bccc697293d52a1c8f44ccc07e19439a79fda306": "2026-12-30T08:39:14.563612+00:00",
   "bd2eeaaac4838e36e43be7e8f18cf2405c68ccfc": "2026-12-31T04:43:21.010336+00:00",
-  "bd396ef319776b548ddcb7b1ec663ba9b9fbe1eb": "2026-12-24T06:41:25.997906+00:00",
   "bf61857e3a72875aa02c5dd5e9db2b3bdb7a0a0e": "2026-12-27T23:12:58.139303+00:00",
   "bfe81e988707529301d4bbb2800a1d3b7ba1dfde": "2026-12-28T00:36:20.168803+00:00",
   "c1528f2c2134883db8e29b0a2312a3db480376f4": "2026-12-25T02:26:36.779286+00:00",
@@ -274,6 +277,7 @@
   "f33c6460a0419a911735f16cfeba723c2f26bf84": "2026-12-29T12:59:36.685062+00:00",
   "f3b30c96d447ab5ea996958553ffa3884996281e": "2026-12-31T04:43:21.010336+00:00",
   "f562177a6cef6e23550364a72b3fd7c9daa5e8f1": "2026-12-25T16:48:45.019321+00:00",
+  "f64f005ca214f3a459aea135a7446a9873523068": "2026-12-31T06:43:43.969262+00:00",
   "f65ec63e419c2122c652f8010922d87a646e285d": "2026-12-30T04:43:44.269175+00:00",
   "f6ccded11d1003f93386a8e77a33f264ed9c45ec": "2026-12-31T02:13:02.473832+00:00",
   "f6f17bfa941f44793bb7087af6466088c05637c1": "2026-12-30T07:39:03.363990+00:00",
@@ -2076,7 +2080,8 @@
     "paxetv.com",
     "팍스경제TV",
     "뉴시스",
-    "코리아이글뉴스"
+    "코리아이글뉴스",
+    "팩트인뉴스"
    ],
    "posted_at": null,
    "press": "paxetv.com",
@@ -2089,7 +2094,8 @@
     "새해달라지는것들자동차전기차보조금기준5000만원으로완성차업계가격경쟁불붙나",
     "새해전기차보조금지급기준5300만5000만원완성차가격전략시",
     "새해전기차보조금지급기준5300만5000만원완성차가격전략시험대",
-    "새해전기차보조금기준5000만원미만으로강화전망가격경쟁본격화"
+    "새해전기차보조금기준5000만원미만으로강화전망가격경쟁본격화",
+    "전기차보조금개편예고5000만원미만시장쟁탈전"
    ],
    "url": "http://www.paxetv.com/news/articleView.html?idxno=290646"
   },
@@ -2862,6 +2868,78 @@
     "엘앤에프허제홍은전기차캐즘이렇게극복고성능배터리용양극"
    ],
    "url": "https://www.businesspost.co.kr/BP?command=article_view&num=455702"
+  },
+  {
+   "first_seen": "2026-12-31T06:43:43.969262+00:00",
+   "group": "market",
+   "id": "18c055094490d101f63de41a3025bc7e879b86c4",
+   "outlets": [
+    "다나와 자동차"
+   ],
+   "posted_at": null,
+   "press": "다나와 자동차",
+   "published": "2026-12-30T14:48:45+00:00",
+   "source": "google",
+   "status": "queued",
+   "title": "성능 좋은 재제조 배터리, 새 전기차 사용 가능해진다...전주기 이력 관리추진",
+   "titles_norm": [
+    "성능좋은재제조배터리새전기차사용가능해진다전주기이력관리추진"
+   ],
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE8zMDFuZkpycHl0U3B3dUJJWWxqYlVxeUFwOEFRNk9xNmhJSWZ5djFZNkFuVlRabDlSaGFMNFBmUlFoWnpkYXpYRzlhVHVRN0hzcGt6eVVGb21JSkk5MFE?oc=5"
+  },
+  {
+   "first_seen": "2026-12-31T06:43:43.969262+00:00",
+   "group": "market",
+   "id": "087eb6a3e0c65617ae63a4bf7b7576c5b9f198e8",
+   "outlets": [
+    "디지털투데이"
+   ],
+   "posted_at": null,
+   "press": "디지털투데이",
+   "published": "2026-12-31T00:38:06+00:00",
+   "source": "google",
+   "status": "queued",
+   "title": "中 전기차 협력사 대금 관행 손본다…완성차 이어 배터리 업체도 점검",
+   "titles_norm": [
+    "전기차협력사대금관행손본다완성차이어배터리업체도점검"
+   ],
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE56UHdENVlPdldmUWtEOG5FWTJBV01RWE1jc0Z5Uy1PdVp4TlZONnFUQmxvYWpDcXFtckFsYWttVm5JbWwwVkE3UXY2a19DeFYzRGY2LTBzeVctOXFLal9USVoyZzBlaVVkMmtQN2F2Ty1ZbWM?oc=5"
+  },
+  {
+   "first_seen": "2026-12-31T06:43:43.969262+00:00",
+   "group": "policy",
+   "id": "f64f005ca214f3a459aea135a7446a9873523068",
+   "outlets": [
+    "다나와 자동차"
+   ],
+   "posted_at": null,
+   "press": "다나와 자동차",
+   "published": "2026-12-31T01:13:21+00:00",
+   "source": "google",
+   "status": "queued",
+   "title": "독일 정부, 전기차 구매 보조금 최대 7,000달러 지원 계획 발표",
+   "titles_norm": [
+    "독일정부전기차구매보조금최대7000달러지원계획발표"
+   ],
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOR0xJS2ZpbGhGRnlNd3JNUUg1UTlwQ0ZzcWFwc1JBOW9EbHpCUmhucXlJWWV1UTNYdVZxcWROWVdEUHdKYWxzZXc5QURwNEMta3BURm1SekRwT3RheXZIaldsUDBLbl9XYWJiUU11UkxKbHA5aUI5Q3l4TURnci1KdkZXek9tOVhFWFFnTVd3VjAxV3pKLUhCZElwSkZNel9aNHc5OQ?oc=5"
+  },
+  {
+   "first_seen": "2026-12-31T06:43:43.969262+00:00",
+   "group": "market",
+   "id": "90394c39a90afbdea99037b3dac2368ffa1b07ab",
+   "outlets": [
+    "asiatime.co.kr"
+   ],
+   "posted_at": null,
+   "press": "asiatime.co.kr",
+   "published": "2026-12-31T06:32:00+00:00",
+   "source": "naver",
+   "status": "queued",
+   "title": "전기차·배터리 등 7대 산업, 국내 생산 세금 깎아준다…SMR·MMR도 세제 ...",
+   "titles_norm": [
+    "전기차배터리등7대산업국내생산세금깎아준다smrmmr도세제"
+   ],
+   "url": "https://www.asiatime.co.kr/article/20261231500306"
   }
  ],
  "version": 1
