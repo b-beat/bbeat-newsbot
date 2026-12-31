@@ -11,7 +11,7 @@
   "2026-12-30T17:30",
   "2026-12-31T08:30"
  ],
- "saved_at": "2026-12-31T03:13:04.305097+00:00",
+ "saved_at": "2026-12-31T04:43:21.010336+00:00",
  "seen_urls": {
   "026c541562f563c9029bf636f4407977cca1cdfe": "2026-12-27T01:23:50.285465+00:00",
   "027ae5c668b32ed630804cd0b0ffc2e7a82f3a76": "2026-12-25T09:27:26.419209+00:00",
@@ -39,6 +39,7 @@
   "1453e909543d5efcba5d6f123d31cf1ead4b85c0": "2026-12-25T02:26:36.779286+00:00",
   "157b12c123f4cf204e169ab0c636935ad42961fd": "2026-12-31T02:13:02.473832+00:00",
   "18d99329f7de6ccd48b830a2445cd3badcbdac1c": "2026-12-29T20:44:06.807981+00:00",
+  "19812282383a8cc1edf35b93e33105297a3f16d8": "2026-12-31T04:43:21.010336+00:00",
   "19ae58c022e50a7ff41e6544c2f7109474af1a24": "2026-12-27T13:42:22.638464+00:00",
   "1a7714cdb7e69399ebbb558b3cf782592f1cdd7e": "2026-12-28T08:26:43.500623+00:00",
   "1c22bf7f9861b205a154fdf1212be6c1313f4884": "2026-12-25T02:26:36.779286+00:00",
@@ -68,8 +69,11 @@
   "2f99628a989ac65a8b2bf072ba6e533d2b997574": "2026-12-29T07:14:23.353561+00:00",
   "3089ec4edcbf0f76777fe3ad2cdbc4c5cd35d448": "2026-12-31T02:13:02.473832+00:00",
   "30bee68bd4ae1148f2270941010176e64633962b": "2026-12-27T13:42:22.638464+00:00",
+  "315b5eef0cf3f032987957c9ba3437c0a9d86cbc": "2026-12-31T04:43:21.010336+00:00",
   "31b4f4864df12b2a6a0cc9d688593fa1fb7cdcdc": "2026-12-30T02:07:17.295594+00:00",
+  "330bdc7d391124c12648aa4b4f120d0d4a5e3871": "2026-12-31T04:43:21.010336+00:00",
   "33a47e1e29092d09065ce8247634c03f55e4820d": "2026-12-29T12:59:36.685062+00:00",
+  "34ed56c465286107e96af0dbbd4117b02dc24238": "2026-12-31T04:43:21.010336+00:00",
   "35ad2c568ded35f80ad171de342a7314b4ffd472": "2026-12-30T07:39:03.363990+00:00",
   "3689e7ac04666e925c1584319c9f0d0a142b7394": "2026-12-30T02:07:17.295594+00:00",
   "3707467c21683ffcad8860975cefb65d3f3fd48f": "2026-12-27T07:44:10.533580+00:00",
@@ -113,11 +117,13 @@
   "5dc287aad74c6db9513c37856ec69a9a7bb01e3f": "2026-12-31T02:13:02.473832+00:00",
   "5e76e609b01dd5a87395e21caed022da85b30b77": "2026-12-24T06:11:18.477200+00:00",
   "5ea0e018bc931f99badd411e7a9daa0fcdc07c31": "2026-12-30T04:43:44.269175+00:00",
+  "5fd416426a260ce6e0897c3bcd77ea57f71e0d5b": "2026-12-31T04:43:21.010336+00:00",
   "60495f7594b3fb12c426e8cf04936ead0d877208": "2026-12-27T22:12:46.141693+00:00",
   "6459c83546524dea900a8aaf3cab5ece1074cf2a": "2026-12-24T07:41:39.887767+00:00",
   "64c88cceea027216b1a7c48e5202a8c345dfb8aa": "2026-12-30T08:09:08.753648+00:00",
   "64e149cdd0fc8107207a50b5cc954fdeda2da132": "2026-12-30T03:07:27.106295+00:00",
   "6655e4c6b692a53403cd21699faf39da77216a85": "2026-12-27T13:42:22.638464+00:00",
+  "691bc9d8b9f7c53bf73d38981396d15df32a89a5": "2026-12-31T04:43:21.010336+00:00",
   "6a00aeea5f3f77a717ebf47f9c84570efe999659": "2026-12-30T04:43:44.269175+00:00",
   "6b65a0dc3dfeaac515c64d458b56f39585a00e36": "2026-12-27T13:42:22.638464+00:00",
   "6f655f514956cf3e442fcab5fb545c39dcf6343b": "2026-12-30T17:58:39.875894+00:00",
@@ -137,17 +143,20 @@
   "783a89753ea15930619b1faa9954ab6c3c774f69": "2026-12-24T16:49:21.394096+00:00",
   "78c3bcbd6a84c128fd725b430c817420735a60b8": "2026-12-31T02:30:07.246938+00:00",
   "78e7b8148f6403bef5c50218ebc2e22896f75901": "2026-12-27T13:42:22.638464+00:00",
-  "79bdeb67f41b7636a7b0377b30dc260e8831811d": "2026-12-24T04:41:00.962172+00:00",
   "7bf7ad7a25a618568a5891a112035ce186557c02": "2026-12-25T09:27:26.419209+00:00",
+  "7e67cc399f74a794e96b9764bed02b4571e30388": "2026-12-31T04:43:21.010336+00:00",
   "7ebb033cd329b08c07121f4802c210f396ec1d39": "2026-12-27T14:42:37.132034+00:00",
   "7ee632cab62f52e59d911e40b1374810471e46b1": "2026-12-28T00:36:20.168803+00:00",
   "7f57697918eedbb8072b4babfb87db4b7393ac7d": "2026-12-27T22:12:46.141693+00:00",
   "7f8394f46f74fe8cd740aeaa186aa86bf09bfe07": "2026-12-29T20:44:06.807981+00:00",
   "7fadbce24e25dd6ffa65da13d5051b9d022f4d19": "2026-12-27T01:23:50.285465+00:00",
+  "80b62dd05ba48c7b1b260496b29c6a00a943e50e": "2026-12-31T04:43:21.010336+00:00",
+  "81878c5b323736c3cd8490a8c406c037a8e7ebdf": "2026-12-31T04:43:21.010336+00:00",
   "840a0e423013b7377a4ae6e532bece615a2b984d": "2026-12-31T02:13:02.473832+00:00",
   "84166ddc2d681985357c015c7643b55ac3682d5d": "2026-12-24T05:11:06.489908+00:00",
   "86cf593de05dd52db233541ed2d5cd05f30e1394": "2026-12-30T04:43:44.269175+00:00",
   "89515f668bb3ff508e556ffae7cbb481e3638914": "2026-12-31T03:13:04.305097+00:00",
+  "89a597d5086cf9e221bb595b32f21a36b4c01b9f": "2026-12-31T04:43:21.010336+00:00",
   "8bcce0bc19b52371a15c01a993209490c6039503": "2026-12-31T02:13:02.473832+00:00",
   "8cc4d62c52b9bb4d4b563549db8a6d423a758e71": "2026-12-30T07:39:03.363990+00:00",
   "8cd78c8ca5282df30472a880ecb7c2f9bcb85ca8": "2026-12-27T07:44:10.533580+00:00",
@@ -158,11 +167,13 @@
   "8d4c2b5df0a54eb71e1d2949bf74e7d8ad87caaf": "2026-12-27T13:42:22.638464+00:00",
   "8d8d2f0b035187888940c14a1ec658fd0a2e64a2": "2026-12-26T02:14:17.211284+00:00",
   "8ecfc2bfde04956418f94a594ff7147eff22d3e0": "2026-12-29T07:14:23.353561+00:00",
+  "8f1e81ffc6759d7f92442e9fa02144a4823391d0": "2026-12-31T04:43:21.010336+00:00",
   "8fcd22c39ba520998da5e6d1ad096362a33a0d4f": "2026-12-25T09:27:26.419209+00:00",
   "954cdb628059d4a6192b4122ddbfc874237808df": "2026-12-30T02:07:17.295594+00:00",
   "96bca590e5623365507d4159ea659e28abd51dfe": "2026-12-24T07:41:39.887767+00:00",
   "970f0698d1668d90c415a10873a6e8e24ac5e395": "2026-12-25T09:27:26.419209+00:00",
   "989950b7936ac1a4e1978fd464a1aaf96d6144d5": "2026-12-25T02:26:36.779286+00:00",
+  "995bc2939ed4369e989a796286dce322bdbf6ea9": "2026-12-31T04:43:21.010336+00:00",
   "9965d81f0899a6e03cb6052835de3db75760344b": "2026-12-26T02:14:17.211284+00:00",
   "9d9c82593bddf1265c8bd6481f37d2b21fa3454a": "2026-12-31T01:42:41.867556+00:00",
   "9db09c810f5d9a5c4e0bf1f85e9356890bc81f21": "2026-12-27T13:42:22.638464+00:00",
@@ -177,8 +188,8 @@
   "a5b66dd1292d9d46d3c4258d6716b87aa48c5364": "2026-12-30T07:39:03.363990+00:00",
   "a73953569a235f14c01800f85129e1e07abdebb3": "2026-12-28T08:26:43.500623+00:00",
   "a7ce8d285ef7da3533d71c67d7c2ed3fa3b934b0": "2026-12-26T02:14:17.211284+00:00",
-  "aae3c021800a42deb1d541b00c3ee0b3f381e079": "2026-12-24T04:41:00.962172+00:00",
   "ac47067b9976c83b136d093ca2d96585903a78b7": "2026-12-29T07:14:23.353561+00:00",
+  "ae0dfbc4b3178e5f2ebfe7f07a15b76c4019a69d": "2026-12-31T04:43:21.010336+00:00",
   "af02e05da143b8457608d62e0d72db72c13b88df": "2026-12-26T02:14:17.211284+00:00",
   "afcfe7dd9d2132398759ae8ffd12950c9937a62d": "2026-12-30T02:07:17.295594+00:00",
   "b0b825e02e7d89c241357758c3231190e6619a99": "2026-12-30T02:07:17.295594+00:00",
@@ -201,6 +212,7 @@
   "bb3ee2f0dbeafc41cb4447ec38eeb4c5f0cde8da": "2026-12-26T02:14:17.211284+00:00",
   "bb8bedad6f3543da9173c3829cc225d5bea4b66f": "2026-12-31T01:42:41.867556+00:00",
   "bccc697293d52a1c8f44ccc07e19439a79fda306": "2026-12-30T08:39:14.563612+00:00",
+  "bd2eeaaac4838e36e43be7e8f18cf2405c68ccfc": "2026-12-31T04:43:21.010336+00:00",
   "bd396ef319776b548ddcb7b1ec663ba9b9fbe1eb": "2026-12-24T06:41:25.997906+00:00",
   "bf61857e3a72875aa02c5dd5e9db2b3bdb7a0a0e": "2026-12-27T23:12:58.139303+00:00",
   "bfe81e988707529301d4bbb2800a1d3b7ba1dfde": "2026-12-28T00:36:20.168803+00:00",
@@ -209,7 +221,6 @@
   "c2d09955aa49a8cbc9c4d7d8e420b92e65e565f6": "2026-12-31T02:13:02.473832+00:00",
   "c31bd977aff298329d911263e500ba6fb9d7809b": "2026-12-29T04:11:42.246364+00:00",
   "c37a469b2298675f3828283811594cadba13e7e7": "2026-12-31T03:13:04.305097+00:00",
-  "c3a12b3559f61696ccf986968d88a017deb13871": "2026-12-24T04:41:00.962172+00:00",
   "c590a2abad96dd810f6f9e311f4712d17c3b7c89": "2026-12-28T08:56:56.320733+00:00",
   "c638dbb0bd8373e378880a6890d0d42156d8e459": "2026-12-31T02:13:02.473832+00:00",
   "c6623a0348507051154b0c2252605f99c699575f": "2026-12-30T07:39:03.363990+00:00",
@@ -229,8 +240,6 @@
   "d4d214bdb596674b1c4340b07edf542d88f85fc6": "2026-12-25T09:27:26.419209+00:00",
   "d4ef91c04aba232f628c41bb85ff30d2c128e43b": "2026-12-27T13:42:22.638464+00:00",
   "d591892a2bc5214f907633d87413f117cbbf35f2": "2026-12-31T02:13:02.473832+00:00",
-  "d67c10c6f100c526a3752219f9e138d56357a11a": "2026-12-24T04:41:00.962172+00:00",
-  "d9c95078cd0fa3e8a2652e747e9ab96465f8a27c": "2026-12-24T04:41:00.962172+00:00",
   "dbb78bad9e1d1e0e8ccd2601e9b5f4dd567d6be7": "2026-12-27T14:12:31.418165+00:00",
   "dbf67bed6eda4f6d4b9b4cbf007c38a18e439f23": "2026-12-29T07:14:23.353561+00:00",
   "dc1ef8c19193510aedbbda1f6723c7092b4eb78c": "2026-12-30T07:39:03.363990+00:00",
@@ -254,11 +263,14 @@
   "f2c52fe822fcb6f0c00aabb304bd679c2ae498c2": "2026-12-25T02:26:36.779286+00:00",
   "f309d2f3b2c0bb2cedbc6a7a398e8f0c8e03edfa": "2026-12-25T02:26:36.779286+00:00",
   "f33c6460a0419a911735f16cfeba723c2f26bf84": "2026-12-29T12:59:36.685062+00:00",
+  "f3b30c96d447ab5ea996958553ffa3884996281e": "2026-12-31T04:43:21.010336+00:00",
   "f562177a6cef6e23550364a72b3fd7c9daa5e8f1": "2026-12-25T16:48:45.019321+00:00",
   "f65ec63e419c2122c652f8010922d87a646e285d": "2026-12-30T04:43:44.269175+00:00",
   "f6ccded11d1003f93386a8e77a33f264ed9c45ec": "2026-12-31T02:13:02.473832+00:00",
   "f6f17bfa941f44793bb7087af6466088c05637c1": "2026-12-30T07:39:03.363990+00:00",
+  "f8c4c737b718fca54b7fc79b665468db8fe64735": "2026-12-31T04:43:21.010336+00:00",
   "f8f0cabeaaecd663b4368e5ac0e169704ad163fa": "2026-12-31T02:13:02.473832+00:00",
+  "f96154cdf11b04d1eca3b4a47f9747c20e72760a": "2026-12-31T04:43:21.010336+00:00",
   "fa1bd4fa5efe4ea31818b2297f2c7df7ab0663ac": "2026-12-31T02:13:02.473832+00:00",
   "fa37e824d2e1fa3fbc180e45839daa0923d401e7": "2026-12-30T17:58:39.875894+00:00",
   "fb0645b4b5218dd18130482977c0fe12460d9088": "2026-12-31T02:13:02.473832+00:00",
@@ -267,83 +279,6 @@
   "fd7568ce7bf4814d03c16f47610e27cbc00180a6": "2026-12-30T05:13:53.670599+00:00"
  },
  "stories": [
-  {
-   "first_seen": "2026-12-24T04:41:00.962172+00:00",
-   "group": "safety",
-   "id": "aae3c021800a42deb1d541b00c3ee0b3f381e079",
-   "outlets": [
-    "래디언스리포트"
-   ],
-   "posted_at": null,
-   "press": "래디언스리포트",
-   "published": "2026-12-23T22:07:00+00:00",
-   "source": "google",
-   "status": "digested",
-   "title": "토레스 EVX 보증기간, 배터리는 100만km인데 구동모터는 16만km 한도",
-   "titles_norm": [
-    "토레스evx보증기간배터리는100만km인데구동모터는16만km한도"
-   ],
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE93dFRtM3hxcjBVbzQyMkJiRElKbzNHNnVNel92UU9IZC04NU9xYWlIbXBzMUJGTXlmczFvMzEwaVhrZ2tDTVd1dkNvTTB1MUVsZl9TbW03OGFaNnF0N09FeW5QZzZzQmtNc1hjeXdYZkjSAXRBVV95cUxPU3Nnd3M0eWpDZGZacGJkelhwMG9EZnJqQU5oSlBDNHBjYV9EX0tOejUtUV81NXhvRkhfRlhKQVpsS1lCeUp1UXNZa29TZnVtdTRYSHUtczh1XzBPSFFSQjRSeC0yc2VkSmI2VU0wdURRel96UQ?oc=5"
-  },
-  {
-   "first_seen": "2026-12-24T04:41:00.962172+00:00",
-   "group": "safety",
-   "id": "c3a12b3559f61696ccf986968d88a017deb13871",
-   "outlets": [
-    "뉴스8080"
-   ],
-   "posted_at": null,
-   "press": "뉴스8080",
-   "published": "2026-12-24T02:19:48+00:00",
-   "source": "google",
-   "status": "digested",
-   "title": "시흥시 전기차 화재 AI 감지, 골든타임 지킬 수 있나",
-   "titles_norm": [
-    "시흥시전기차화재ai감지골든타임지킬수있나"
-   ],
-   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1WUkZJenpCOGlFMDQzUkpOOVZhYjhMSlFGWmVjTkNCU3A1cDhldG1tc2FrUWkxUlI2di1sRVZ0TmJMdlVQVTRzX3EyNA?oc=5"
-  },
-  {
-   "first_seen": "2026-12-24T04:41:00.962172+00:00",
-   "group": "policy",
-   "id": "d67c10c6f100c526a3752219f9e138d56357a11a",
-   "outlets": [
-    "다나와 자동차"
-   ],
-   "posted_at": null,
-   "press": "다나와 자동차",
-   "published": "2026-12-24T02:41:31+00:00",
-   "source": "google",
-   "status": "digested",
-   "title": "[모빌리티 인사이트] '독일 전기차 보조금의 역설' 전동화 지원에서 산업 보호로",
-   "titles_norm": [
-    "모빌리티인사이트독일전기차보조금의역설전동화지원에서산업보호로"
-   ],
-   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE81TTRQTHYwLV94Q253LTNWUTg2a1lXd0tsZF80R2JtQWhPZlFZcXZHSHlScmJGc1RqNFRvcGN4SWlTVmVVcm03WkNwZks?oc=5"
-  },
-  {
-   "first_seen": "2026-12-24T04:41:00.962172+00:00",
-   "group": "market",
-   "id": "d9c95078cd0fa3e8a2652e747e9ab96465f8a27c",
-   "outlets": [
-    "hansbiz.co.kr",
-    "한스경제",
-    "digitaltoday.co.kr",
-    "디지털투데이"
-   ],
-   "posted_at": null,
-   "press": "hansbiz.co.kr",
-   "published": "2026-12-24T04:24:00+00:00",
-   "source": "naver",
-   "status": "digested",
-   "title": "[산업총평 배터리] 전기차 빈자리 채운 ESS",
-   "titles_norm": [
-    "산업총평배터리전기차빈자리채운ess",
-    "2026결산배터리전기차빈자리채운ess보조금없는수익화과제",
-    "2026결산배터리전기차빈자리채운ess보조금없는수익화과제로"
-   ],
-   "url": "http://www.hansbiz.co.kr/news/articleView.html?idxno=898081"
-  },
   {
    "first_seen": "2026-12-24T05:11:06.489908+00:00",
    "group": "market",
@@ -1385,7 +1320,8 @@
     "issuenbiz.com",
     "digitaltoday.co.kr",
     "디지털투데이",
-    "businesskorea.co.kr"
+    "businesskorea.co.kr",
+    "다나와 자동차"
    ],
    "posted_at": null,
    "press": "metroseoul.co.kr",
@@ -1397,7 +1333,9 @@
     "삼성sdi전기차넘어전력망로봇까지내년배터리수요처넓힌다",
     "삼성sdi배터리공장에1조원승부수전기차넘어ess공략",
     "전기차ess배터리시장대전환",
-    "companyfocus전기차배터리에서ai에너지인프라로삼성sdi의1조원"
+    "companyfocus전기차배터리에서ai에너지인프라로삼성sdi의1조원",
+    "현대차기아lg엔솔등과egmp사용후배터리활용ubess실증본격화",
+    "gm저가형lfp배터리생산전환전기차시장공략가속화"
    ],
    "url": "https://www.metroseoul.co.kr/article/20261227500393"
   },
@@ -2532,7 +2470,8 @@
    "group": "market",
    "id": "f062d339272014eed6acdfb5f6017ad4abaf80b9",
    "outlets": [
-    "제주환경일보"
+    "제주환경일보",
+    "뉴스미터"
    ],
    "posted_at": null,
    "press": "제주환경일보",
@@ -2541,7 +2480,8 @@
    "status": "queued",
    "title": "제주테크노파크, 사용후 배터리 활용제품 100대 보급 완료",
    "titles_norm": [
-    "제주테크노파크사용후배터리활용제품100대보급완료"
+    "제주테크노파크사용후배터리활용제품100대보급완료",
+    "제주테크노파크전기차사용후배터리활용한이동형농기계100대무상보급"
    ],
    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9OS052eE5FclNSTmcyWkh6TVQ0NGhtaTZkU2sxWFlWTFY1Z1U4QmgyTGtqSi1VcnNmVU96NnJDM2QzNGYyWTV4LURxOW4zeS1oQWp4TVRqQ05zdzNVam9NcUx1bEJWRmxq?oc=5"
   },
@@ -2598,6 +2538,240 @@
     "전기차호황때손잡았는데북미서홀로서기나선k배터리3사"
    ],
    "url": "https://www.dailian.co.kr/news/view/1734408/?sc=Naver"
+  },
+  {
+   "first_seen": "2026-12-31T04:43:21.010336+00:00",
+   "group": "market",
+   "id": "81878c5b323736c3cd8490a8c406c037a8e7ebdf",
+   "outlets": [
+    "다나와 자동차"
+   ],
+   "posted_at": null,
+   "press": "다나와 자동차",
+   "published": "2026-12-30T07:30:00+00:00",
+   "source": "google",
+   "status": "queued",
+   "title": "이렇게 불안해서 전기차 사겠나... 전기차 배터리 화재 원인은?",
+   "titles_norm": [
+    "이렇게불안해서전기차사겠나전기차배터리화재원인은"
+   ],
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE0yLXE3MkduNnp5cDNSQVBnLWJkck9JMTFqWXVZSjRYMFJIZ051aWwxcHI5bTMya1dMLW8wbDNGU3I5Z043MnV5N0dZY0R5QnVwRXhZdmwtQU5KTnM4VHc?oc=5"
+  },
+  {
+   "first_seen": "2026-12-31T04:43:21.010336+00:00",
+   "group": "policy",
+   "id": "330bdc7d391124c12648aa4b4f120d0d4a5e3871",
+   "outlets": [
+    "다나와 자동차"
+   ],
+   "posted_at": null,
+   "press": "다나와 자동차",
+   "published": "2026-12-30T08:24:09+00:00",
+   "source": "google",
+   "status": "queued",
+   "title": "중국, 전기차 보조금 현황 공개…국영기업이 최대 수혜자였다",
+   "titles_norm": [
+    "중국전기차보조금현황공개국영기업이최대수혜자였다"
+   ],
+   "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQNHVkNl9MOVhudkVZUEVkbXh1QW8yNEhqemREY05mdlNrMHE3YVIwUWJrMnY1aU5NLWdna1Z3ZTFxTWY2dFB3d2p6elMtWFNlRnQwY0J2OWpPRm5YYy14TzhVdkxlYU5IOHFKOVFkWHJnN3FIX1owTmVBS1NFZFBBVjVPNkg5TTd2MFJrdWpkRUwtbDdRdHVNMTRDbUFTbVljUjhIMnNpV3BucW8tQjFsMVQ1UVprV0M3WlJTeDRlT0RYV0dscUE2T2hIMHFjaWlWT1FSNkdoeWpsYTMweHdTT1JzNDE?oc=5"
+  },
+  {
+   "first_seen": "2026-12-31T04:43:21.010336+00:00",
+   "group": "safety",
+   "id": "691bc9d8b9f7c53bf73d38981396d15df32a89a5",
+   "outlets": [
+    "다나와 자동차"
+   ],
+   "posted_at": null,
+   "press": "다나와 자동차",
+   "published": "2026-12-30T11:02:13+00:00",
+   "source": "google",
+   "status": "queued",
+   "title": "중국 전기차 430만 대 사상 최대 리콜, 문 손잡이 결함 대응",
+   "titles_norm": [
+    "중국전기차430만대사상최대리콜문손잡이결함대응"
+   ],
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9aZmkzNGZkX28tR1BWdmRTb2ktaGVNYjJrSmFEMXNjcWFXeGliV2pINWo5cVFtNlhweEtsYWhqaV9rLVF3U0c1eTFsWlVocW43bk1uLU1uTU9uS0M3NXc?oc=5"
+  },
+  {
+   "first_seen": "2026-12-31T04:43:21.010336+00:00",
+   "group": "policy",
+   "id": "7e67cc399f74a794e96b9764bed02b4571e30388",
+   "outlets": [
+    "다나와 자동차"
+   ],
+   "posted_at": null,
+   "press": "다나와 자동차",
+   "published": "2026-12-30T11:05:38+00:00",
+   "source": "google",
+   "status": "queued",
+   "title": "미국 보조금 폐지에 전기차 시장 둔화…GM·포드 투자 축소 속 실용 노선 선회",
+   "titles_norm": [
+    "미국보조금폐지에전기차시장둔화gm포드투자축소속실용노선선회"
+   ],
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5Od2Y5amw4c2pycTlIQ2RnRUdfS012ZGZXek5HVG1aaGdMRHF4LTMyb3pic0NrZzB0YVVhQkNPUDh2N2lnakFOc1FzVWFIeEZ0alhWNncxTzk2YndKRkE?oc=5"
+  },
+  {
+   "first_seen": "2026-12-31T04:43:21.010336+00:00",
+   "group": "policy",
+   "id": "f3b30c96d447ab5ea996958553ffa3884996281e",
+   "outlets": [
+    "다나와 자동차"
+   ],
+   "posted_at": null,
+   "press": "다나와 자동차",
+   "published": "2026-12-30T11:36:23+00:00",
+   "source": "google",
+   "status": "queued",
+   "title": "KGM, 토레스 EVX 전기차 추가 보조금 혜택 제공",
+   "titles_norm": [
+    "kgm토레스evx전기차추가보조금혜택제공"
+   ],
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNX2ppUk4wWW9SeExaUHJUOEVxSTJQNmpHWlJSOXo1RVZkcmFiU21tT3pMcXpjS0lpWjRjMXlaMGhxZV9NclBrSzZrSVowTWY4a2hUSWVVQlVLdjJ0MXhXYllCLUZZQWVNdGpxX2lWekgzbkFIVFhlX3dpY3d6R0JWWkJtX0QzbUxsWC02YXZ1N1VRSVc3cXJ5WElVaEpkSGZVNzhaV09n?oc=5"
+  },
+  {
+   "first_seen": "2026-12-31T04:43:21.010336+00:00",
+   "group": "policy",
+   "id": "8f1e81ffc6759d7f92442e9fa02144a4823391d0",
+   "outlets": [
+    "다나와 자동차"
+   ],
+   "posted_at": null,
+   "press": "다나와 자동차",
+   "published": "2026-12-30T11:41:31+00:00",
+   "source": "google",
+   "status": "queued",
+   "title": "영국, 6.5억 파운드 전기차 보조금 재개…'친환경 생산' 차량 할인",
+   "titles_norm": [
+    "영국65억파운드전기차보조금재개친환경생산차량할인"
+   ],
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE96V213NlZTRFp2UE1pMVlmVjkyVzBCM1hlS3FzRWxBNDVhbG1jUVpQLUNpMVI1VjN1TVhhYlc2SHVnSDRNeHhEZ2NLM2haMUJBS0dyVnJzdGdIaC1KeEJn?oc=5"
+  },
+  {
+   "first_seen": "2026-12-31T04:43:21.010336+00:00",
+   "group": "safety",
+   "id": "995bc2939ed4369e989a796286dce322bdbf6ea9",
+   "outlets": [
+    "다나와 자동차"
+   ],
+   "posted_at": null,
+   "press": "다나와 자동차",
+   "published": "2026-12-30T12:38:53+00:00",
+   "source": "google",
+   "status": "queued",
+   "title": "니오, 배터리 평생 보증 · 무제한 교체 중단…악용 사례 급증 정책 철회",
+   "titles_norm": [
+    "니오배터리평생보증무제한교체중단악용사례급증정책철회"
+   ],
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBpaGcyUjBCcHVuRG1ORWsxODV4VGUyeGFRY0QzaGdnVHZ5OEd6VW82ZF9nSHdMQWZabTJDeWdfMUVfbkxSXy1FOWVDZmNKOG1fUUVJdFA4WTBtQkdQOThz?oc=5"
+  },
+  {
+   "first_seen": "2026-12-31T04:43:21.010336+00:00",
+   "group": "market",
+   "id": "bd2eeaaac4838e36e43be7e8f18cf2405c68ccfc",
+   "outlets": [
+    "다나와 자동차"
+   ],
+   "posted_at": null,
+   "press": "다나와 자동차",
+   "published": "2026-12-30T18:03:22+00:00",
+   "source": "google",
+   "status": "queued",
+   "title": "한국자동차모빌리티안전학회, 사용후 배터리 안전관리 및 순환체계 제도 활성화 세미나 개최",
+   "titles_norm": [
+    "한국자동차모빌리티안전학회사용후배터리안전관리및순환체계제도활성화세미나개최"
+   ],
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5kczcxdDZKNU05TllQVVQ5dGRiTEpGMVA0NFdkbDNfV3ItcTNGM2NjNVFrcnRnME9CQk1FMk5abmtpNEYwa1pzUzN6cF9KSEdiRzJhVUpR?oc=5"
+  },
+  {
+   "first_seen": "2026-12-31T04:43:21.010336+00:00",
+   "group": "market",
+   "id": "80b62dd05ba48c7b1b260496b29c6a00a943e50e",
+   "outlets": [
+    "다나와 자동차"
+   ],
+   "posted_at": null,
+   "press": "다나와 자동차",
+   "published": "2026-12-30T21:32:42+00:00",
+   "source": "google",
+   "status": "queued",
+   "title": "포드, 쾰른 공장서 전기차 배터리팩 자체 생산 돌입… 20억 달러 투자 '미래 공장' 구현",
+   "titles_norm": [
+    "포드쾰른공장서전기차배터리팩자체생산돌입20억달러투자미래공장구현"
+   ],
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5ETzNtRnBIUF9yZGtYYVFBUm03NGo0ZkNCZFJvNjJzSFlnZUpwS1dmRERHS0ktWUNUNzVCOEtKR01vMDJ5eTh1bGtOTloyaGx1NmEwUHg3eHlyczNzb1ow?oc=5"
+  },
+  {
+   "first_seen": "2026-12-31T04:43:21.010336+00:00",
+   "group": "market",
+   "id": "19812282383a8cc1edf35b93e33105297a3f16d8",
+   "outlets": [
+    "다나와 자동차"
+   ],
+   "posted_at": null,
+   "press": "다나와 자동차",
+   "published": "2026-12-30T23:34:16+00:00",
+   "source": "google",
+   "status": "queued",
+   "title": "‘전기차 효율의 발목’ 잡았던 공랭식 배터리, 신형 닛산 리프가 바꾼다",
+   "titles_norm": [
+    "전기차효율의발목잡았던공랭식배터리신형닛산리프가바꾼다"
+   ],
+   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFB4RGgtc2d3aGJPd0RQUWJZSUNfQWdaLUQ0c1ZNLW1aNWxpejRTS2RucmluaW1MaVJYamRaanJKRmx0YlhtNFJ3RTV5QUQ?oc=5"
+  },
+  {
+   "first_seen": "2026-12-31T04:43:21.010336+00:00",
+   "group": "market",
+   "id": "315b5eef0cf3f032987957c9ba3437c0a9d86cbc",
+   "outlets": [
+    "다나와 자동차"
+   ],
+   "posted_at": null,
+   "press": "다나와 자동차",
+   "published": "2026-12-31T02:32:01+00:00",
+   "source": "google",
+   "status": "queued",
+   "title": "배터리 가격 인하로 전기차 판매 본격 상승한다?",
+   "titles_norm": [
+    "배터리가격인하로전기차판매본격상승한다"
+   ],
+   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5lOUNxSjBQTXZlMFRFLUJwZDRCSjRGSWxXdHhkRXk5dldXN0hkN09RMnlHRzljYmE2RExQdjVDRi1XYUFCaV9fWW5qMHE?oc=5"
+  },
+  {
+   "first_seen": "2026-12-31T04:43:21.010336+00:00",
+   "group": "policy",
+   "id": "f96154cdf11b04d1eca3b4a47f9747c20e72760a",
+   "outlets": [
+    "graynews.co.kr"
+   ],
+   "posted_at": null,
+   "press": "graynews.co.kr",
+   "published": "2026-12-31T03:31:04+00:00",
+   "source": "google",
+   "status": "queued",
+   "title": "'5299만원의 덫'…내년 전기차 보조금 반토막에 벤츠·현대차 '초비상'",
+   "titles_norm": [
+    "5299만원의덫내년전기차보조금반토막에벤츠현대차초비상"
+   ],
+   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9lODhaZEVJMGFGVkJqVy1MN2t3M19nb193Rnk4eUk5OGV2X0l2SzVpRjR2LU00empjcC1lVXJKejNYNnFNaG5QLVdlOGU?oc=5"
+  },
+  {
+   "first_seen": "2026-12-31T04:43:21.010336+00:00",
+   "group": "policy",
+   "id": "ae0dfbc4b3178e5f2ebfe7f07a15b76c4019a69d",
+   "outlets": [
+    "다나와 자동차"
+   ],
+   "posted_at": null,
+   "press": "다나와 자동차",
+   "published": "2026-12-31T04:32:04+00:00",
+   "source": "google",
+   "status": "queued",
+   "title": "[모빌리티 인사이트] '보조금 없앤 美, 지원 늘리는 中' 달라지는 전기차 투자 지도",
+   "titles_norm": [
+    "모빌리티인사이트보조금없앤지원늘리는달라지는전기차투자지도"
+   ],
+   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9FcG0zU0xHN2hCbjlqcjJYbnd3dW9YWWdCYV9LN3B5aXlGVERsaTNNdWhJb3NCUWpLNjRVZ29aRUUwLU1XS2w0Zm9mbi0?oc=5"
   }
  ],
  "version": 1
