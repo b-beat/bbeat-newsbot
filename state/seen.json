@@ -11,7 +11,7 @@
   "2026-12-30T17:30",
   "2026-12-31T08:30"
  ],
- "saved_at": "2026-12-31T02:30:07.246938+00:00",
+ "saved_at": "2026-12-31T02:43:17.690287+00:00",
  "seen_urls": {
   "026c541562f563c9029bf636f4407977cca1cdfe": "2026-12-27T01:23:50.285465+00:00",
   "027ae5c668b32ed630804cd0b0ffc2e7a82f3a76": "2026-12-25T09:27:26.419209+00:00",
@@ -124,6 +124,7 @@
   "6f905f0bb0fb2fdc8de3f477e6d81f5667a3f24d": "2026-12-31T02:13:02.473832+00:00",
   "703f6e777ff498992be1a240c8f5b9394dd8222f": "2026-12-30T07:39:03.363990+00:00",
   "705c0e57b01ed07ad31df605eb603a1026723bbb": "2026-12-31T02:13:02.473832+00:00",
+  "70721c9029f5f0cfb488acd4ebd40b7a7cd39b19": "2026-12-31T02:43:17.690287+00:00",
   "709383bcb00093132f06066b027e558c90097bb9": "2026-12-29T07:14:23.353561+00:00",
   "70b18923e1e5f5235910c05b4b3d9abea4a289b9": "2026-12-25T02:26:36.779286+00:00",
   "718023e91f642a3964e7c04edac78d38e23c4a4e": "2026-12-26T02:14:17.211284+00:00",
@@ -2556,6 +2557,24 @@
     "혼다첫번째양산배터리전기차프롤로그2024년출시"
    ],
    "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE4yMGhDeGJwVzNkaUFSY3BfcHNqX1BtWUw1M2tKT1M3QkdDRjh6bm9vaEZzUHRBaW01aEQ3cTJHMzQ0Z3VnZFJCYTFPRkt6RnpXa0VNVV9hbkR4b3lqM2c?oc=5"
+  },
+  {
+   "first_seen": "2026-12-31T02:43:17.690287+00:00",
+   "group": "policy",
+   "id": "70721c9029f5f0cfb488acd4ebd40b7a7cd39b19",
+   "outlets": [
+    "모터매거진"
+   ],
+   "posted_at": null,
+   "press": "모터매거진",
+   "published": "2026-12-31T02:08:52+00:00",
+   "source": "google",
+   "status": "queued",
+   "title": "중국 2027년 전기차 보조금, 헌 차 없이 사도 최대 1만3000위안",
+   "titles_norm": [
+    "중국2027년전기차보조금헌차없이사도최대1만3000위안"
+   ],
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE93SVM4aDU0LVhBODdodEw3aS16NV96VWgxSnBiLURNdEpvdlc0OEx5WUI1TkZZekQxamRxblZPNnRiaVdlSjBkQVZ1MmMxYkVWb0lkZl9xenluWXJOSWZsX0tTX1VsRW44ZUpzVw?oc=5"
   }
  ],
  "version": 1
