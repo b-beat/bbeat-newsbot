@@ -11,7 +11,7 @@
   "2026-12-31T08:30",
   "2026-12-31T17:30"
  ],
- "saved_at": "2026-12-31T09:14:08.683289+00:00",
+ "saved_at": "2026-12-31T09:49:32.408656+00:00",
  "seen_urls": {
   "026c541562f563c9029bf636f4407977cca1cdfe": "2026-12-27T01:23:50.285465+00:00",
   "027ae5c668b32ed630804cd0b0ffc2e7a82f3a76": "2026-12-25T09:27:26.419209+00:00",
@@ -268,7 +268,6 @@
   "e1bf6a834f90dd1cdf8800defaf049737de34945": "2026-12-26T02:14:17.211284+00:00",
   "e257dd34aa15431cce5e58996e394744e8a75bb1": "2026-12-31T01:42:41.867556+00:00",
   "e44b0a695734e577fe9a52ee2c4211f451e9642f": "2026-12-30T02:07:17.295594+00:00",
-  "e4f516fc0b547715d537a736364b53f9c4f35931": "2026-12-24T09:42:23.755485+00:00",
   "e5784a89963117007b08ff831d1163e82b63bbe2": "2026-12-27T22:12:46.141693+00:00",
   "e70edf2f2bef82deef2fef3567f81ad5de5e9834": "2026-12-29T20:44:06.807981+00:00",
   "e75e26e55444aab1fea1ac1777b1295333585b3d": "2026-12-28T00:36:20.168803+00:00",
@@ -293,29 +292,12 @@
   "fa37e824d2e1fa3fbc180e45839daa0923d401e7": "2026-12-30T17:58:39.875894+00:00",
   "fb0645b4b5218dd18130482977c0fe12460d9088": "2026-12-31T02:13:02.473832+00:00",
   "fc803c79b418ccecb70e1a33292d10192aa5ecf9": "2026-12-27T01:23:50.285465+00:00",
+  "fd44b5d73c1a7fbbf1435980a6a8b9d40596c2df": "2026-12-31T09:49:32.408656+00:00",
   "fd7568ce7bf4814d03c16f47610e27cbc00180a6": "2026-12-30T05:13:53.670599+00:00",
   "ff2ca9755b8172ade0716c19446b2dd9a1c23d9f": "2026-12-31T05:43:32.959078+00:00",
   "ffe4d4b71fa5d3369de6faa2df2580356142e0de": "2026-12-31T06:13:37.556712+00:00"
  },
  "stories": [
-  {
-   "first_seen": "2026-12-24T09:42:23.755485+00:00",
-   "group": "market",
-   "id": "e4f516fc0b547715d537a736364b53f9c4f35931",
-   "outlets": [
-    "https://www.sisaworld.kr/"
-   ],
-   "posted_at": null,
-   "press": "https://www.sisaworld.kr/",
-   "published": "2026-12-24T09:19:58+00:00",
-   "source": "google",
-   "status": "digested",
-   "title": "EU 수입 바로미터 852개 품목 경고…배터리·전기차 수입 급증",
-   "titles_norm": [
-    "eu수입바로미터852개품목경고배터리전기차수입급증"
-   ],
-   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBHcG1PN3dCam9mdXFxazhEb0R5X21GRVUwQmxjYTFFMXJaMk53aHN5cTlBZVRuSW5aNnNicWZSRzJGVWJlYXhlcTZMME1JSVFuNUdqM1pKMWFoRGRQMjFkWHlLWkRWMURBMXc?oc=5"
-  },
   {
    "first_seen": "2026-12-25T02:26:36.779286+00:00",
    "group": "market",
@@ -2967,6 +2949,24 @@
     "현대차기아k배터리3사세계최고수준전기차안전기술강화협력"
    ],
    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQeHpHcXpWT2VSMmJlQUtGa1FOY3lpVUFhMm1vczV6VG5zVndWZl9nY0tSTGd3ZG81aE5sLWJfSnNwS2ZjUXVtOFhzd0JobTY1bUVtNUZvbHg5TER2aHVrNU5vSzBlaXFMVUt4c3RJVU1TWFZscVJIVEJOUWswRV9FWURQYnRGbE5BcDlHU2lmYnA1MjFzZGh1M29USmI0aTZrMFY4Uw?oc=5"
+  },
+  {
+   "first_seen": "2026-12-31T09:49:32.408656+00:00",
+   "group": "market",
+   "id": "fd44b5d73c1a7fbbf1435980a6a8b9d40596c2df",
+   "outlets": [
+    "밴쿠버 중앙일보"
+   ],
+   "posted_at": null,
+   "press": "밴쿠버 중앙일보",
+   "published": "2026-12-30T12:54:00+00:00",
+   "source": "google",
+   "status": "queued",
+   "title": "캐나다 | 콘도 주민의 전기차 고민… 배터리 충전소가 풀어줄까",
+   "titles_norm": [
+    "캐나다콘도주민의전기차고민배터리충전소가풀어줄까"
+   ],
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5UVXNzZENpRXgxUWRWMk9HamlZOE1ZM1c2SUdPMHN6aXBiVUxIU040OEEwTWIxVWtFeEhFU2w1NHMzUnJjVjlQajNVX1lOT1RYQllELVdFQXJhMEowZWEtOXFIU3BkVEVzMjlibDdfSGRjS0hiZndj?oc=5"
   }
  ],
  "version": 1
