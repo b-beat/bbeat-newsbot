@@ -11,7 +11,7 @@
   "2027-01-01T08:30",
   "2027-01-01T17:30"
  ],
- "saved_at": "2027-01-01T18:49:03.249948+00:00",
+ "saved_at": "2027-01-01T22:21:49.114292+00:00",
  "seen_urls": {
   "026c541562f563c9029bf636f4407977cca1cdfe": "2026-12-27T01:23:50.285465+00:00",
   "03bcf332b42aa78e4b0c37f39021fa09806617ec": "2026-12-27T01:23:50.285465+00:00",
@@ -222,6 +222,7 @@
   "a5b66dd1292d9d46d3c4258d6716b87aa48c5364": "2026-12-30T07:39:03.363990+00:00",
   "a73953569a235f14c01800f85129e1e07abdebb3": "2026-12-28T08:26:43.500623+00:00",
   "a7ce8d285ef7da3533d71c67d7c2ed3fa3b934b0": "2026-12-26T02:14:17.211284+00:00",
+  "a9764e79b4039c8f2a95278c0c8df8597aa9fd76": "2027-01-01T22:21:49.114292+00:00",
   "ac47067b9976c83b136d093ca2d96585903a78b7": "2026-12-29T07:14:23.353561+00:00",
   "ac964a97052b1ee4924b63d89288eea581f1ef6f": "2027-01-01T02:19:11.213365+00:00",
   "adbeb7319a3f4f40da9ebaff577abffb6ed873f2": "2026-12-31T06:13:37.556712+00:00",
@@ -3263,6 +3264,24 @@
     "토요타체코공장서전기차배터리생산유럽현지화박차"
    ],
    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFB3MFNkOGdBbGItRDZKdXpIYkZmR0JILXdIUkpraWdMU3NUYlJiSjg3c3ZkekJZOVFNaDBwUThqUTFuZ3hHeWE0OFFvNndGTzRkcUtrUnJ3WjQ4RkFJUTE4?oc=5"
+  },
+  {
+   "first_seen": "2027-01-01T22:21:49.114292+00:00",
+   "group": "market",
+   "id": "a9764e79b4039c8f2a95278c0c8df8597aa9fd76",
+   "outlets": [
+    "asiatime.co.kr"
+   ],
+   "posted_at": null,
+   "press": "asiatime.co.kr",
+   "published": "2027-01-01T21:02:00+00:00",
+   "source": "naver",
+   "status": "queued",
+   "title": "[삼성SDI, 배터리의 미래를 열다]③ 각형 배터리의 진화…전기차 시장 ...",
+   "titles_norm": [
+    "삼성sdi배터리의미래를열다각형배터리의진화전기차시장"
+   ],
+   "url": "https://www.asiatime.co.kr/article/20261230500116"
   }
  ],
  "version": 1
