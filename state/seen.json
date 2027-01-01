@@ -11,7 +11,7 @@
   "2026-12-31T17:30",
   "2027-01-01T08:30"
  ],
- "saved_at": "2027-01-01T06:50:06.812813+00:00",
+ "saved_at": "2027-01-01T07:50:17.163658+00:00",
  "seen_urls": {
   "026c541562f563c9029bf636f4407977cca1cdfe": "2026-12-27T01:23:50.285465+00:00",
   "027ae5c668b32ed630804cd0b0ffc2e7a82f3a76": "2026-12-25T09:27:26.419209+00:00",
@@ -215,6 +215,7 @@
   "9f23e316d2f67670cb6189aa9cd14bb2263d1827": "2026-12-28T07:56:35.854025+00:00",
   "a00c5cdbeebe2daa628d337312a6a7086a2068cb": "2026-12-27T01:23:50.285465+00:00",
   "a1767277406712c1a0c562b904f5b6587684b5b9": "2026-12-31T06:13:37.556712+00:00",
+  "a18e6500ca869b342ac315f8b88bc2021b8899e4": "2027-01-01T07:50:17.163658+00:00",
   "a1b35690328ccecd1c7caa3fe7e7a334068bc137": "2026-12-31T02:13:02.473832+00:00",
   "a2d630c9f8ae01c116c66dbd6e13d917a4642f73": "2026-12-30T02:07:17.295594+00:00",
   "a37642013a4bb2572fa1c9a9aa29632e29dc4750": "2026-12-27T07:44:10.533580+00:00",
@@ -3241,6 +3242,24 @@
     "인천시서구전기차화재처참한현장속잔해"
    ],
    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9RX25BNG1RUWpvQWZseFZHc2phR3FmVlR4bTdkdHpnakN0QzlQLTY5SkxEY1JXamg0bFE1UmcySGtZOGh3b1dSbHhFRkhfN2ozT0ZzeURVYnZBNU4wcUZzVUY3c2ZlMFROQlpXSmZncw?oc=5"
+  },
+  {
+   "first_seen": "2027-01-01T07:50:17.163658+00:00",
+   "group": "market",
+   "id": "a18e6500ca869b342ac315f8b88bc2021b8899e4",
+   "outlets": [
+    "매일경제"
+   ],
+   "posted_at": null,
+   "press": "매일경제",
+   "published": "2027-01-01T07:41:00+00:00",
+   "source": "naver",
+   "status": "queued",
+   "title": "美 전기차 성장 둔화 직격탄 … K배터리 계약해지에 '흔들'",
+   "titles_norm": [
+    "전기차성장둔화직격탄k배터리계약해지에흔들"
+   ],
+   "url": "https://www.mk.co.kr/article/12247759"
   }
  ],
  "version": 1
