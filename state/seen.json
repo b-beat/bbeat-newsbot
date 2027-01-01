@@ -11,7 +11,7 @@
   "2026-12-31T17:30",
   "2027-01-01T08:30"
  ],
- "saved_at": "2027-01-01T02:49:35.661613+00:00",
+ "saved_at": "2027-01-01T03:19:24.169732+00:00",
  "seen_urls": {
   "026c541562f563c9029bf636f4407977cca1cdfe": "2026-12-27T01:23:50.285465+00:00",
   "027ae5c668b32ed630804cd0b0ffc2e7a82f3a76": "2026-12-25T09:27:26.419209+00:00",
@@ -65,6 +65,7 @@
   "2a7fb54b3b6c4eeee20784e5c66b9a7f97c5b444": "2026-12-30T02:07:17.295594+00:00",
   "2a8631e0dfdb17d9b8309cc1736185bb79692375": "2026-12-27T07:44:10.533580+00:00",
   "2aa704856ff40355279d75ae7f58d28ac31e0feb": "2026-12-31T07:13:50.235754+00:00",
+  "2b2149ef2eabdac7bb6eddfb65e5ccf17302a969": "2027-01-01T03:19:24.169732+00:00",
   "2ba2fc7327d502867d27ab787d1e7b5f3df9ccdd": "2026-12-29T07:14:23.353561+00:00",
   "2c23b069f7eb6c967b6a8c701599c1a606bd57ed": "2026-12-31T06:13:37.556712+00:00",
   "2c4bbba9f0564370ef0cdbda7b6d644ae51e459c": "2026-12-30T09:09:19.879157+00:00",
@@ -123,6 +124,7 @@
   "53242f904cc2bef7b2748f3accb0148c31a026a2": "2026-12-31T02:13:02.473832+00:00",
   "54b03517f4e84c17e0f2239df897cce33489ee7d": "2026-12-27T01:23:50.285465+00:00",
   "54b295a288001b5aa37a07656189cdcf5583efe2": "2026-12-29T06:43:58.444511+00:00",
+  "54d7a458bad28a39e8128c428f7f15897a35501a": "2027-01-01T03:19:24.169732+00:00",
   "55dda122394e126fe57647625a3e0bc7d1073479": "2026-12-26T15:39:03.225506+00:00",
   "564ab7a38ba3de65e13125a70e5f866250686a28": "2026-12-31T02:13:02.473832+00:00",
   "5672dd8089886db3488244f25ac6a8a0526cfe3a": "2026-12-29T07:14:23.353561+00:00",
@@ -3164,6 +3166,42 @@
     "기아인도전략형소형전기suv시로스ev공개배터리평생보증"
    ],
    "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1Xc3J5ck1FcV9uZ2V1aUY2WFRnTHVwU2RKSWlTVE9ZRlFTY2hxdHhsQlVSTUFKS3RpVFN6Q1NBZjdreGNTRGtUTWk4aXVYeVNQeEs4ZVp1RFVpRFE5aUE?oc=5"
+  },
+  {
+   "first_seen": "2027-01-01T03:19:24.169732+00:00",
+   "group": "safety",
+   "id": "54d7a458bad28a39e8128c428f7f15897a35501a",
+   "outlets": [
+    "다나와 자동차"
+   ],
+   "posted_at": null,
+   "press": "다나와 자동차",
+   "published": "2026-12-31T18:26:07+00:00",
+   "source": "google",
+   "status": "queued",
+   "title": "포드, 머스탱 마하-E 30만 대 이상 리콜… 12V 배터리 결함으로 판매 중단 조치",
+   "titles_norm": [
+    "포드머스탱마하e30만대이상리콜12v배터리결함으로판매중단조치"
+   ],
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFB5T2kyVWczTU43V3h5UVhtVG1HN2ZzSk1qM1ZjU0gxSWo1VFBIT3hCMWM0dTN2Y2FDU0lPOWdSLUhqbTF3UFQ1cmhWZ1RnT1Jvd0NaODV6WlJZUS1qX18tLXJR?oc=5"
+  },
+  {
+   "first_seen": "2027-01-01T03:19:24.169732+00:00",
+   "group": "competitor",
+   "id": "2b2149ef2eabdac7bb6eddfb65e5ccf17302a969",
+   "outlets": [
+    "전자신문"
+   ],
+   "posted_at": "2027-01-01T03:19:24.169732+00:00",
+   "press": "전자신문",
+   "published": "2027-01-01T00:26:54+00:00",
+   "source": "google",
+   "status": "posted",
+   "title": "자료 출처 : 배터와이",
+   "titles_norm": [
+    "자료출처배터와이"
+   ],
+   "url": "https://news.google.com/rss/articles/CBMipARBVV95cUxNelBtV202RXFrRG52TklqdHZPTVNDR0hHUC1CNXkxWHYycnBmMWlmN2V6Vm8ycXVHM290THNoS2ItbjYxMlROVVhFRWo4VVRHZm11WWFmVUx6cTRuRUpaYko1eFlTOXR0R2NpS0dYakRPSGlBVFdySmFzaGpRWGJwUVZaemNuU2x6SjNsTXJtQmw1NmppVmdDWFdnVUtGblpxM3RiT1Y5WWg5ZXZHNzdjTFBIdkJFZi1ZVXhNOENfZWFJOFFBdXRTZnlDeXk5aHFnc2NMbG0wSDNFamRpX1dBaGctMmRFckFuS1YwdlhlUVRyTVZjalFyM05oaTlNUXpCc1A4LXFsTmpRYTd6cjlnVUV3N05MZ1BTR0ZZZzlCQlZCWUdEWDBpRWxoUXh3SDREbDF0VmprRXlqanBjSjZIZFJUTnZnUjlhR1h2ZktoV0RZUVRBZjhScVE4QkhrWE8tblIyRVhxdnliTURHRHZNcE9wQy1iaDFGYXlJeUFoX0NudTV0a3JSRko1RkdSTkwtUjA3bUJqQ2RZTWdvOV9Ubm02QWIzemJBT0FaMjZZQ0NZSWNJMWwybW12Um5hV1MwdF9tWjN5MXdoMnZ4QmZYZDFzTTdWLWkycTlpdVBJUklNSEhhSFBINzlhYmpqdTNzQUo5Z3JLZWhkU3BnM3ZsenhrN2FxeU11cHo0Y3loUDg1WFZvMHJaZ0U2TUh6aXhLOHFUag?oc=5"
   }
  ],
  "version": 1
