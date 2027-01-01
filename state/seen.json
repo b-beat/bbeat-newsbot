@@ -11,7 +11,7 @@
   "2026-12-31T17:30",
   "2027-01-01T08:30"
  ],
- "saved_at": "2027-01-01T03:19:24.169732+00:00",
+ "saved_at": "2027-01-01T04:49:40.496683+00:00",
  "seen_urls": {
   "026c541562f563c9029bf636f4407977cca1cdfe": "2026-12-27T01:23:50.285465+00:00",
   "027ae5c668b32ed630804cd0b0ffc2e7a82f3a76": "2026-12-25T09:27:26.419209+00:00",
@@ -285,6 +285,7 @@
   "de40605ce77934ed99b8c986d6d1518d988e4ca7": "2026-12-31T02:13:02.473832+00:00",
   "e076fe8986e708aa3c7d84a9554edda9514f38c9": "2026-12-30T02:07:17.295594+00:00",
   "e1bf6a834f90dd1cdf8800defaf049737de34945": "2026-12-26T02:14:17.211284+00:00",
+  "e23f333d9d73e217cdb5b9b60e18fbe78c88a1a3": "2027-01-01T04:49:40.496683+00:00",
   "e257dd34aa15431cce5e58996e394744e8a75bb1": "2026-12-31T01:42:41.867556+00:00",
   "e44b0a695734e577fe9a52ee2c4211f451e9642f": "2026-12-30T02:07:17.295594+00:00",
   "e5784a89963117007b08ff831d1163e82b63bbe2": "2026-12-27T22:12:46.141693+00:00",
@@ -3202,6 +3203,24 @@
     "자료출처배터와이"
    ],
    "url": "https://news.google.com/rss/articles/CBMipARBVV95cUxNelBtV202RXFrRG52TklqdHZPTVNDR0hHUC1CNXkxWHYycnBmMWlmN2V6Vm8ycXVHM290THNoS2ItbjYxMlROVVhFRWo4VVRHZm11WWFmVUx6cTRuRUpaYko1eFlTOXR0R2NpS0dYakRPSGlBVFdySmFzaGpRWGJwUVZaemNuU2x6SjNsTXJtQmw1NmppVmdDWFdnVUtGblpxM3RiT1Y5WWg5ZXZHNzdjTFBIdkJFZi1ZVXhNOENfZWFJOFFBdXRTZnlDeXk5aHFnc2NMbG0wSDNFamRpX1dBaGctMmRFckFuS1YwdlhlUVRyTVZjalFyM05oaTlNUXpCc1A4LXFsTmpRYTd6cjlnVUV3N05MZ1BTR0ZZZzlCQlZCWUdEWDBpRWxoUXh3SDREbDF0VmprRXlqanBjSjZIZFJUTnZnUjlhR1h2ZktoV0RZUVRBZjhScVE4QkhrWE8tblIyRVhxdnliTURHRHZNcE9wQy1iaDFGYXlJeUFoX0NudTV0a3JSRko1RkdSTkwtUjA3bUJqQ2RZTWdvOV9Ubm02QWIzemJBT0FaMjZZQ0NZSWNJMWwybW12Um5hV1MwdF9tWjN5MXdoMnZ4QmZYZDFzTTdWLWkycTlpdVBJUklNSEhhSFBINzlhYmpqdTNzQUo5Z3JLZWhkU3BnM3ZsenhrN2FxeU11cHo0Y3loUDg1WFZvMHJaZ0U2TUh6aXhLOHFUag?oc=5"
+  },
+  {
+   "first_seen": "2027-01-01T04:49:40.496683+00:00",
+   "group": "market",
+   "id": "e23f333d9d73e217cdb5b9b60e18fbe78c88a1a3",
+   "outlets": [
+    "다나와 자동차"
+   ],
+   "posted_at": null,
+   "press": "다나와 자동차",
+   "published": "2026-12-31T17:20:19+00:00",
+   "source": "google",
+   "status": "queued",
+   "title": "포드, 미시간 전기차 배터리 공장 보조금 수혜 확정 전망",
+   "titles_norm": [
+    "포드미시간전기차배터리공장보조금수혜확정전망"
+   ],
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQWEVFVkh3TWVFeFppT3dEZVFFWlByODUtaUVZaDVsTnVyaTBaVTFCemJwTC1admlkSWlkSUZwUlBnamJJYlBXY1VxSmNHYUlvTkpGVXI3ZnJnelpLY3dianFjX2ZPNTlUOERoMXFOYlBJTU9DWTkwcHF1WndyUnlLbmJlTS12VWptWVgzbC00WnRoUmdmdlRPWWR6emduRTlHanJucA?oc=5"
   }
  ],
  "version": 1
