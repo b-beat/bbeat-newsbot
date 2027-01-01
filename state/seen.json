@@ -11,7 +11,7 @@
   "2027-01-01T08:30",
   "2027-01-01T17:30"
  ],
- "saved_at": "2027-01-01T14:51:41.983768+00:00",
+ "saved_at": "2027-01-01T18:49:03.249948+00:00",
  "seen_urls": {
   "026c541562f563c9029bf636f4407977cca1cdfe": "2026-12-27T01:23:50.285465+00:00",
   "03bcf332b42aa78e4b0c37f39021fa09806617ec": "2026-12-27T01:23:50.285465+00:00",
@@ -26,6 +26,7 @@
   "0b87947391d2ecba288287bc88acc00af189a657": "2026-12-30T08:09:08.753648+00:00",
   "0c136e4e59d8e8b274296c9eaa5a26f90483b897": "2026-12-31T02:13:02.473832+00:00",
   "0c27cbb5d7539abc17f67987ec66afaa4b6437e4": "2026-12-28T07:56:35.854025+00:00",
+  "0cbcf4da61e100a6157bbbf63309a089f56527f4": "2027-01-01T18:49:03.249948+00:00",
   "0d697bf25e3ac6ae325cc4ee9a885677566828e7": "2026-12-31T07:13:50.235754+00:00",
   "0ecb6d4840002775394710d7ce0bc6711e3c3ca9": "2026-12-30T02:07:17.295594+00:00",
   "0ed072df1745daf62f4d982a528d32608eef5a71": "2027-01-01T14:21:53.523015+00:00",
@@ -305,7 +306,6 @@
   "f27ca12e158b36cd61d7f663a68215c0a0c40702": "2026-12-30T02:07:17.295594+00:00",
   "f33c6460a0419a911735f16cfeba723c2f26bf84": "2026-12-29T12:59:36.685062+00:00",
   "f3b30c96d447ab5ea996958553ffa3884996281e": "2026-12-31T04:43:21.010336+00:00",
-  "f562177a6cef6e23550364a72b3fd7c9daa5e8f1": "2026-12-25T16:48:45.019321+00:00",
   "f631dc9e5257dd7fa45618947d904d9a4f7c450f": "2027-01-01T02:19:11.213365+00:00",
   "f64f005ca214f3a459aea135a7446a9873523068": "2026-12-31T06:43:43.969262+00:00",
   "f65ec63e419c2122c652f8010922d87a646e285d": "2026-12-30T04:43:44.269175+00:00",
@@ -327,24 +327,6 @@
   "ffe4d4b71fa5d3369de6faa2df2580356142e0de": "2026-12-31T06:13:37.556712+00:00"
  },
  "stories": [
-  {
-   "first_seen": "2026-12-25T16:48:45.019321+00:00",
-   "group": "safety",
-   "id": "f562177a6cef6e23550364a72b3fd7c9daa5e8f1",
-   "outlets": [
-    "autodaily.co.kr"
-   ],
-   "posted_at": null,
-   "press": "autodaily.co.kr",
-   "published": "2026-12-25T12:14:00+00:00",
-   "source": "naver",
-   "status": "digested",
-   "title": "재규어 전기차 I-페이스, 화재 우려로 결국 충전 용량 영구 제한",
-   "titles_norm": [
-    "재규어전기차i페이스화재우려로결국충전용량영구제한"
-   ],
-   "url": "https://www.autodaily.co.kr/news/articleView.html?idxno=603243"
-  },
   {
    "first_seen": "2026-12-26T02:14:17.211284+00:00",
    "group": "market",
@@ -3263,6 +3245,24 @@
     "전기차배터리가자체재활용에필요한에너지를공급할수있을까"
    ],
    "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBaUER0bmhKSzdCT2c3Y29Gd3V6SkhIVFJHa2ltaTM5ZTFKanZpRG1Rb1VRME03NmxZWnZ6VjN1c01SMGE2SDAtVEdpVkt4TW5QNFZRZHpvUjctN0NiMXdoQ3d0S0loZWU1LVBlRjcxcVNiVDV3TzNr?oc=5"
+  },
+  {
+   "first_seen": "2027-01-01T18:49:03.249948+00:00",
+   "group": "market",
+   "id": "0cbcf4da61e100a6157bbbf63309a089f56527f4",
+   "outlets": [
+    "다나와 자동차"
+   ],
+   "posted_at": null,
+   "press": "다나와 자동차",
+   "published": "2027-01-01T11:39:58+00:00",
+   "source": "google",
+   "status": "queued",
+   "title": "토요타, 체코 공장서 전기차·배터리 생산… 유럽 현지화 박차",
+   "titles_norm": [
+    "토요타체코공장서전기차배터리생산유럽현지화박차"
+   ],
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFB3MFNkOGdBbGItRDZKdXpIYkZmR0JILXdIUkpraWdMU3NUYlJiSjg3c3ZkekJZOVFNaDBwUThqUTFuZ3hHeWE0OFFvNndGTzRkcUtrUnJ3WjQ4RkFJUTE4?oc=5"
   }
  ],
  "version": 1
