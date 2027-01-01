@@ -11,10 +11,9 @@
   "2027-01-01T08:30",
   "2027-01-01T17:30"
  ],
- "saved_at": "2027-01-01T09:20:36.651506+00:00",
+ "saved_at": "2027-01-01T09:50:41.840854+00:00",
  "seen_urls": {
   "026c541562f563c9029bf636f4407977cca1cdfe": "2026-12-27T01:23:50.285465+00:00",
-  "027ae5c668b32ed630804cd0b0ffc2e7a82f3a76": "2026-12-25T09:27:26.419209+00:00",
   "03bcf332b42aa78e4b0c37f39021fa09806617ec": "2026-12-27T01:23:50.285465+00:00",
   "03e97023f2b6ad4852f69ee207f5990d5fd7f8f9": "2027-01-01T01:19:18.801597+00:00",
   "04ad14219e808b2be9699d630bb9e236585a109b": "2026-12-30T07:39:03.363990+00:00",
@@ -72,7 +71,6 @@
   "2cbb64f9dd428f3cc8eda6676dec05d1414a6315": "2026-12-30T02:07:17.295594+00:00",
   "2df669c864c36243209894238514bf39527a7d52": "2026-12-29T04:11:42.246364+00:00",
   "2e26a257d01eb7bba01685de477f7712cc230cee": "2026-12-30T02:07:17.295594+00:00",
-  "2e6a8a667d1b32324aeeb325ddc7ad26a8ef8b84": "2026-12-25T09:27:26.419209+00:00",
   "2edfac21f81a3f3872503202e8b4c6674fa91415": "2026-12-30T02:07:17.295594+00:00",
   "2f99628a989ac65a8b2bf072ba6e533d2b997574": "2026-12-29T07:14:23.353561+00:00",
   "3089ec4edcbf0f76777fe3ad2cdbc4c5cd35d448": "2026-12-31T02:13:02.473832+00:00",
@@ -102,8 +100,6 @@
   "45e052aede9b512175c1ac6699ab382646cc3a1c": "2026-12-27T01:23:50.285465+00:00",
   "46c41df5435c63ded360b586a72c6354b39e3017": "2026-12-30T03:07:27.106295+00:00",
   "4783fcaa77399390665feef8135e4be667c35566": "2026-12-27T07:44:10.533580+00:00",
-  "4851be859a54f3c77b6c27660a37ec9479dd2797": "2026-12-25T09:27:26.419209+00:00",
-  "48782ba0de00f935c5e7e580dd5807c9bcc3c8ed": "2026-12-25T09:27:26.419209+00:00",
   "487ca30a5a48281d136ad1bcd7c20cdd8409e080": "2026-12-31T06:43:43.969262+00:00",
   "48a04e458cdecfdeffdf51ff7d27dfe9d4329d95": "2026-12-31T02:13:02.473832+00:00",
   "491e9b1ab95f7fb4ad5f3b0c939a3148e5d14a05": "2026-12-27T01:23:50.285465+00:00",
@@ -171,7 +167,6 @@
   "78e7b8148f6403bef5c50218ebc2e22896f75901": "2026-12-27T13:42:22.638464+00:00",
   "79ca8dafde988cf1c04b550f80af2991616f1c2f": "2027-01-01T01:19:18.801597+00:00",
   "7a4105414720db7bc4c8be2207dec21c4c88530c": "2027-01-01T05:49:50.861383+00:00",
-  "7bf7ad7a25a618568a5891a112035ce186557c02": "2026-12-25T09:27:26.419209+00:00",
   "7e1f670a9c8a943c31ea8891041379e2b2821128": "2027-01-01T01:19:18.801597+00:00",
   "7e67cc399f74a794e96b9764bed02b4571e30388": "2026-12-31T04:43:21.010336+00:00",
   "7ebb033cd329b08c07121f4802c210f396ec1d39": "2026-12-27T14:42:37.132034+00:00",
@@ -198,13 +193,11 @@
   "8d8d2f0b035187888940c14a1ec658fd0a2e64a2": "2026-12-26T02:14:17.211284+00:00",
   "8ecfc2bfde04956418f94a594ff7147eff22d3e0": "2026-12-29T07:14:23.353561+00:00",
   "8f1e81ffc6759d7f92442e9fa02144a4823391d0": "2026-12-31T04:43:21.010336+00:00",
-  "8fcd22c39ba520998da5e6d1ad096362a33a0d4f": "2026-12-25T09:27:26.419209+00:00",
   "90394c39a90afbdea99037b3dac2368ffa1b07ab": "2026-12-31T06:43:43.969262+00:00",
   "92a5dca48666ed3572ac7c0566031d6b1e1406df": "2027-01-01T01:19:18.801597+00:00",
   "950e65677d9e7747ba54445183849dd34db299d0": "2026-12-31T08:44:06.205226+00:00",
   "954cdb628059d4a6192b4122ddbfc874237808df": "2026-12-30T02:07:17.295594+00:00",
   "966afbc88a43da0833d7b8d1ba49f7932a40152f": "2026-12-31T06:13:37.556712+00:00",
-  "970f0698d1668d90c415a10873a6e8e24ac5e395": "2026-12-25T09:27:26.419209+00:00",
   "9919795a45857a7bc5ed9f64960bf7d7a98c15ff": "2026-12-31T11:58:06.642647+00:00",
   "995bc2939ed4369e989a796286dce322bdbf6ea9": "2026-12-31T04:43:21.010336+00:00",
   "9965d81f0899a6e03cb6052835de3db75760344b": "2026-12-26T02:14:17.211284+00:00",
@@ -219,7 +212,6 @@
   "a1b35690328ccecd1c7caa3fe7e7a334068bc137": "2026-12-31T02:13:02.473832+00:00",
   "a2d630c9f8ae01c116c66dbd6e13d917a4642f73": "2026-12-30T02:07:17.295594+00:00",
   "a37642013a4bb2572fa1c9a9aa29632e29dc4750": "2026-12-27T07:44:10.533580+00:00",
-  "a4ee425fe8b5116cff33832d12bec19e4afc1592": "2026-12-25T09:27:26.419209+00:00",
   "a5b66dd1292d9d46d3c4258d6716b87aa48c5364": "2026-12-30T07:39:03.363990+00:00",
   "a73953569a235f14c01800f85129e1e07abdebb3": "2026-12-28T08:26:43.500623+00:00",
   "a7ce8d285ef7da3533d71c67d7c2ed3fa3b934b0": "2026-12-26T02:14:17.211284+00:00",
@@ -276,15 +268,14 @@
   "cfe5998b244a9f243e44289c1b31249d15fdbfd5": "2026-12-30T04:43:44.269175+00:00",
   "d2cbfdffbe280cd68aaeee4e54182873a72bfbd7": "2026-12-27T22:12:46.141693+00:00",
   "d4aa800c4890c8c1489112cf48f14abff8064128": "2026-12-30T04:43:44.269175+00:00",
-  "d4d214bdb596674b1c4340b07edf542d88f85fc6": "2026-12-25T09:27:26.419209+00:00",
   "d4ef91c04aba232f628c41bb85ff30d2c128e43b": "2026-12-27T13:42:22.638464+00:00",
   "d591892a2bc5214f907633d87413f117cbbf35f2": "2026-12-31T02:13:02.473832+00:00",
+  "d604955fc90886d1e3508a9ad980d5bd84aa26e1": "2027-01-01T09:50:41.840854+00:00",
   "dbb78bad9e1d1e0e8ccd2601e9b5f4dd567d6be7": "2026-12-27T14:12:31.418165+00:00",
   "dbf67bed6eda4f6d4b9b4cbf007c38a18e439f23": "2026-12-29T07:14:23.353561+00:00",
   "dc1ef8c19193510aedbbda1f6723c7092b4eb78c": "2026-12-30T07:39:03.363990+00:00",
   "dc789f391c69610fb0b451df400abef0d7413cbd": "2026-12-31T06:13:37.556712+00:00",
   "dc96aaab25a6ddee926053b775df0cd3f460d38f": "2027-01-01T02:19:11.213365+00:00",
-  "dd299bb751755e0270db34c8ccdffd81f67c2568": "2026-12-25T09:27:26.419209+00:00",
   "dd7c099eda7d2f1f714c23e5f66308cc87b56441": "2026-12-30T03:07:27.106295+00:00",
   "de40605ce77934ed99b8c986d6d1518d988e4ca7": "2026-12-31T02:13:02.473832+00:00",
   "e076fe8986e708aa3c7d84a9554edda9514f38c9": "2026-12-30T02:07:17.295594+00:00",
@@ -326,99 +317,6 @@
   "ffe4d4b71fa5d3369de6faa2df2580356142e0de": "2026-12-31T06:13:37.556712+00:00"
  },
  "stories": [
-  {
-   "first_seen": "2026-12-25T09:27:26.419209+00:00",
-   "group": "market",
-   "id": "2e6a8a667d1b32324aeeb325ddc7ad26a8ef8b84",
-   "outlets": [
-    "다나와 자동차"
-   ],
-   "posted_at": null,
-   "press": "다나와 자동차",
-   "published": "2026-12-24T11:15:26+00:00",
-   "source": "google",
-   "status": "digested",
-   "title": "세계 최초 ‘반고체 배터리’ 전기차 MG4, 중국서 승인…연말 판매 돌입",
-   "titles_norm": [
-    "세계최초반고체배터리전기차mg4중국서승인연말판매돌입",
-    "mg세계최초반고체배터리전기차mg48월출시주행거리537km"
-   ],
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNUFh0dnVwbmpBdjdueXlYX19SdzlMTUtab2ZmbUEtUEpQV25iUG52Smx5cG5XMGFOdG5XOUJobm91OHM4TE5QMGtuR2tzWlBDWXdZQ3dCQl92WG1aaGZrSlJ1eEFtSXVOY0gxZU90bUhTSi1FVnQ5ZWpsUkNLZTVBMGJCNExFNy1jSHMzaTVGX2JsTFNBengxM3h6RQ?oc=5"
-  },
-  {
-   "first_seen": "2026-12-25T09:27:26.419209+00:00",
-   "group": "market",
-   "id": "d4d214bdb596674b1c4340b07edf542d88f85fc6",
-   "outlets": [
-    "다나와 자동차"
-   ],
-   "posted_at": null,
-   "press": "다나와 자동차",
-   "published": "2026-12-24T15:09:30+00:00",
-   "source": "google",
-   "status": "digested",
-   "title": "페라리 첫 배터리 전기차 루체, 몬터레이 경매서 4,000만 달러 낙찰",
-   "titles_norm": [
-    "페라리첫배터리전기차루체몬터레이경매서4000만달러낙찰"
-   ],
-   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE56Q3BFTkFlclI0WWFTMS0tY0d6emUwbWJmdXJEdFBmU1l6ZUNxTUhWYks1RXJtdS1MLWJuWnBvZDJMNWltVzBnYm1uRWVJNy14S2FSVmtpd05hckN3dFE?oc=5"
-  },
-  {
-   "first_seen": "2026-12-25T09:27:26.419209+00:00",
-   "group": "policy",
-   "id": "8fcd22c39ba520998da5e6d1ad096362a33a0d4f",
-   "outlets": [
-    "KBS 뉴스"
-   ],
-   "posted_at": null,
-   "press": "KBS 뉴스",
-   "published": "2026-12-24T16:21:27+00:00",
-   "source": "google",
-   "status": "digested",
-   "title": "전주시 전기차 보조금 벌써 동나…시민 불만 고조",
-   "titles_norm": [
-    "전주시전기차보조금벌써동나시민불만고조"
-   ],
-   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFAyQ0hybXhQZktVS2NGTUtqdS1HTkxZM3pIaWUzUm9sTWJFZ2VPMDUzQmZKX3pZd3JDM2Fkb1dERzZCTXNiSXV5YWhjVExabGZhYWwxM0h1dXBXTXB5bmc?oc=5"
-  },
-  {
-   "first_seen": "2026-12-25T09:27:26.419209+00:00",
-   "group": "core",
-   "id": "dd299bb751755e0270db34c8ccdffd81f67c2568",
-   "outlets": [
-    "초이스스탁US",
-    "다나와 자동차"
-   ],
-   "posted_at": "2026-12-25T09:27:26.419209+00:00",
-   "press": "초이스스탁US",
-   "published": "2026-12-25T04:12:23+00:00",
-   "source": "google",
-   "status": "posted",
-   "title": "테슬라, 전기차 판매 넘어 ‘자율주행 구독’ 수익 확대 승부",
-   "titles_norm": [
-    "테슬라전기차판매넘어자율주행구독수익확대승부",
-    "보조금중단에미국캘리포니아전기차판매급락테슬라판매24감소"
-   ],
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBSNTFRSUhveGgtM1lHVFpHWlNiZG9HT194VW91eUM1MTFHcjl1ajA5VWkzM0FJOWdWV0dMZTFXaVpPTmFwMEItcVFzNjdOemlxRlNtcjRiZVNzeDFFOVZkLUVfRm5Pb1U?oc=5"
-  },
-  {
-   "first_seen": "2026-12-25T09:27:26.419209+00:00",
-   "group": "market",
-   "id": "027ae5c668b32ed630804cd0b0ffc2e7a82f3a76",
-   "outlets": [
-    "중앙일보"
-   ],
-   "posted_at": null,
-   "press": "중앙일보",
-   "published": "2026-12-25T06:21:00+00:00",
-   "source": "naver",
-   "status": "digested",
-   "title": "美 전기차 시장 2년만의 반등 전망 솔솔…K배터리·자동차도 기대",
-   "titles_norm": [
-    "전기차시장2년만의반등전망솔솔k배터리자동차도기대"
-   ],
-   "url": "https://www.joongang.co.kr/article/25490825"
-  },
   {
    "first_seen": "2026-12-25T16:48:45.019321+00:00",
    "group": "safety",
@@ -3124,7 +3022,8 @@
    "group": "policy",
    "id": "e895ecf70f8759c026d841a00fece3afa84f9c82",
    "outlets": [
-    "재경일보"
+    "재경일보",
+    "다나와 자동차"
    ],
    "posted_at": null,
    "press": "재경일보",
@@ -3133,7 +3032,8 @@
    "status": "digested",
    "title": "전기차 세제 혜택 줄고 보조금은 늘어난다",
    "titles_norm": [
-    "전기차세제혜택줄고보조금은늘어난다"
+    "전기차세제혜택줄고보조금은늘어난다",
+    "테슬라만상승세세제혜택종료후엇갈린중고전기차시장"
    ],
    "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE42cTZ0aGlMcVktOXNmRlBhWWtVME9DRmdVVG95SlZha2dqcGs4dEM2eXF4cTh6UVFmTG9wckVRaVJhYlp2anRxLURjUQ?oc=5"
   },
