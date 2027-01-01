@@ -11,7 +11,7 @@
   "2027-01-01T08:30",
   "2027-01-01T17:30"
  ],
- "saved_at": "2027-01-01T09:50:41.840854+00:00",
+ "saved_at": "2027-01-01T10:50:54.308271+00:00",
  "seen_urls": {
   "026c541562f563c9029bf636f4407977cca1cdfe": "2026-12-27T01:23:50.285465+00:00",
   "03bcf332b42aa78e4b0c37f39021fa09806617ec": "2026-12-27T01:23:50.285465+00:00",
@@ -40,6 +40,7 @@
   "13ef67e98db49b2bd6502b967993484c511fa769": "2026-12-30T10:33:54.503167+00:00",
   "1408eaf78926bdf478ef6ac0bacaf864ad4b9257": "2026-12-30T07:39:03.363990+00:00",
   "157b12c123f4cf204e169ab0c636935ad42961fd": "2026-12-31T02:13:02.473832+00:00",
+  "18b5544cfd7e3164a7983053722eed124d45add4": "2027-01-01T10:50:54.308271+00:00",
   "18c055094490d101f63de41a3025bc7e879b86c4": "2026-12-31T06:43:43.969262+00:00",
   "18d99329f7de6ccd48b830a2445cd3badcbdac1c": "2026-12-29T20:44:06.807981+00:00",
   "19812282383a8cc1edf35b93e33105297a3f16d8": "2026-12-31T04:43:21.010336+00:00",
@@ -230,6 +231,7 @@
   "b333e5fadf2218b464dc7e377181f1e6941900d9": "2026-12-28T04:47:01.060645+00:00",
   "b460ad79709908adcca9f4cb57fa5f6f85290c7e": "2026-12-30T07:39:03.363990+00:00",
   "b4c21f5c7c19e936717f9714309ca9cb56540b7e": "2026-12-29T20:44:06.807981+00:00",
+  "b55ba5a91ceb1dba3702c510b270e671926d34d8": "2027-01-01T10:50:54.308271+00:00",
   "b7f6a1544858657cca0b6ec67d972bde6021b444": "2026-12-27T14:12:31.418165+00:00",
   "b86879b87b24dd4a7c6504ff0977352620ef24a0": "2026-12-28T08:26:43.500623+00:00",
   "b8d21c3e1ded9944ff7d316edb44c5bf126e1795": "2026-12-30T02:07:17.295594+00:00",
@@ -259,6 +261,7 @@
   "c88083dda408867e7fea8c1fd1874c27c51d8691": "2026-12-29T07:14:23.353561+00:00",
   "c88d8f0c86f0e545ff48ae7c7df6c67d49cfc6ac": "2026-12-30T04:43:44.269175+00:00",
   "c8d7bf999b50b183074fc439c365226c71cd261c": "2026-12-31T02:13:02.473832+00:00",
+  "c98e57c3d87a79e857e92669ebad4a931b533689": "2027-01-01T10:50:54.308271+00:00",
   "ca8a7954635374238a37de604905072d06d225c4": "2026-12-31T02:13:02.473832+00:00",
   "cb19b85065b2fe63b175afdd16b84a178ffe959d": "2026-12-29T07:14:23.353561+00:00",
   "cbd8f30c412957fbcc811712f16166edd2eb6b4a": "2026-12-26T02:14:17.211284+00:00",
@@ -3162,6 +3165,42 @@
     "전기차성장둔화직격탄k배터리계약해지에흔들"
    ],
    "url": "https://www.mk.co.kr/article/12247759"
+  },
+  {
+   "first_seen": "2027-01-01T10:50:54.308271+00:00",
+   "group": "market",
+   "id": "18b5544cfd7e3164a7983053722eed124d45add4",
+   "outlets": [
+    "다나와 자동차"
+   ],
+   "posted_at": null,
+   "press": "다나와 자동차",
+   "published": "2027-01-01T04:41:30+00:00",
+   "source": "google",
+   "status": "queued",
+   "title": "유럽자동차제조업협회, EU-영국 간 전기차 배터리 원산지 규정 적용 연기 촉구",
+   "titles_norm": [
+    "유럽자동차제조업협회eu영국간전기차배터리원산지규정적용연기촉구"
+   ],
+   "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQbEpIeW5YWVF3aG5jSXZnSThTSG0tc2FRcUhZUjJrc3FpX2V1dUpDc3Vka0kyTm5GbVF3YmVPYVBUMGcySmFDRXdiX3JET25wOEZiWVE0amtSWHhZYi1jT3hrWWo1R3V5WDl2azRfamc2UFhuWHlVZXBLOTB6NFVDNE9fRDZtUUQ2T1NQbXBIMGxWb1RJN0hrOWhFeU5TSlJhY2MzTjI2ZzVPaVNMVmxBcnI3Wnd0VVdrUGlIUTBmc3ItYjctMlJPbmtVVjgyWkE5S2t3TUNzRXZSMmxiZUpxakxmQ1EyckdiZ0R1akpMNVZ1eTlTSEE?oc=5"
+  },
+  {
+   "first_seen": "2027-01-01T10:50:54.308271+00:00",
+   "group": "market",
+   "id": "b55ba5a91ceb1dba3702c510b270e671926d34d8",
+   "outlets": [
+    "ichannela.com"
+   ],
+   "posted_at": null,
+   "press": "ichannela.com",
+   "published": "2027-01-01T10:37:00+00:00",
+   "source": "naver",
+   "status": "queued",
+   "title": "한파에 달리다 멈출라…전기차 히터 틀면 배터리 2배?",
+   "titles_norm": [
+    "한파에달리다멈출라전기차히터틀면배터리2배"
+   ],
+   "url": "https://www.ichannela.com/news/main/news_detailPage.do?publishId=000000567124"
   }
  ],
  "version": 1
