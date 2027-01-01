@@ -11,7 +11,7 @@
   "2026-12-31T17:30",
   "2027-01-01T08:30"
  ],
- "saved_at": "2027-01-01T04:49:40.496683+00:00",
+ "saved_at": "2027-01-01T05:49:50.861383+00:00",
  "seen_urls": {
   "026c541562f563c9029bf636f4407977cca1cdfe": "2026-12-27T01:23:50.285465+00:00",
   "027ae5c668b32ed630804cd0b0ffc2e7a82f3a76": "2026-12-25T09:27:26.419209+00:00",
@@ -170,6 +170,7 @@
   "78c3bcbd6a84c128fd725b430c817420735a60b8": "2026-12-31T02:30:07.246938+00:00",
   "78e7b8148f6403bef5c50218ebc2e22896f75901": "2026-12-27T13:42:22.638464+00:00",
   "79ca8dafde988cf1c04b550f80af2991616f1c2f": "2027-01-01T01:19:18.801597+00:00",
+  "7a4105414720db7bc4c8be2207dec21c4c88530c": "2027-01-01T05:49:50.861383+00:00",
   "7bf7ad7a25a618568a5891a112035ce186557c02": "2026-12-25T09:27:26.419209+00:00",
   "7e1f670a9c8a943c31ea8891041379e2b2821128": "2027-01-01T01:19:18.801597+00:00",
   "7e67cc399f74a794e96b9764bed02b4571e30388": "2026-12-31T04:43:21.010336+00:00",
@@ -3221,6 +3222,24 @@
     "포드미시간전기차배터리공장보조금수혜확정전망"
    ],
    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQWEVFVkh3TWVFeFppT3dEZVFFWlByODUtaUVZaDVsTnVyaTBaVTFCemJwTC1admlkSWlkSUZwUlBnamJJYlBXY1VxSmNHYUlvTkpGVXI3ZnJnelpLY3dianFjX2ZPNTlUOERoMXFOYlBJTU9DWTkwcHF1WndyUnlLbmJlTS12VWptWVgzbC00WnRoUmdmdlRPWWR6emduRTlHanJucA?oc=5"
+  },
+  {
+   "first_seen": "2027-01-01T05:49:50.861383+00:00",
+   "group": "safety",
+   "id": "7a4105414720db7bc4c8be2207dec21c4c88530c",
+   "outlets": [
+    "일요시사"
+   ],
+   "posted_at": null,
+   "press": "일요시사",
+   "published": "2026-12-31T23:20:16+00:00",
+   "source": "google",
+   "status": "queued",
+   "title": "[포토] 인천시 서구 전기차 화재...처참한 현장 속 잔해",
+   "titles_norm": [
+    "인천시서구전기차화재처참한현장속잔해"
+   ],
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9RX25BNG1RUWpvQWZseFZHc2phR3FmVlR4bTdkdHpnakN0QzlQLTY5SkxEY1JXamg0bFE1UmcySGtZOGh3b1dSbHhFRkhfN2ozT0ZzeURVYnZBNU4wcUZzVUY3c2ZlMFROQlpXSmZncw?oc=5"
   }
  ],
  "version": 1
