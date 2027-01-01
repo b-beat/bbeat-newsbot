@@ -11,7 +11,7 @@
   "2027-01-01T08:30",
   "2027-01-01T17:30"
  ],
- "saved_at": "2027-01-01T14:21:53.523015+00:00",
+ "saved_at": "2027-01-01T14:51:41.983768+00:00",
  "seen_urls": {
   "026c541562f563c9029bf636f4407977cca1cdfe": "2026-12-27T01:23:50.285465+00:00",
   "03bcf332b42aa78e4b0c37f39021fa09806617ec": "2026-12-27T01:23:50.285465+00:00",
@@ -164,6 +164,7 @@
   "72872c267c327520d0a4fdbe781d8a8bd0deb484": "2026-12-31T02:13:02.473832+00:00",
   "72e23953a7a5226810075672e8ecbd033d710714": "2026-12-28T20:45:28.966768+00:00",
   "7427873fd8dbd5f87ec13a1415d423fa2de8cf51": "2026-12-31T08:14:00.432663+00:00",
+  "7458de2d79e1c274c096661861e0dccfe9d7052f": "2027-01-01T14:51:41.983768+00:00",
   "748a90dbcb3b81a34b08569bb58795eb8eaa43da": "2026-12-31T01:42:41.867556+00:00",
   "74c1f9d4d69431735c93ce34f34c443eccf8ec4f": "2026-12-27T23:12:58.139303+00:00",
   "78910a45808ef0d78fcdf62f63f8a28b466793ea": "2026-12-31T07:13:50.235754+00:00",
@@ -291,6 +292,7 @@
   "e23f333d9d73e217cdb5b9b60e18fbe78c88a1a3": "2027-01-01T04:49:40.496683+00:00",
   "e257dd34aa15431cce5e58996e394744e8a75bb1": "2026-12-31T01:42:41.867556+00:00",
   "e44b0a695734e577fe9a52ee2c4211f451e9642f": "2026-12-30T02:07:17.295594+00:00",
+  "e51be7a3d557c4861c446920cad3a6c51365ed5b": "2027-01-01T14:51:41.983768+00:00",
   "e5784a89963117007b08ff831d1163e82b63bbe2": "2026-12-27T22:12:46.141693+00:00",
   "e70edf2f2bef82deef2fef3567f81ad5de5e9834": "2026-12-29T20:44:06.807981+00:00",
   "e75e26e55444aab1fea1ac1777b1295333585b3d": "2026-12-28T00:36:20.168803+00:00",
@@ -3225,6 +3227,42 @@
     "lfp배터리전기차대중화핵심eu중국의존도극복하고재활용인프라구축해야"
    ],
    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5tYlNoMWlWWmVDVlJCZnhCYnc4RkZla0VGUWFMSmw5eVJHWmRTa3FfRG04UnQzZW9ieFJUb2JNNElzdmhmY1Q1b1VoT09udFI4eC1CT0tmNWJrc0gtbDJHWDMzdHBSaFptbnVXMQ?oc=5"
+  },
+  {
+   "first_seen": "2027-01-01T14:51:41.983768+00:00",
+   "group": "market",
+   "id": "e51be7a3d557c4861c446920cad3a6c51365ed5b",
+   "outlets": [
+    "다나와 자동차"
+   ],
+   "posted_at": null,
+   "press": "다나와 자동차",
+   "published": "2027-01-01T05:13:38+00:00",
+   "source": "google",
+   "status": "queued",
+   "title": "EU, 전기차 수요 확대 및 유럽 내 배터리 생산 강화 방안 추진",
+   "titles_norm": [
+    "eu전기차수요확대및유럽내배터리생산강화방안추진"
+   ],
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5PVEpsdThYeGtLQ1VQbE5rMzhoV0Yxck5FMXBpRElQQmdPaXhmaUdsNGtOTkljZDFGd0ZlU3lqOW9feXcyVVhYY1lybUtCbTNiUjA1amhnOUdQdllGdXpEdg?oc=5"
+  },
+  {
+   "first_seen": "2027-01-01T14:51:41.983768+00:00",
+   "group": "market",
+   "id": "7458de2d79e1c274c096661861e0dccfe9d7052f",
+   "outlets": [
+    "Securities.io"
+   ],
+   "posted_at": null,
+   "press": "Securities.io",
+   "published": "2027-01-01T11:00:13+00:00",
+   "source": "google",
+   "status": "queued",
+   "title": "전기차 배터리가 자체 재활용에 필요한 에너지를 공급할 수 있을까?",
+   "titles_norm": [
+    "전기차배터리가자체재활용에필요한에너지를공급할수있을까"
+   ],
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBaUER0bmhKSzdCT2c3Y29Gd3V6SkhIVFJHa2ltaTM5ZTFKanZpRG1Rb1VRME03NmxZWnZ6VjN1c01SMGE2SDAtVEdpVkt4TW5QNFZRZHpvUjctN0NiMXdoQ3d0S0loZWU1LVBlRjcxcVNiVDV3TzNr?oc=5"
   }
  ],
  "version": 1
