@@ -11,7 +11,7 @@
   "2027-01-02T08:30",
   "2027-01-02T17:30"
  ],
- "saved_at": "2027-01-02T10:54:27.506563+00:00",
+ "saved_at": "2027-01-02T12:57:32.508011+00:00",
  "seen_urls": {
   "026c541562f563c9029bf636f4407977cca1cdfe": "2026-12-27T01:23:50.285465+00:00",
   "03bcf332b42aa78e4b0c37f39021fa09806617ec": "2026-12-27T01:23:50.285465+00:00",
@@ -156,6 +156,7 @@
   "6b65a0dc3dfeaac515c64d458b56f39585a00e36": "2026-12-27T13:42:22.638464+00:00",
   "6f655f514956cf3e442fcab5fb545c39dcf6343b": "2026-12-30T17:58:39.875894+00:00",
   "6f905f0bb0fb2fdc8de3f477e6d81f5667a3f24d": "2026-12-31T02:13:02.473832+00:00",
+  "6fe5c12d7bd1c9d85f34d7019304cc19297da521": "2027-01-02T12:57:32.508011+00:00",
   "703f6e777ff498992be1a240c8f5b9394dd8222f": "2026-12-30T07:39:03.363990+00:00",
   "705c0e57b01ed07ad31df605eb603a1026723bbb": "2026-12-31T02:13:02.473832+00:00",
   "70721c9029f5f0cfb488acd4ebd40b7a7cd39b19": "2026-12-31T02:43:17.690287+00:00",
@@ -3195,6 +3196,24 @@
     "ess화재로배터리결함의심받은제조사책임범위의견서"
    ],
    "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5fVVIzWnU2YnAxQlcxd3RxRjhCQmFoU21TOGNWQnZLaU1YaEM2TDhxUTI0T3N4UVhjSHhJYlo5MmlyM0w3emVQREpRcFZpMVk?oc=5"
+  },
+  {
+   "first_seen": "2027-01-02T12:57:32.508011+00:00",
+   "group": "market",
+   "id": "6fe5c12d7bd1c9d85f34d7019304cc19297da521",
+   "outlets": [
+    "https://www.diarypoint.com/"
+   ],
+   "posted_at": null,
+   "press": "https://www.diarypoint.com/",
+   "published": "2027-01-02T10:55:00+00:00",
+   "source": "google",
+   "status": "queued",
+   "title": "전기차 겨울 충전 대기 줄이려면… 도착 20~30분 전 순정 내비로 배터리 예열",
+   "titles_norm": [
+    "전기차겨울충전대기줄이려면도착2030분전순정내비로배터리예열"
+   ],
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1wNUtSVk12TUJ6WEtxU09ja0JYZm56RS13a2hLSTdBdVFvbEJuZFRYbkRBU2FxYzhQOE80ZVU1Q2tJUUpURm5wR3MwcERfODR5cjZMUzV6V0hxLXhiRHA1ZE9iWjBsVzdUazlj?oc=5"
   }
  ],
  "version": 1
