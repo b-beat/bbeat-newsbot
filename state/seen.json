@@ -11,7 +11,7 @@
   "2027-01-02T08:30",
   "2027-01-02T17:30"
  ],
- "saved_at": "2027-01-02T13:27:41.611332+00:00",
+ "saved_at": "2027-01-02T17:02:56.636938+00:00",
  "seen_urls": {
   "026c541562f563c9029bf636f4407977cca1cdfe": "2026-12-27T01:23:50.285465+00:00",
   "03bcf332b42aa78e4b0c37f39021fa09806617ec": "2026-12-27T01:23:50.285465+00:00",
@@ -21,7 +21,6 @@
   "06cc074dbc32b6f2b19be165a1e7c87c33695c7a": "2026-12-27T07:44:10.533580+00:00",
   "087eb6a3e0c65617ae63a4bf7b7576c5b9f198e8": "2026-12-31T06:43:43.969262+00:00",
   "08fe02e86a1ac6161f4d9f968b4cdba70711bf9e": "2027-01-01T01:19:18.801597+00:00",
-  "094d119c02bd8359066564a9138d26f7b60c7989": "2026-12-26T15:39:03.225506+00:00",
   "09b19812e64f0d0e5bd6cb306fd4b388986b9f55": "2026-12-31T05:43:32.959078+00:00",
   "0b87947391d2ecba288287bc88acc00af189a657": "2026-12-30T08:09:08.753648+00:00",
   "0c136e4e59d8e8b274296c9eaa5a26f90483b897": "2026-12-31T02:13:02.473832+00:00",
@@ -60,7 +59,6 @@
   "23b8ed573689e21a9cc8a227db20a0594a66fedf": "2026-12-28T07:56:35.854025+00:00",
   "23e6f093936c76b743795ae2ce21fbc7e3b758d1": "2026-12-27T22:12:46.141693+00:00",
   "253410013bb40444d45f911894befa8efe44b2f1": "2027-01-01T02:19:11.213365+00:00",
-  "2679e4e228735fd91a40f84dc2282a433fd712f6": "2026-12-26T15:39:03.225506+00:00",
   "28bb57ce81696e01acb33bb533ac9e5f33e621dd": "2027-01-01T01:19:18.801597+00:00",
   "29767394a007f9a1aae3ac6c039f6e9b77f8ef4f": "2026-12-30T07:39:03.363990+00:00",
   "2a7fb54b3b6c4eeee20784e5c66b9a7f97c5b444": "2026-12-30T02:07:17.295594+00:00",
@@ -119,14 +117,12 @@
   "4e79ce09bfa2a27e6f1c63c666d3340a5c601960": "2026-12-29T20:44:06.807981+00:00",
   "4f4284a4153ec3ac8b267e11498846b52cc50b27": "2027-01-01T14:21:53.523015+00:00",
   "4fc14e597c2318e8b3d1e5bc7d59e564a1f5143d": "2027-01-01T01:19:18.801597+00:00",
-  "50ca50b6498d04afb7e24d33f5e247526c28400e": "2026-12-26T15:39:03.225506+00:00",
   "510bcc07f76df859d7ba2594de80eca31b52db79": "2026-12-27T01:23:50.285465+00:00",
   "5298be7087162264a0ffd3c86a669a551d7aae48": "2026-12-30T05:13:53.670599+00:00",
   "53242f904cc2bef7b2748f3accb0148c31a026a2": "2026-12-31T02:13:02.473832+00:00",
   "54b03517f4e84c17e0f2239df897cce33489ee7d": "2026-12-27T01:23:50.285465+00:00",
   "54b295a288001b5aa37a07656189cdcf5583efe2": "2026-12-29T06:43:58.444511+00:00",
   "54d7a458bad28a39e8128c428f7f15897a35501a": "2027-01-01T03:19:24.169732+00:00",
-  "55dda122394e126fe57647625a3e0bc7d1073479": "2026-12-26T15:39:03.225506+00:00",
   "564ab7a38ba3de65e13125a70e5f866250686a28": "2026-12-31T02:13:02.473832+00:00",
   "5672dd8089886db3488244f25ac6a8a0526cfe3a": "2026-12-29T07:14:23.353561+00:00",
   "568a272cecec328e16d9434c805a3f3ee7333b58": "2026-12-31T09:14:08.683289+00:00",
@@ -162,7 +158,6 @@
   "70721c9029f5f0cfb488acd4ebd40b7a7cd39b19": "2026-12-31T02:43:17.690287+00:00",
   "709383bcb00093132f06066b027e558c90097bb9": "2026-12-29T07:14:23.353561+00:00",
   "7205bfc8de11a600a2d3e195110f04c0f3c8ba5a": "2026-12-30T07:39:03.363990+00:00",
-  "7237249b73bb856837f4c1c090245cf2f6712a78": "2026-12-26T15:39:03.225506+00:00",
   "72872c267c327520d0a4fdbe781d8a8bd0deb484": "2026-12-31T02:13:02.473832+00:00",
   "72e23953a7a5226810075672e8ecbd033d710714": "2026-12-28T20:45:28.966768+00:00",
   "7427873fd8dbd5f87ec13a1415d423fa2de8cf51": "2026-12-31T08:14:00.432663+00:00",
@@ -195,7 +190,6 @@
   "8cefcb5dc22a00754efb9e23b108629218e52f32": "2026-12-30T08:09:08.753648+00:00",
   "8cfc0ee19a64bbd35d7b60898327d977e6ad6d3e": "2026-12-31T03:13:04.305097+00:00",
   "8d27b14956538ac95cf5a5add8aec7da8b614d29": "2026-12-27T01:23:50.285465+00:00",
-  "8d4a9c916f6644c7ab345bc48e7b91485a03ca17": "2026-12-26T15:39:03.225506+00:00",
   "8d4c2b5df0a54eb71e1d2949bf74e7d8ad87caaf": "2026-12-27T13:42:22.638464+00:00",
   "8ecfc2bfde04956418f94a594ff7147eff22d3e0": "2026-12-29T07:14:23.353561+00:00",
   "8f1e81ffc6759d7f92442e9fa02144a4823391d0": "2026-12-31T04:43:21.010336+00:00",
@@ -328,60 +322,6 @@
   "ffe4d4b71fa5d3369de6faa2df2580356142e0de": "2026-12-31T06:13:37.556712+00:00"
  },
  "stories": [
-  {
-   "first_seen": "2026-12-26T15:39:03.225506+00:00",
-   "group": "policy",
-   "id": "55dda122394e126fe57647625a3e0bc7d1073479",
-   "outlets": [
-    "다나와 자동차"
-   ],
-   "posted_at": null,
-   "press": "다나와 자동차",
-   "published": "2026-12-26T03:43:56+00:00",
-   "source": "google",
-   "status": "digested",
-   "title": "BMW·MINI 전기차, 새로운 보조금 체계서 성능·안전성 인정받아 고보조금 확보",
-   "titles_norm": [
-    "bmwmini전기차새로운보조금체계서성능안전성인정받아고보조금확보"
-   ],
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9hRXV5YU40c0hNQzJhS3Q4b3BGVm5KWUVIQjdTNXdUWGJmOFFVeFpDR0NsQnFlcnFUMnI0SDFkdHN3OTFkbUhUNklnMi1mQ2tNV3VMVWYzOWxoaU93NUdVd3BodG13M3lVdkQxV0pjdTk?oc=5"
-  },
-  {
-   "first_seen": "2026-12-26T15:39:03.225506+00:00",
-   "group": "market",
-   "id": "2679e4e228735fd91a40f84dc2282a433fd712f6",
-   "outlets": [
-    "다나와 자동차"
-   ],
-   "posted_at": null,
-   "press": "다나와 자동차",
-   "published": "2026-12-26T07:34:43+00:00",
-   "source": "google",
-   "status": "digested",
-   "title": "배터리 팩 비용, 전기차 수익성 판가름하는 핵심 변수로 부상",
-   "titles_norm": [
-    "배터리팩비용전기차수익성판가름하는핵심변수로부상"
-   ],
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOejRPYzdJdzFGaFZ1QzI4TXhkRlRmTFdIeHVpdkhUZGdwc3ltRUNIc2J4eU85eXVGX2xDMjBfUW54UVF3dkhncWFjaDlQTEhZM0h3NUQwc1VKbHRldEdSS0s2OERlakJMZGFBbjRJUFZhOEZvZDdwOGdJYnFnRmYtZVVIekllQl8xOFpudXN0aGxKOE9lYjNFdDFqQTNBSUNhdXdsS0hJUQ?oc=5"
-  },
-  {
-   "first_seen": "2026-12-26T15:39:03.225506+00:00",
-   "group": "market",
-   "id": "50ca50b6498d04afb7e24d33f5e247526c28400e",
-   "outlets": [
-    "다나와 자동차"
-   ],
-   "posted_at": null,
-   "press": "다나와 자동차",
-   "published": "2026-12-26T07:57:19+00:00",
-   "source": "google",
-   "status": "digested",
-   "title": "EU, 8억 5천만 유로 투입…유럽 내 전기차 배터리 생산 박차",
-   "titles_norm": [
-    "eu8억5천만유로투입유럽내전기차배터리생산박차"
-   ],
-   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNUURiazFQUXVBRDNhcWE5dGVVRHZ0MzY4X2M2S21aQzJSNzZ6TVNLRlB6RHl6cGExR3RwTVhTQzF4Nmc3SnVUTUZSVjVoOVY1bnN1TF9kcGRyYnZ4SnhVbkp0TUxqQWpQUmo1OVhNVENkWnhheHJBbEtYRmNzczdmSkk0RnNveFlwc2pIanhqTzFzXzJ1TEcyLXZUZFY5WXBidnA1cHln?oc=5"
-  },
   {
    "first_seen": "2026-12-27T01:23:50.285465+00:00",
    "group": "market",
